@@ -1,0 +1,219 @@
+"""Daily GitHub trending by language.
+
+Each run, per language:
+  - scrape github.com/trending/<slug>?since=daily|weekly|monthly  (exact gains, top ~25)
+  - search repos created in the last 30 days and the last day       (new repos: all stars are gains)
+Then snapshot the star count of every repo seen in the last 30 days, so later runs can
+measure day/week/month gains for repos GitHub's top 25 leaves out.
+
+Usage: python3 -I trending.py <datadir>
+Writes <datadir>/latest.json (the page's data), repos.json and snapshots/YYYY-MM-DD.csv.
+"""
+import csv
+import datetime as dt
+import html
+import json
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+# display name -> (search qualifier, trending slug)
+LANGS = {
+    "Python": ("python", "python"), "TypeScript": ("typescript", "typescript"),
+    "JavaScript": ("javascript", "javascript"), "Rust": ("rust", "rust"), "Go": ("go", "go"),
+    "Zig": ("zig", "zig"), "C": ("c", "c"), "C++": ("cpp", "c++"), "C#": ("csharp", "c%23"),
+    "Java": ("java", "java"), "Kotlin": ("kotlin", "kotlin"), "Swift": ("swift", "swift"),
+    "Dart": ("dart", "dart"), "Ruby": ("ruby", "ruby"), "PHP": ("php", "php"),
+    "Elixir": ("elixir", "elixir"), "Gleam": ("gleam", "gleam"), "Haskell": ("haskell", "haskell"),
+    "OCaml": ("ocaml", "ocaml"), "Lua": ("lua", "lua"), "Scala": ("scala", "scala"),
+    "Julia": ("julia", "julia"), "Nix": ("nix", "nix"), "HCL": ("hcl", "hcl"),
+    "Shell": ("shell", "shell"), "Jupyter Notebook": ("jupyter-notebook", "jupyter-notebook"),
+    "Svelte": ("svelte", "svelte"), "Vue": ("vue", "vue"),
+}
+PERIODS = {"day": ("daily", 1), "week": ("weekly", 7), "month": ("monthly", 30)}
+KEEP_DAYS = 31
+
+ROW = re.compile(r'<article class="Box-row">(.*?)</article>', re.DOTALL)
+HREF = re.compile(r'<h2 class="h3 lh-condensed">\s*<a[^>]*href="/([^"/]+/[^"/]+)"', re.DOTALL)
+DESC = re.compile(r'<p class="col-9[^"]*">(.*?)</p>', re.DOTALL)
+TOTAL = re.compile(r'href="/[^"]+/stargazers"[^>]*>.*?</svg>\s*([\d,]+)', re.DOTALL)
+GAIN = re.compile(r"([\d,]+) stars (?:today|this week|this month)")
+REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+
+def num(s):
+    return int(s.replace(",", ""))
+
+
+def valid_repo(name):
+    return bool(REPO.match(name))
+
+
+def parse_trending(page):
+    """Rows of a github.com/trending page, in rank order."""
+    rows = []
+    for block in ROW.findall(page):
+        h, g = HREF.search(block), GAIN.search(block)
+        if not h or not g or not valid_repo(h.group(1)):
+            continue
+        d, t = DESC.search(block), TOTAL.search(block)
+        rows.append({
+            "repo": h.group(1),
+            "desc": html.unescape(re.sub(r"<[^>]+>", "", d.group(1))).strip() if d else "",
+            "stars": num(t.group(1)) if t else None,
+            "gain": num(g.group(1)),
+            "rank": len(rows) + 1,
+        })
+    return rows
+
+
+def period_gain(period, today, stars, created, hit, snaps):
+    """(gain, how, rank) for one repo and period, or None if nothing measures it.
+
+    how: "trending" = GitHub's own count, "new" = repo created inside the window so every
+    star counts, "measured" = today's stars minus the snapshot from exactly one period ago.
+    """
+    days = PERIODS[period][1]
+    if hit:
+        return hit["gain"], "trending", hit["rank"]
+    if created and created >= today - dt.timedelta(days=days):
+        return stars, "new", None
+    past = snaps.get(today - dt.timedelta(days=days))
+    if past is not None:
+        return stars - past, "measured", None
+    return None
+
+
+def snapshots_to_prune(dates, today, keep=KEEP_DAYS):
+    return sorted((d for d in dates if d < today - dt.timedelta(days=keep)), reverse=True)
+
+
+# ---------------------------------------------------------------- network
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+def fetch_trending(slug, since):
+    r = subprocess.run(["curl", "-sS", "-f", "--retry", "3", "-A", "Mozilla/5.0",
+                        f"https://github.com/trending/{slug}?since={since}"],
+                       capture_output=True, text=True)
+    if r.returncode:
+        log(f"trending {slug} {since}: curl exit {r.returncode}")
+        return []
+    return parse_trending(r.stdout)
+
+
+def search(q, per_page):
+    r = subprocess.run(["gh", "api", "-X", "GET", "search/repositories", "-f", f"q={q}",
+                        "-f", "sort=stars", "-f", "order=desc", "-f", f"per_page={per_page}"],
+                       capture_output=True, text=True)
+    time.sleep(2.2)  # search API allows 30 requests a minute
+    if r.returncode:
+        log(f"search {q!r}: {r.stderr.strip()}")
+        return []
+    return json.loads(r.stdout)["items"]
+
+
+def refresh(names):
+    """Current stars/created/description for repo names, 50 per GraphQL request."""
+    out = {}
+    for i in range(0, len(names), 50):
+        chunk = names[i:i + 50]
+        fields = "nameWithOwner stargazerCount createdAt description"
+        body = " ".join(
+            f'r{j}: repository(owner: "{n.split("/")[0]}", name: "{n.split("/")[1]}") {{ {fields} }}'
+            for j, n in enumerate(chunk))
+        r = subprocess.run(["gh", "api", "graphql", "--input", "-"], input=json.dumps({"query": "{" + body + "}"}),
+                           capture_output=True, text=True)
+        try:
+            data = json.loads(r.stdout).get("data") or {}
+        except json.JSONDecodeError:
+            log(f"graphql chunk {i}: {r.stderr.strip()[:200]}")
+            continue
+        for j, n in enumerate(chunk):
+            if data.get(f"r{j}"):
+                out[n.lower()] = data[f"r{j}"]
+    return out
+
+
+# ---------------------------------------------------------------- run
+
+
+def main(datadir):
+    root = Path(datadir)
+    snapdir = root / "snapshots"
+    snapdir.mkdir(parents=True, exist_ok=True)
+    today = dt.datetime.now(dt.UTC).date()
+    repos_path = root / "repos.json"
+    repos = json.loads(repos_path.read_text()) if repos_path.exists() else {}
+
+    def seen(name, lang, **kw):
+        rec = repos.setdefault(name.lower(), {"repo": name, "lang": lang, "desc": "", "created": None, "topics": []})
+        rec["last_seen"] = str(today)
+        for k, v in kw.items():
+            if v:
+                rec[k] = v
+
+    hits = {p: {} for p in PERIODS}
+    for lang, (q, slug) in LANGS.items():
+        for period, (since, _) in PERIODS.items():
+            for row in fetch_trending(slug, since):
+                hits[period][row["repo"].lower()] = {"gain": row["gain"], "rank": row["rank"]}
+                seen(row["repo"], lang, desc=row["desc"])
+            time.sleep(0.5)
+        for window, floor, per_page in ((30, 10, 100), (1, 3, 50)):
+            since = today - dt.timedelta(days=window)
+            for it in search(f"language:{q} created:>={since} stars:>={floor}", per_page):
+                if valid_repo(it["full_name"]):
+                    seen(it["full_name"], lang, desc=(it["description"] or "").strip(),
+                         created=it["created_at"][:10], topics=it.get("topics", [])[:5])
+        log(f"{lang:18} tracked={len(repos)}")
+
+    cutoff = str(today - dt.timedelta(days=30))
+    repos = {k: v for k, v in repos.items() if v["last_seen"] >= cutoff}
+
+    live = refresh([v["repo"] for v in repos.values()])
+    with open(snapdir / f"{today}.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["repo", "stars"])
+        for k, info in sorted(live.items()):
+            w.writerow([k, info["stargazerCount"]])
+            rec = repos[k]
+            rec["created"] = info["createdAt"][:10]
+            rec["repo"] = info["nameWithOwner"]
+            rec["desc"] = rec["desc"] or (info["description"] or "").strip()
+
+    snaps = {}
+    for p in snapdir.glob("*.csv"):
+        d = dt.date.fromisoformat(p.stem)
+        if d < today:
+            with open(p, newline="") as f:
+                snaps[d] = {r["repo"]: int(r["stars"]) for r in csv.DictReader(f)}
+
+    rows = []
+    for k, info in live.items():
+        rec = repos[k]
+        stars = info["stargazerCount"]
+        created = dt.date.fromisoformat(rec["created"]) if rec["created"] else None
+        mine = {d: s[k] for d, s in snaps.items() if k in s}
+        gains = {p: period_gain(p, today, stars, created, hits[p].get(k), mine) for p in PERIODS}
+        if any(gains.values()):
+            rows.append({"repo": rec["repo"], "lang": rec["lang"], "desc": rec["desc"], "stars": stars,
+                         "created": rec["created"], "topics": rec["topics"], **gains})
+
+    for d in snapshots_to_prune(list(snaps), today):
+        (snapdir / f"{d}.csv").unlink()
+
+    repos_path.write_text(json.dumps(repos, ensure_ascii=False, indent=0, sort_keys=True))
+    meta = {"generated": str(today), "rows": len(rows), "tracked": len(live),
+            "snapshot_days": len(snaps) + 1, "languages": list(LANGS)}
+    (root / "latest.json").write_text(json.dumps({"meta": meta, "rows": rows}, ensure_ascii=False, separators=(",", ":")))
+    log(meta)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
