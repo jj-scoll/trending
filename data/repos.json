@@ -1871,6 +1871,14 @@
 "repo": "apache/skywalking",
 "topics": []
 },
+"apache/solr": {
+"created": "2021-02-23",
+"desc": "Apache Solr open-source search software",
+"lang": "Java",
+"last_seen": "2026-12-01",
+"repo": "apache/solr",
+"topics": []
+},
 "apache/spark": {
 "created": "2014-02-25",
 "desc": "Apache Spark - A unified analytics engine for large-scale data processing",
@@ -1909,6 +1917,14 @@
 "lang": "C++",
 "last_seen": "2026-12-01",
 "repo": "apex-compute/ANR",
+"topics": []
+},
+"apollovulpez/aurral-desktop": {
+"created": "2026-11-05",
+"desc": "The official Multi-Platform desktop client for Aurral.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "ApolloVulpez/aurral-desktop",
 "topics": []
 },
 "appdevforall/codeonthego": {
@@ -2726,6 +2742,20 @@
 "last_seen": "2026-12-01",
 "repo": "baidu/Unlimited-SVG",
 "topics": []
+},
+"baker8489/newsmith-rp-autofarm-script": {
+"created": "2026-11-30",
+"desc": "Newsmith Rp Autofarm Script, Newsmith Rp Autofarm Script Windows, Newsmith Rp Autofarm Script, NewSmith RP",
+"lang": "Lua",
+"last_seen": "2026-12-01",
+"repo": "baker8489/newsmith-rp-autofarm-script",
+"topics": [
+"newsmith",
+"newsmith-rp",
+"newsmith-rp-autofarm",
+"newsmith-rp-autofarm-script",
+"newsmith-rp-roblox"
+]
 },
 "balancer55/dead-by-daylight-cheat": {
 "created": "2026-11-30",
@@ -3710,6 +3740,20 @@
 "recovery"
 ]
 },
+"cadugimenes/sanctuaryport": {
+"created": "2026-11-10",
+"desc": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
+"lang": "C++",
+"last_seen": "2026-12-01",
+"repo": "CaduGimenes/SanctuaryPort",
+"topics": [
+"diablo3",
+"linux",
+"native-port",
+"ps4",
+"vulkan"
+]
+},
 "caiocpl/victory-low-end": {
 "created": "2026-11-30",
 "desc": "Xbox Series GDK compatibility layer tuned for low-end PCs (4C/8T CPU, 8 GB GPU)",
@@ -4310,6 +4354,20 @@
 "local-first"
 ]
 },
+"cidersalt74/solana-mev-bot-trading": {
+"created": "2026-11-30",
+"desc": "Solana Mev Bot Trading, Solana Mev Bot Trading Windows, Solana Mev Bot Trading, Solana MEV Bot",
+"lang": "TypeScript",
+"last_seen": "2026-12-01",
+"repo": "cidersalt74/solana-mev-bot-trading",
+"topics": [
+"solana",
+"solana-mev",
+"solana-mev-2026",
+"solana-mev-bot",
+"solana-mev-bot-bot"
+]
+},
 "cineops/baksi": {
 "created": "2026-11-30",
 "desc": "",
@@ -4430,6 +4488,20 @@
 "lossless",
 "music-player",
 "ytmusic"
+]
+},
+"claudezaks/maodie-cat-clean": {
+"created": "2026-11-12",
+"desc": "一只去了猫星的耄耋猫猫做的 Android 预装组件清理工具｜Windows 7–11 · 免 Root · ADB · 可恢复 · 可检查更新",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "ClaudeZaks/MaoDie-Cat-Clean",
+"topics": [
+"adb",
+"android",
+"chinese",
+"debloat",
+"privacy"
 ]
 },
 "cli/cli": {
@@ -4569,6 +4641,20 @@
 "last_seen": "2026-12-01",
 "repo": "cnrad/interspace",
 "topics": []
+},
+"cnzotero/zotero-community": {
+"created": "2026-11-11",
+"desc": "Zotero 中文社区 | Zotero 插件商店、插件市场、Zotero 7–10 版本兼容、中文教程与引用样式 (zoterocn.org)",
+"lang": "TypeScript",
+"last_seen": "2026-12-01",
+"repo": "cnzotero/zotero-community",
+"topics": [
+"academic",
+"citation-style",
+"gbt7714",
+"plugin-marketplace",
+"research-tools"
+]
 },
 "cobaltslate/bambu-studio": {
 "created": "2026-11-30",
@@ -5008,6 +5094,20 @@
 "repo": "crisprss/CVE-2026-88235",
 "topics": []
 },
+"cristhianmcc/macdock": {
+"created": "2026-11-11",
+"desc": "Convierte Windows 10/11 en estilo macOS: dock con lupa, barra superior, Finder, Spotlight, Quick Look y más batería. ~15 MB de RAM, sin admin, reversible.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "Cristhianmcc/macdock",
+"topics": [
+"csharp",
+"customization",
+"dock",
+"macos",
+"powershell"
+]
+},
 "crizzhhh/helixnetwork-worldguard": {
 "created": "2026-12-01",
 "desc": "Performance-optimized WorldGuard fork with bypass permission system disabled. 1.21.11 support.",
@@ -5085,6 +5185,20 @@
 "last_seen": "2026-12-01",
 "repo": "cuiyucheng0104-afk/beiming-engine",
 "topics": []
+},
+"cumin83/summon-a-pet-army-script-hub-x64": {
+"created": "2026-11-30",
+"desc": "Summon a Pet Army Script, Summon a Pet Army Roblox Script GUI, Summon a Pet Army Autofarm Hack Cheat, Summon a Pet Army Keyless Script Pastebin, Summon A Pet Army Script Hub",
+"lang": "Python",
+"last_seen": "2026-12-01",
+"repo": "cumin83/summon-a-pet-army-script-hub-x64",
+"topics": [
+"army",
+"autofarm",
+"cheat",
+"hack",
+"keyless"
+]
 },
 "curl/curl": {
 "created": "2010-03-18",
@@ -5239,6 +5353,20 @@
 "last_seen": "2026-12-01",
 "repo": "D4Vinci/Scrapling",
 "topics": []
+},
+"dagbegnon229/opportunity-hunter": {
+"created": "2026-12-01",
+"desc": "Open-source AI research agent powered by Claude: finds scholarships, fellowships and remote tech jobs, writes honest cover letters, reviews them, and applies safely. Runs on n8n or locally on your laptop. Built in Benin.",
+"lang": "JavaScript",
+"last_seen": "2026-12-01",
+"repo": "Dagbegnon229/opportunity-hunter",
+"topics": [
+"africa",
+"ai-agent",
+"anthropic",
+"benin",
+"claude"
+]
 },
 "damontecres/wholphin": {
 "created": "2025-09-20",
@@ -5636,6 +5764,14 @@
 "lang": "Zig",
 "last_seen": "2026-12-01",
 "repo": "ddalcu/rtool",
+"topics": []
+},
+"deadfox-maker/spool-reader-for-bambu-lab": {
+"created": "2026-11-30",
+"desc": "",
+"lang": "Java",
+"last_seen": "2026-12-01",
+"repo": "Deadfox-maker/spool-reader-for-bambu-lab",
 "topics": []
 },
 "deadinternetstudios/100x-engineer-skill": {
@@ -6643,6 +6779,20 @@
 "repo": "Drevero/Dots-hermes",
 "topics": []
 },
+"drewmedina55-ux/holostudio3d": {
+"created": "2026-11-09",
+"desc": "Burn experimental 3D holograms into DVDs from pictures, depth maps and 3D models. Add-on for Disc Image Studio",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "drewmedina55-ux/HoloStudio3D",
+"topics": [
+"3d-models",
+"autostereoscopic3d",
+"csharp",
+"depth-map",
+"diffraction-grating"
+]
+},
 "driaton/china-multi-asset-quant": {
 "created": "2026-11-23",
 "desc": "中国宏观状态驱动的「固收+」股债多资产量化投研平台：A股点时多因子选股、中债收益率曲线与久期/信用轮动、Black-Litterman动态配置与Brinson业绩归因（2018-2026，全开源数据一键复现）",
@@ -7569,6 +7719,20 @@
 "youtube"
 ]
 },
+"epicmorg/hammer-mcp": {
+"created": "2026-11-10",
+"desc": "MCP server that lets AI agents see and edit maps in Valve Hammer Editor: Source 1 Hammer, Hammer++, Strata, Source 2 (read) - beta",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "EpicMorg/Hammer-MCP",
+"topics": [
+"ai-agents",
+"claude",
+"dotnet",
+"gamedev",
+"hammer"
+]
+},
 "ericismee/azr": {
 "created": "2026-11-18",
 "desc": "Customize Windows 11 with a glass Dock, Dynamic Island, Launchpad, and desktop widgets. Available in English and Vietnamese.",
@@ -8217,6 +8381,14 @@
 "lang": "Kotlin",
 "last_seen": "2026-12-01",
 "repo": "FengQiuFQ/MapleSU",
+"topics": []
+},
+"fereidani/sly": {
+"created": "2026-12-01",
+"desc": "Squeeze source trees for LLM review: drop comments and indentation without changing a single token",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "fereidani/sly",
 "topics": []
 },
 "ferloom/wireless-device-battery-monitor": {
@@ -8930,6 +9102,28 @@
 "cli",
 "copy-trading",
 "crypto-bot"
+]
+},
+"gabriel2392/sve-2026-3546": {
+"created": "2026-11-03",
+"desc": "",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "Gabriel2392/SVE-2026-3546",
+"topics": []
+},
+"gabrielbuzziv/emissor-nfse-nacional": {
+"created": "2026-11-12",
+"desc": "Emissor de NFS-e direto na API do Sistema Nacional NFS-e, sem custo por nota, rodando na sua conta da Cloudflare.",
+"lang": "TypeScript",
+"last_seen": "2026-12-01",
+"repo": "gabrielbuzziv/emissor-nfse-nacional",
+"topics": [
+"cloudflare-workers",
+"nfse",
+"nfse-nacional",
+"nota-fiscal",
+"self-hosted"
 ]
 },
 "gadgetcue/macdock": {
@@ -10446,6 +10640,14 @@
 "hecktoberfest",
 "optimizer"
 ]
+},
+"hfwang2001/physcapbench": {
+"created": "2026-11-03",
+"desc": "PhysCapBench: A Cross-Domain Benchmark for Physically Grounded Video Captioning",
+"lang": "Python",
+"last_seen": "2026-12-01",
+"repo": "hfwang2001/PhysCapBench",
+"topics": []
 },
 "hg552/esim-matrix": {
 "created": "2026-11-06",
@@ -13715,6 +13917,17 @@
 "capture-one-pro"
 ]
 },
+"krrr/bnbemu": {
+"created": "2026-11-02",
+"desc": "Crazy Arcade Server Emulator",
+"lang": "Kotlin",
+"last_seen": "2026-12-01",
+"repo": "krrr/BnbEmu",
+"topics": [
+"crazyarcade",
+"game-server"
+]
+},
 "krzysztofschwarz80/dying-light-mod-menu-x64": {
 "created": "2026-11-30",
 "desc": "Dying Light Cheat, Dying Light Cheats, Dying Light Hack, Dying Light Trainer, Dying Light Mod Menu, Dying Light ESP Aimbot Wallhack Overlay, Dying Light Mod Menu",
@@ -14274,6 +14487,28 @@
 "last_seen": "2026-12-01",
 "repo": "liandu2024/Open-Box",
 "topics": []
+},
+"liangcyprus855-ship-it/keyboard-cat-desktop": {
+"created": "2026-11-22",
+"desc": "键盘小黑猫 · Windows / macOS",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "liangcyprus855-ship-it/keyboard-cat-desktop",
+"topics": []
+},
+"liaoningxhr/downx": {
+"created": "2026-11-09",
+"desc": "纯 Java 零依赖的 Android 视频/图片下载器：抖音、快手、小红书、B站、TikTok、IG、X、微博多平台解析，多图归组、双指缩放播放器",
+"lang": "Java",
+"last_seen": "2026-12-01",
+"repo": "liaoningxhr/DownX",
+"topics": [
+"android",
+"bilibili",
+"douyin",
+"image-downloader",
+"instagram"
+]
 },
 "libernt/libernt": {
 "created": "2026-05-04",
@@ -15178,6 +15413,14 @@
 "lang": "Jupyter Notebook",
 "last_seen": "2026-12-01",
 "repo": "lyogavin/airllm",
+"topics": []
+},
+"lyusufdeniz/frix-teamspeak-bot": {
+"created": "2026-11-18",
+"desc": "Self-hosted TeamSpeak bot for music, moderation and server management with a modern web panel — YouTube, radio, your own music library, 10 plugins, JavaScript scripts, Docker & Pterodactyl.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "lyusufdeniz/frix-teamspeak-bot",
 "topics": []
 },
 "lz4/lz4": {
@@ -16388,6 +16631,14 @@
 "repo": "microsoft/BitNet",
 "topics": []
 },
+"microsoft/copilot-sdk": {
+"created": "2026-01-14",
+"desc": "Multi-platform SDK for integrating GitHub Copilot Agent into apps and services",
+"lang": "Java",
+"last_seen": "2026-12-01",
+"repo": "microsoft/copilot-sdk",
+"topics": []
+},
 "microsoft/generative-ai-for-beginners": {
 "created": "2023-06-19",
 "desc": "21 Lessons, Get Started Building with Generative AI",
@@ -16470,6 +16721,14 @@
 "counter-strike",
 "csharp"
 ]
+},
+"mikeoliphant/spiceforge": {
+"created": "2026-11-08",
+"desc": "LiveSPICE-based audio circuit editor and live simulator",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "mikeoliphant/SpiceForge",
+"topics": []
 },
 "miladjahani/milinovpn": {
 "created": "2026-11-20",
@@ -17507,6 +17766,19 @@
 "repo": "nbald/volta-forever",
 "topics": []
 },
+"nearaura/onmyojiautoscript": {
+"created": "2026-11-08",
+"desc": "Onmyoji Auto Script - 阴阳师自动化脚本",
+"lang": "Python",
+"last_seen": "2026-12-01",
+"repo": "nearaura/OnmyojiAutoScript",
+"topics": [
+"oas",
+"onmyoji",
+"script",
+"yys"
+]
+},
 "nebula4207/av1-video-encoder-gui": {
 "created": "2026-11-23",
 "desc": "Free Windows AV1 video encoder GUI for aomenc, rav1e, SVT-AV1, NVENC, Quick Sync and VP9 with parallel encoding.",
@@ -18026,6 +18298,20 @@
 "last_seen": "2026-12-01",
 "repo": "nolan2628/ZVE10-Plugin",
 "topics": []
+},
+"nomoron28/lumina": {
+"created": "2026-11-08",
+"desc": "Lumina: a modern media library and video player for Windows. Your media, in the light.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "nomoron28/lumina",
+"topics": [
+"dotnet",
+"libmpv",
+"media-library",
+"media-player",
+"mpv"
+]
 },
 "noniv/abyssal-garden": {
 "created": "2026-11-12",
@@ -19353,12 +19639,28 @@
 "repo": "paul-nameless/agweb",
 "topics": []
 },
+"paulchirila2026/smdwin": {
+"created": "2026-11-17",
+"desc": "Free, portable Windows diagnostics: hardware info, temperatures, SMART disk health, stress tests, benchmark and Windows problems in one exe.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "paulchirila2026/SMDWin",
+"topics": []
+},
 "paulirish/chrome-capture": {
 "created": "2026-11-08",
 "desc": "60-120fps / 2160p tab video/audio capture from Chrome",
 "lang": "TypeScript",
 "last_seen": "2026-12-01",
 "repo": "paulirish/chrome-capture",
+"topics": []
+},
+"paulosnp/ultrahand-launcher": {
+"created": "2026-11-11",
+"desc": "",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "paulosnp/ultrahand-launcher",
 "topics": []
 },
 "pavelveter/agents.md": {
@@ -21115,6 +21417,20 @@
 "repo": "rileydeacon/s5-unlocker",
 "topics": []
 },
+"rishii-hub/crest": {
+"created": "2026-11-22",
+"desc": "The Dynamic Island / MacBook notch for Windows — native, open source, no telemetry.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "rishii-hub/crest",
+"topics": [
+"csharp",
+"customization",
+"dotnet",
+"dynamic-island",
+"lyrics"
+]
+},
 "rit3zh/expo-glass-custom-menu": {
 "created": "2026-11-08",
 "desc": "🚀 An attempt at recreating iOS Liquid Glass menu on Android.",
@@ -21265,6 +21581,14 @@
 "runescape-3-mods"
 ]
 },
+"roblox-multihub/roblox-multihub": {
+"created": "2026-11-02",
+"desc": "Manage Roblox accounts, launch multiple sessions, and organize your workspace.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "Roblox-MultiHub/Roblox-MultiHub",
+"topics": []
+},
 "roc-lang/roc": {
 "created": "2019-01-20",
 "desc": "A fast, friendly, functional language.",
@@ -21301,6 +21625,20 @@
 "cheats",
 "esp",
 "external-cheat"
+]
+},
+"rodri-oliveira-dev/engenharia-dotnet": {
+"created": "2026-11-18",
+"desc": "Guia de engenharia de software com C# e .NET. Fundamentos, arquitetura, boas práticas, testes, segurança e exemplos práticos para evoluir como desenvolvedor.",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "rodri-oliveira-dev/engenharia-dotnet",
+"topics": [
+"aspnetcore",
+"best-practices",
+"csharp",
+"ddd",
+"design-patterns"
 ]
 },
 "rogeliovillanueva93/obsidian-utility": {
@@ -21373,6 +21711,20 @@
 "kids",
 "smart-speaker",
 "xiaoai"
+]
+},
+"roman7735/sell-fries-anomaly-script-hub": {
+"created": "2026-11-30",
+"desc": "Sell Fries! Anomaly Sell Fries Anomaly Script, Sell Fries Anomaly Script, Sell Fries! Anomaly, Sell Fries Anomaly Script",
+"lang": "Lua",
+"last_seen": "2026-12-01",
+"repo": "roman7735/sell-fries-anomaly-script-hub",
+"topics": [
+"roblox-script",
+"roblox-scripts",
+"sell",
+"sell-fries",
+"sell-fries-anomaly"
 ]
 },
 "ron-warrior/halcora": {
@@ -21874,6 +22226,20 @@
 "last_seen": "2026-12-01",
 "repo": "Sagnik2810Sarkar/EnergyOracle",
 "topics": []
+},
+"sah1nmichael05/sandra-platinum-2026": {
+"created": "2026-11-28",
+"desc": "Sandra Platinum 2026 for Windows 10/11. Benchmarks and stress-tests your PC hardware with synthetic CPU, memory, cache and GPU workloads, then compares scores against reference systems to spot bottlenecks and verify overclocking gains.",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "Sah1nmichael05/sandra-platinum-2026",
+"topics": [
+"desktop-app",
+"productivity",
+"sandra-platinum-2026",
+"sandra-platinum-2026-download",
+"sandra-platinum-2026-free"
+]
 },
 "sahilb69/jidu6j11-openwrt": {
 "created": "2026-11-08",
@@ -22958,6 +23324,14 @@
 "repo": "simonoppowa/OpenNutriTracker",
 "topics": []
 },
+"simonsimme/ground-controll-rts": {
+"created": "2026-11-01",
+"desc": "",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "simonsimme/Ground-Controll-RTS",
+"topics": []
+},
 "simplex-chat/simplex-chat": {
 "created": "2019-12-21",
 "desc": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
@@ -22992,6 +23366,20 @@
 "kubernetes",
 "llm-inference",
 "ml-systems"
+]
+},
+"simsek-linda/powermill-autodesk": {
+"created": "2026-11-25",
+"desc": "Powermill Autodesk: CNC machining CAM software for Windows 10/11, with 5-axis toolpath generation, collision avoidance, stock model simulation and post-processor output for mould and die machining teams.",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "simsek-linda/powermill-autodesk",
+"topics": [
+"autodesk-3d",
+"autodesk-3d-design",
+"autodesk-3ds-max-app",
+"autodesk-3ds-max-pro",
+"autodesk-automation"
 ]
 },
 "simulator-matrix/blum-ton-auto-bot-trading": {
@@ -23106,6 +23494,20 @@
 "repo": "Skrills68/Valhalla-xmem",
 "topics": []
 },
+"skykiss9/ipquality": {
+"created": "2026-11-03",
+"desc": "Portable Windows tool to test latency, packet loss and jitter to an IP, bypassing proxy TUN (v2rayN/Clash). 绕过 v2rayN 测本机到 IP 的延迟丢包。",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "SkyKiss9/IPQuality",
+"topics": [
+"latency",
+"network-tools",
+"packet-loss",
+"ping",
+"tcping"
+]
+},
 "skylink9119/daestudio": {
 "created": "2026-11-25",
 "desc": "DaeStudio: dae eBPF 管理面板，支持 iStoreOS、OpenWrt 和 Linux。",
@@ -23118,6 +23520,20 @@
 "istoreos",
 "openwrt",
 "proxy"
+]
+},
+"skypro87/transmit-5": {
+"created": "2026-11-25",
+"desc": "Transmit 5: dual-pane file transfer client for Windows 10/11, with SFTP and S3 connections, sync browsing, batch queue transfers and file preview for web developers managing remote servers.",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "skypro87/transmit-5",
+"topics": [
+"art-net",
+"desktop-app",
+"education",
+"productivity",
+"software"
 ]
 },
 "slaktarn700/slaktarnvi": {
@@ -23418,6 +23834,20 @@
 "repo": "sostenesfreitas/ocarina-recomp",
 "topics": []
 },
+"sotoamira/docker-desktop-business": {
+"created": "2026-11-28",
+"desc": "Docker Desktop Business for Windows 10/11. Builds, runs and shares containerized applications from a single desktop interface, letting developers package services with their dependencies and test them locally before deploying to production.",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "SotoAmira/docker-desktop-business",
+"topics": [
+"business",
+"business-card",
+"desktop",
+"desktop-ai",
+"desktop-app"
+]
+},
 "sous-labs/songe": {
 "created": "2026-11-20",
 "desc": "A training engine for your local model, using your idle compute",
@@ -23503,6 +23933,18 @@
 "machinera",
 "minecraft-mod",
 "neoforge"
+]
+},
+"spemakqy10k/rediwm": {
+"created": "2026-12-01",
+"desc": "RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes  everything in one process",
+"lang": "Zig",
+"last_seen": "2026-12-01",
+"repo": "Spemakqy10k/RediWM",
+"topics": [
+"compositor",
+"wayland",
+"zig"
 ]
 },
 "spindlemarble/rvc-v2-voice-changer-webui-x64": {
@@ -24378,6 +24820,20 @@
 "repo": "symfony/symfony",
 "topics": []
 },
+"syncproxybyte/crystaldiskinfo-pro": {
+"created": "2026-11-28",
+"desc": "Crystaldiskinfo Pro for Windows 10/11. Reads S.M.A.R.T. data from HDDs, SSDs and NVMe drives, showing temperature, health status and power-on hours so you can spot a failing disk before it takes your files.",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "syncproxybyte/crystaldiskinfo-pro",
+"topics": [
+"crystaldiskinfo",
+"crystaldiskinfo-download",
+"crystaldiskinfo-free",
+"crystaldiskinfo-installer",
+"crystaldiskinfo-pro"
+]
+},
 "systemd/systemd": {
 "created": "2015-03-25",
 "desc": "The systemd System and Service Manager",
@@ -24884,6 +25340,20 @@
 "last_seen": "2026-12-01",
 "repo": "Th0rgal/satmux",
 "topics": []
+},
+"thakurjames/parallels-desktop-19-pro": {
+"created": "2026-11-28",
+"desc": "Parallels Desktop 19 Pro for Windows 10/11. Runs full macOS and Linux virtual machines alongside your desktop, letting you launch apps from both systems at once and share files, clipboard and printers between them without rebooting.",
+"lang": "Rust",
+"last_seen": "2026-12-01",
+"repo": "thakurjames/parallels-desktop-19-pro",
+"topics": [
+"desktop",
+"desktop-ai",
+"desktop-app",
+"desktop-apps",
+"desktop-files"
+]
 },
 "thanhsampson558/electron-roblox-executor-luau": {
 "created": "2026-11-30",
@@ -26039,6 +26509,14 @@
 "lang": "Python",
 "last_seen": "2026-12-01",
 "repo": "VaneAi888/vane-gpt-image-skills",
+"topics": []
+},
+"vbhairishetty/crewctl": {
+"created": "2026-12-01",
+"desc": "",
+"lang": "Shell",
+"last_seen": "2026-12-01",
+"repo": "vbhairishetty/crewctl",
 "topics": []
 },
 "vd171/vd-backup": {
@@ -28345,6 +28823,14 @@
 "rag"
 ]
 },
+"yzytz17/1.5-joint-module": {
+"created": "2026-11-02",
+"desc": "Ultra-low-cost robotic joint: a $1.5 FOC board inside a 1503 gimbal motor, plus a 3D-printed high-ratio precision gearbox. Cheap power, exact motion.",
+"lang": "C++",
+"last_seen": "2026-12-01",
+"repo": "yzytz17/1.5-joint-module",
+"topics": []
+},
 "z7786/wenxi": {
 "created": "2026-09-19",
 "desc": "文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端",
@@ -28544,6 +29030,14 @@
 "dotnet",
 "dune-2000"
 ]
+},
+"zero1-spec/wallpaper-picker": {
+"created": "2026-11-22",
+"desc": "",
+"lang": "C#",
+"last_seen": "2026-12-01",
+"repo": "zero1-spec/wallpaper-picker",
+"topics": []
 },
 "zero3664/steam-library-manager": {
 "created": "2026-11-29",
