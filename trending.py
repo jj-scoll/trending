@@ -31,6 +31,13 @@ LANGS = {
     "Julia": ("julia", "julia"), "Nix": ("nix", "nix"), "HCL": ("hcl", "hcl"),
     "Shell": ("shell", "shell"), "Jupyter Notebook": ("jupyter-notebook", "jupyter-notebook"),
     "Svelte": ("svelte", "svelte"), "Vue": ("vue", "vue"),
+    "HTML": ("html", "html"), "CSS": ("css", "css"), "Markdown": ("markdown", "markdown"),
+    "Objective-C": ("objective-c", "objective-c"), "R": ("r", "r"), "Perl": ("perl", "perl"),
+    "PowerShell": ("powershell", "powershell"), "Clojure": ("clojure", "clojure"),
+    "Erlang": ("erlang", "erlang"), "F#": ("fsharp", "f%23"), "Vim Script": ("vim-script", "vim-script"),
+    "Emacs Lisp": ("emacs-lisp", "emacs-lisp"), "Nim": ("nim", "nim"), "Crystal": ("crystal", "crystal"),
+    "Odin": ("odin", "odin"), "Solidity": ("solidity", "solidity"), "Assembly": ("assembly", "assembly"),
+    "Dockerfile": ("dockerfile", "dockerfile"), "Astro": ("astro", "astro"), "Mojo": ("mojo", "mojo"),
 }
 PERIODS = {"day": ("daily", 1), "week": ("weekly", 7), "month": ("monthly", 30)}
 KEEP_DAYS = 31
@@ -86,6 +93,17 @@ def period_gain(period, today, stars, created, hit, snaps):
     return None
 
 
+def add_hit(hits, key, gain, rank, overall):
+    """Record a trending hit. The all-languages list never overrides a language page's hit,
+    and its rank (position among all languages) is dropped as it isn't comparable."""
+    if key not in hits:
+        hits[key] = {"gain": gain, "rank": None if overall else rank}
+
+
+def resolve_lang(page_lang, primary):
+    return page_lang or primary or "Other"
+
+
 def snapshots_to_prune(dates, today, keep=KEEP_DAYS):
     return sorted((d for d in dates if d < today - dt.timedelta(days=keep)), reverse=True)
 
@@ -99,7 +117,7 @@ def log(*a):
 
 def fetch_trending(slug, since):
     r = subprocess.run(["curl", "-sS", "-f", "--retry", "3", "-A", "Mozilla/5.0",
-                        f"https://github.com/trending/{slug}?since={since}"],
+                        f"https://github.com/trending{'/' + slug if slug else ''}?since={since}"],
                        capture_output=True, text=True)
     if r.returncode:
         log(f"trending {slug} {since}: curl exit {r.returncode}")
@@ -123,7 +141,7 @@ def refresh(names):
     out = {}
     for i in range(0, len(names), 50):
         chunk = names[i:i + 50]
-        fields = "nameWithOwner stargazerCount createdAt description"
+        fields = "nameWithOwner stargazerCount createdAt description primaryLanguage { name }"
         body = " ".join(
             f'r{j}: repository(owner: "{n.split("/")[0]}", name: "{n.split("/")[1]}") {{ {fields} }}'
             for j, n in enumerate(chunk))
@@ -154,6 +172,8 @@ def main(datadir):
     def seen(name, lang, **kw):
         rec = repos.setdefault(name.lower(), {"repo": name, "lang": lang, "desc": "", "created": None, "topics": []})
         rec["last_seen"] = str(today)
+        if lang and not rec["lang"]:
+            rec["lang"] = lang
         for k, v in kw.items():
             if v:
                 rec[k] = v
@@ -162,7 +182,7 @@ def main(datadir):
     for lang, (q, slug) in LANGS.items():
         for period, (since, _) in PERIODS.items():
             for row in fetch_trending(slug, since):
-                hits[period][row["repo"].lower()] = {"gain": row["gain"], "rank": row["rank"]}
+                add_hit(hits[period], row["repo"].lower(), row["gain"], row["rank"], overall=False)
                 seen(row["repo"], lang, desc=row["desc"])
             time.sleep(0.5)
         for window, floor, per_page in ((30, 10, 100), (1, 3, 50)):
@@ -172,6 +192,12 @@ def main(datadir):
                     seen(it["full_name"], lang, desc=(it["description"] or "").strip(),
                          created=it["created_at"][:10], topics=it.get("topics", [])[:5])
         log(f"{lang:18} tracked={len(repos)}")
+
+    # all-languages lists catch untracked languages and repos with no language at all
+    for period, (since, _) in PERIODS.items():
+        for row in fetch_trending("", since):
+            add_hit(hits[period], row["repo"].lower(), row["gain"], row["rank"], overall=True)
+            seen(row["repo"], None, desc=row["desc"])
 
     cutoff = str(today - dt.timedelta(days=30))
     repos = {k: v for k, v in repos.items() if v["last_seen"] >= cutoff}
@@ -185,6 +211,7 @@ def main(datadir):
             rec = repos[k]
             rec["created"] = info["createdAt"][:10]
             rec["repo"] = info["nameWithOwner"]
+            rec["lang"] = resolve_lang(rec["lang"], (info.get("primaryLanguage") or {}).get("name"))
             rec["desc"] = rec["desc"] or (info["description"] or "").strip()
 
     snaps = {}

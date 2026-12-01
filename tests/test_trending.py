@@ -56,6 +56,20 @@ def test_no_source_means_no_gain():
     assert t.period_gain("day", TODAY, 130, None, None, {}) is None
 
 
+def test_overall_trending_never_overwrites_a_language_page_hit():
+    hits = {}
+    t.add_hit(hits, "a/b", 50, 3, overall=False)
+    t.add_hit(hits, "a/b", 50, 9, overall=True)
+    t.add_hit(hits, "c/d", 70, 1, overall=True)
+    assert hits == {"a/b": {"gain": 50, "rank": 3}, "c/d": {"gain": 70, "rank": None}}
+
+
+def test_lang_comes_from_the_trending_page_else_github_else_other():
+    assert t.resolve_lang("Rust", "C") == "Rust"
+    assert t.resolve_lang(None, "Markdown") == "Markdown"
+    assert t.resolve_lang(None, None) == "Other"
+
+
 def test_snapshots_older_than_keep_window_are_pruned():
     dates = [TODAY - dt.timedelta(days=d) for d in (0, 1, 31, 32, 60)]
     assert t.snapshots_to_prune(dates, TODAY, keep=31) == [TODAY - dt.timedelta(days=32), TODAY - dt.timedelta(days=60)]

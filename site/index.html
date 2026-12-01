@@ -36,6 +36,19 @@ h1 em { font-style: normal; color: var(--accent) }
 .stats { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 500 13px var(--f-mono); color: var(--muted) }
 .stats b { color: var(--fg); font-weight: 600 }
 
+.best { display: grid; gap: 10px }
+.best h2 { font: 700 20px/1.2 var(--f-display); margin: 0 }
+.best h2 span { font: 400 13px var(--f-mono); color: var(--muted); margin-left: 8px }
+.best ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px }
+.best li { display: grid; grid-template-columns: 2ch minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
+.best .i { font: 600 13px var(--f-mono); color: var(--accent) }
+.best .t { min-width: 0; display: grid }
+.best .t a { font-weight: 600; color: var(--fg); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.best .t a:hover { text-decoration: underline }
+.best .t span { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted) }
+.best .g { font: 600 15px var(--f-mono); font-variant-numeric: tabular-nums }
+@media (max-width: 640px) { .best ol { grid-template-columns: minmax(0, 1fr) } }
+
 .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line) }
 .tabs button { font: 600 15px var(--f-body); padding: 10px 14px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); cursor: pointer; margin-bottom: -1px }
 .tabs button[aria-selected=true] { color: var(--fg); border-bottom-color: var(--accent) }
@@ -100,6 +113,11 @@ code { font: 13px var(--f-mono) }
     <div class="stats" id="stats"><span>Loading data…</span></div>
   </header>
 
+  <section class="best" id="best" hidden>
+    <h2>Best today<span id="bestdate"></span></h2>
+    <ol id="bestlist"></ol>
+  </section>
+
   <div class="tabs" role="tablist" aria-label="Period">
     <button type="button" role="tab" data-p="day" aria-selected="true">Today</button>
     <button type="button" role="tab" data-p="week" aria-selected="false">This week</button>
@@ -123,14 +141,14 @@ code { font: 13px var(--f-mono) }
 
   <details class="how">
     <summary>Where the numbers come from</summary>
-    <p><span class="badge b-trending">Trending</span> GitHub's own count from <code>github.com/trending/&lt;language&gt;?since=daily|weekly|monthly</code>. Exact, any repo age, at most 25 per language and period.</p>
+    <p><span class="badge b-trending">Trending</span> GitHub's own count from <code>github.com/trending/&lt;language&gt;?since=daily|weekly|monthly</code>. Exact, any repo age, at most 25 per language and period. GitHub's all-languages list is read too, which catches repos in untracked languages or with no language ("Other"); those show "Trending · all languages".</p>
     <p><span class="badge b-new">New</span> Repos created inside the period, found with the GitHub search API (top 100 per language for the month, top 50 created since yesterday). Every star they have was given inside the period. Search doesn't filter like trending does, so a few may be hype or bought stars.</p>
     <p><span class="badge b-measured">Measured</span> Each morning the job records the star count of every repo seen in the last 30 days. The gain is today's count minus the count from exactly one period ago, so measured rows appear for Today after 1 day of history, This week after 7 and This month after 30. GitHub no longer publishes when each star was given, so this is the only way to see gains beyond its top 25.</p>
   </details>
 </div>
 
 <script>
-const COLORS = { Python:"#3572A5", TypeScript:"#3178c6", JavaScript:"#f1e05a", Rust:"#dea584", Go:"#00ADD8", Zig:"#ec915c", C:"#555555", "C++":"#f34b7d", "C#":"#178600", Java:"#b07219", Kotlin:"#A97BFF", Swift:"#F05138", Dart:"#00B4AB", Ruby:"#701516", PHP:"#4F5D95", Elixir:"#6e4a7e", Gleam:"#ffaff3", Haskell:"#5e5086", OCaml:"#ef7a08", Lua:"#000080", Scala:"#c22d40", Julia:"#a270ba", Nix:"#7e7eff", HCL:"#844FBA", Shell:"#89e051", "Jupyter Notebook":"#DA5B0B", Svelte:"#ff3e00", Vue:"#41b883" };
+const COLORS = { Python:"#3572A5", TypeScript:"#3178c6", JavaScript:"#f1e05a", Rust:"#dea584", Go:"#00ADD8", Zig:"#ec915c", C:"#555555", "C++":"#f34b7d", "C#":"#178600", Java:"#b07219", Kotlin:"#A97BFF", Swift:"#F05138", Dart:"#00B4AB", Ruby:"#701516", PHP:"#4F5D95", Elixir:"#6e4a7e", Gleam:"#ffaff3", Haskell:"#5e5086", OCaml:"#ef7a08", Lua:"#000080", Scala:"#c22d40", Julia:"#a270ba", Nix:"#7e7eff", HCL:"#844FBA", Shell:"#89e051", "Jupyter Notebook":"#DA5B0B", Svelte:"#ff3e00", Vue:"#41b883", HTML:"#e34c26", CSS:"#663399", Markdown:"#083fa1", "Objective-C":"#438eff", R:"#198CE7", Perl:"#0298c3", PowerShell:"#012456", Clojure:"#db5855", Erlang:"#B83998", "F#":"#b845fc", "Vim Script":"#199f4b", "Emacs Lisp":"#c065db", Nim:"#ffc200", Crystal:"#000100", Odin:"#60AFFE", Solidity:"#AA6746", Assembly:"#6E4C13", Dockerfile:"#384d54", Astro:"#ff5a03", Mojo:"#ff4c1f" };
 const UNIT = { day: "today", week: "this week", month: "this month" };
 const PAGE = 100;
 const fmt = n => n == null ? "–" : n.toLocaleString("en-US");
@@ -159,7 +177,8 @@ function renderLangs() {
   base.forEach(r => counts[r.lang] = (counts[r.lang] || 0) + 1);
   if (st.lang !== "All" && !counts[st.lang]) st.lang = "All";
   const nav = $("langs"); nav.replaceChildren();
-  ["All", ...Object.keys(COLORS).filter(l => counts[l]).sort((a, b) => counts[b] - counts[a])].forEach(l => {
+  const langs = Object.keys(counts).filter(l => l !== "All").sort((a, b) => (a === "Other") - (b === "Other") || counts[b] - counts[a]);
+  ["All", ...langs].forEach(l => {
     const b = el("button", "lang"); b.type = "button"; b.setAttribute("aria-pressed", st.lang === l);
     if (l !== "All") b.append(dot(l));
     b.append(l === "All" ? "All languages" : l, el("span", "n", counts[l]));
@@ -170,7 +189,7 @@ function renderLangs() {
 
 function badge(r) {
   const [, how, rank] = r[st.period];
-  if (how === "trending") return el("span", "badge b-trending", "Trending #" + rank);
+  if (how === "trending") return el("span", "badge b-trending", rank ? "Trending #" + rank : "Trending · all languages");
   if (how === "new") return el("span", "badge b-new", "New · " + r.created);
   return el("span", "badge b-measured", "Measured");
 }
@@ -204,6 +223,23 @@ function render() {
   $("more").textContent = `Show more (${fmt(list.length - shown)} left)`;
 }
 
+function renderBest() {
+  const top = rows.filter(r => r.day).sort((a, b) => b.day[0] - a.day[0]).slice(0, 10);
+  if (!top.length) return;
+  const ol = $("bestlist"); ol.replaceChildren();
+  top.forEach((r, i) => {
+    const li = el("li"), t = el("div", "t");
+    const a = el("a", null, r.repo); a.href = "https://github.com/" + r.repo; a.target = "_blank"; a.rel = "noopener"; a.title = r.desc || r.repo;
+    const sub = el("span"); sub.append(dot(r.lang), r.lang + (r.desc ? " · " + r.desc : ""));
+    sub.style.overflow = "hidden"; sub.style.whiteSpace = "nowrap"; sub.style.textOverflow = "ellipsis"; sub.style.display = "block";
+    t.append(a, sub);
+    li.append(el("span", "i", i + 1), t, el("span", "g", "+" + fmt(r.day[0])));
+    ol.append(li);
+  });
+  $("bestdate").textContent = meta.generated;
+  $("best").hidden = false;
+}
+
 function update() {
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.p === st.period));
   document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === st.src));
@@ -219,8 +255,9 @@ $("more").onclick = () => { shown += PAGE; render() };
 fetch("latest.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() }).then(d => {
   rows = d.rows; meta = d.meta;
   const s = $("stats"); s.replaceChildren();
-  [["Updated", meta.generated], ["Repos tracked", fmt(meta.tracked)], ["Languages", meta.languages.length], ["Days of history", meta.snapshot_days]]
+  [["Updated", meta.generated], ["Repos tracked", fmt(meta.tracked)], ["Languages", new Set(rows.map(r => r.lang)).size], ["Days of history", meta.snapshot_days]]
     .forEach(([k, v]) => { const sp = el("span", null, k + " "); sp.append(el("b", null, v)); s.append(sp) });
+  renderBest();
   update();
 }).catch(err => {
   $("list").replaceChildren(el("li", "empty", "Couldn't load latest.json (" + err.message + "). Reload the page to try again."));
