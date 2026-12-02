@@ -2,7 +2,6 @@ import datetime as dt
 from pathlib import Path
 
 import pytest
-
 import trending as t
 
 FIX = Path(__file__).parent / "fixtures" / "trending_rust_daily.html"
@@ -83,6 +82,26 @@ SPAM = {  # real repos from the 2026-12-01 run, one per family of spam
     "crypto bot topic": ("Trading", ["bot", "bundler", "cli", "copy-trading", "crypto-bot"]),
     "stuffed topics": ("Atlas VPN Premium for Windows 10/11. Encrypts your internet traffic.",
                        ["atlas", "atlas-vpn", "atlas-vpn-free", "atlas-vpn-installer", "atlas-vpn-premium"]),
+    # real repos from GitHub search, created 2026-09..11
+    "em-dash repeat": ("Zotero — Zotero — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.",
+                       ["configuration", "desktop-software", "windows-app", "zotero", "zotero-desktop"]),
+    "phrase inside the lead": ("A Game About Digging A Hole Together A Game About Digging A Hole Trainer, A Game About Digging A Hole Trainer, A Game About Digging A Hole Together, A Game",
+                               ["a-game-about", "a-game-about-digging-a-hole-togethe", "a-game-about-digging-a-hole-trainer", "a-game-about-trainer", "game"]),
+    "pre-activated": ("Adobe Photoshop 2026 pre-activated build — offline installer, no account, archive password 2026. Full cracked software index.", []),
+    "premium unlocked": ("The ultimate AI-powered video editing software. CapCut Pro — Full version with all premium features unlocked. Experience 4K HDR export, advanced AI tools and professional editing without limitations.", []),
+    "standalone setup": ("Total Commander 10.53: Complete standalone setup with all features unlocked, ready to run on your desktop.",
+                              ["commander", "file-tools", "how-to-install-total-commander", "productivity-utility", "total-commander"]),
+    "Full Version title": ("Vtiger CRM Full Version: Business Management Suite for Windows",
+                           ["business-management", "download-vtiger-crm", "small-medium-enterprises", "trial-version", "vtiger-crm"]),
+    "year: superlative": ("Roblox Explorer Script Hub 2026: Ultimate Game Asset Browser & Lua Executor Guide", ["dex", "lua", "luau", "roblox"]),
+    "free keyless": ("🌊 Wave Executor - free keyless Roblox script executor with a smooth workflow. Calm inject, ready-to-use hub, post-patch support. No clutter. Works on PC", []),
+    "sniper workspace": ("Blackwave Crypto Sniper serves as a Windows cryptocurrency trading workspace with memecoin-focused configuration, RPC connection settings, DEX organization, trading parameters and application activity monitoring.", []),
+    "template topics": ("Real-time hero intel and aim guidance built for Marvel Rivals matches.",
+                        ["cmake", "configuration", "cpp", "directx-11", "directx-12"]),
+    "stuffed aimbot topics": ("In-game guidance on tap—Vederin menus surface match intel and controls.",
+                              ["apexleg-aim", "apexleg-aimbot", "apexleg-cheat", "apexleg-esp", "apexleg-hack"]),
+    "complete-version topic": ("GCT Studio 2026: The Ultimate GCT File Manager and Deployment Tool for Windows 10 and 11",
+                               ["complete", "complete-version", "download", "download-gct-loader-full-free-windows-11", "frp-bypass"]),
 }
 REAL = {
     "hack in prose": ("Honeypots that hack the hacking agent back", []),
@@ -97,6 +116,29 @@ REAL = {
     "react family": ("Hooks, components, and utilities", ["react", "react-native", "react-hooks", "react-components"]),
     "plain list": ("Fast, small, safe, and portable", []),
     "empty": ("", []),
+    # a list that names one item twice is not stuffing
+    "repeat inside a list": ("The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+                             ["ai-gateway", "anthropic", "azure-openai", "bedrock", "gateway"]),
+    "repeated ellipsis": ("🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
+                          ["attention", "deep-learning", "deep-learning-tutorial", "gan", "literate-programming"]),
+    "platform list": ("PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
+                      ["android", "decompilation", "ios", "linux", "macos"]),
+    "c++ config library": ("A configuration library for C++.", ["cmake", "config", "configuration", "cpp", "cpp-17"]),
+    "c++ config framework": ("Modern hierarchical C++ configuration framework (C++20 & C++17) inspired by Python's Hydra(https://hydra.cc/) and OmegaConf(https://omegaconf.readthedocs.io/). Fast, composable, with variable interpolation and reflection.",
+                             ["cmake", "configuration", "cpp", "cpp17", "cpp20"]),
+    "roblox studio agent": ("An open-source AI agent for Roblox Studio. Builds, scripts, and playtests in your place using your ChatGPT/Claude subscription or custom API.",
+                            ["ai-agent", "blender", "electron", "luau", "mcp"]),
+    "luau runtime": ("Luau runtime for running scripts outside Roblox Studio, with Roblox-shaped APIs, executor-compatible functions, sandboxing, native modules and local require support",
+                     ["cli", "cpp", "developer-tools", "luau", "luau-runtime"]),
+    "mev framework": ("A simple, modular, and fast framework for writing MEV bots in Rust.", []),
+    "arbitrage searcher": ("A research-first quant bot for the terminal: Solana DEX arbitrage searcher with a Ratatui UI. Simulation-first, PAPER by default.",
+                           ["arbitrage", "jito", "jupiter", "mev", "quant"]),
+    "trainer client": ("Lightweight alternative Windows client for game trainers: hotkeys, overlay and phone control.",
+                       ["game-trainer", "gpui", "hotkeys", "overlay", "rust"]),
+    "full version in prose": ("A self-updating newspaper for old e-readers: the full version on a jailbroken Kindle 4, a browser version on most Kindles, Kobos, Boox and old tablets. One Docker container, no API keys.",
+                              ["boox", "docker", "e-ink", "e-reader", "e-waste"]),
+    "full version label": ("Open launcher UI for RayNeo iO smart glasses: pages, animations and the app SDK header. Full version: Spare io iPhone app. Non-commercial. Unofficial.", []),
+    "pre-activated account": ("This is a script to automatically backup all mysql databases and user accounts on dreamhost to a pre-activated backups user backup account.", []),
 }
 
 

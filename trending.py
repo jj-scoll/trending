@@ -50,10 +50,16 @@ TOTAL = re.compile(r'href="/[^"]+/stargazers"[^>]*>.*?</svg>\s*([\d,]+)', re.DOT
 GAIN = re.compile(r"([\d,]+) stars (?:today|this week|this month)")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 
-SPAM_BAIT = re.compile(r"download free|windows x64 portable|portable studio|keyless luau|auto ?farm|\baimbot\b", re.IGNORECASE)
+SPAM_BAIT = re.compile(r"download free|windows x64 portable|portable studio|keyless luau|auto ?farm|\baimbot\b|free keyless"
+                       r"|pre-?activated (build|desktop|offline)|[,—] pre-?activated|premium features unlocked|complete standalone setup"
+                       r"|(memecoin|cryptocurrency) trading workspace|\b20\d\d: (the )?(best|ultimate|fastest|advanced)\b"
+                       r"|(?-i:\bFull[- ]Version\b)", re.IGNORECASE)
 SPAM_TOPICS = {"cheat", "cheats", "aimbot", "autofarm", "keyless", "wallhack", "mod-menu", "external-cheat",
-               "roblox-script", "roblox-scripts", "luau-executor", "roblox-executor", "sniper-bot", "mev-bot", "crypto-bot"}
-SPAM_SUFFIX = re.compile(r"-(20\d\d|download|download-pc|portable|keyless|autofarm|pastebin|free|full|installer|github|roblox)$")
+               "roblox-script", "roblox-scripts", "luau-executor", "roblox-executor", "sniper-bot", "mev-bot", "crypto-bot",
+               "complete-version", "full-installer", "massgravel"}
+SPAM_SUFFIX = re.compile(r"-(20\d\d|download|download-pc|portable|keyless|autofarm|pastebin|free|full|installer|github|roblox"
+                         r"|aimbot|mod-menu)$")
+SPAM_TEMPLATE = {"cmake", "configuration", "cpp", "directx-11"}  # one batch of cheat/bot repos, 2026-11-27
 
 
 def num(s):
@@ -113,13 +119,16 @@ def resolve_lang(page_lang, primary):
 def is_spam(desc, topics):
     """Keyword-stuffed bait repos: fake downloads, game and Roblox cheats, crypto sniper bots.
 
-    Each rule alone caught only spam on the 2026-12-01 data (258 repos, all created that month).
+    Tuned on the 2026-12-01 page plus GitHub search results for repos created 2026-09..11; no rule hit
+    a repo on a GitHub trending list or a well-known project in that sample.
     """
-    phrases = [p.strip().lower() for p in desc.split(",") if p.strip()]
-    if len(phrases) >= 3 and (len(set(phrases)) < len(phrases)  # "X, X Windows, X, X"
-                              or sum(p.startswith(phrases[0]) for p in phrases[1:]) >= 2):  # "X, X Bot, X Sniper"
+    phrases = [p.strip().lower() for p in re.split(r"[,—]", desc) if p.strip()]
+    if len(phrases) >= 3 and (phrases[0] in phrases[1:]  # "X, X Windows, X, X" / "X — X — Windows setup"
+                              # "X, X Bot, X Sniper" / "X Y, Y, X, ..."
+                              or sum(p.startswith(phrases[0]) or (len(p) >= 12 and p in phrases[0])
+                                     for p in phrases[1:]) >= 2):
         return True
-    if SPAM_BAIT.search(desc) or SPAM_TOPICS & set(topics):
+    if SPAM_BAIT.search(desc) or SPAM_TOPICS & set(topics) or SPAM_TEMPLATE <= set(topics):
         return True
     # stuffed topics: three or more on one stem, padded with -2026, -download, -portable...
     stems = Counter(x.split("-")[0] for x in topics)
