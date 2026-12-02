@@ -167,6 +167,13 @@ def search(q, per_page):
     return json.loads(r.stdout)["items"]
 
 
+def rekey(live, repos):
+    """refresh() keys results by each repo's current display name; map them back to the
+    tracking key, which differs once a repo has been renamed."""
+    by_name = {v["repo"].lower(): k for k, v in repos.items()}
+    return {by_name[n]: info for n, info in live.items() if n in by_name}
+
+
 def refresh(names):
     """Current stars/created/description for repo names, 50 per GraphQL request."""
     out = {}
@@ -233,7 +240,7 @@ def main(datadir):
     cutoff = str(today - dt.timedelta(days=30))
     repos = {k: v for k, v in repos.items() if v["last_seen"] >= cutoff}
 
-    live = refresh([v["repo"] for v in repos.values()])
+    live = rekey(refresh([v["repo"] for v in repos.values()]), repos)
     with open(snapdir / f"{today}.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["repo", "stars"])

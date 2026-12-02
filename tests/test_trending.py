@@ -155,3 +155,10 @@ def test_is_spam_leaves_real_projects(kind):
 def test_snapshots_older_than_keep_window_are_pruned():
     dates = [TODAY - dt.timedelta(days=d) for d in (0, 1, 31, 32, 60)]
     assert t.snapshots_to_prune(dates, TODAY, keep=31) == [TODAY - dt.timedelta(days=32), TODAY - dt.timedelta(days=60)]
+
+
+def test_rekey_maps_refreshed_names_back_to_tracking_keys():
+    # a renamed repo keeps its original key while its display name changes
+    repos = {"old/name": {"repo": "New/Name"}, "a/b": {"repo": "a/b"}}
+    live = {"new/name": {"stargazerCount": 5}, "a/b": {"stargazerCount": 7}}
+    assert t.rekey(live, repos) == {"old/name": {"stargazerCount": 5}, "a/b": {"stargazerCount": 7}}
