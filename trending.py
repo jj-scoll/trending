@@ -3,6 +3,8 @@
 Each run, per language:
   - scrape github.com/trending/<slug>?since=daily|weekly|monthly  (exact gains, top ~25)
   - search repos created in the last 30 days and the last day       (new repos: all stars are gains)
+Plus DuckDB repos in any language (topic/name search and the awesome-duckdb list, tagged "duckdb")
+and GitHub repos posted to Hacker News in the last 30 days (best story kept as "hn").
 Then snapshot the star count of every repo seen in the last 30 days, so later runs can
 measure day/week/month gains for repos GitHub's top 25 leaves out.
 
@@ -42,6 +44,8 @@ LANGS = {
 }
 PERIODS = {"day": ("daily", 1), "week": ("weekly", 7), "month": ("monthly", 30)}
 KEEP_DAYS = 31
+HN_MIN_POINTS = 10  # below this most HN posts are self-promotion nobody upvoted
+AWESOME_DUCKDB = "https://raw.githubusercontent.com/davidgasquez/awesome-duckdb/main/README.md"
 
 ROW = re.compile(r'<article class="Box-row">(.*?)</article>', re.DOTALL)
 HREF = re.compile(r'<h2 class="h3 lh-condensed">\s*<a[^>]*href="/([^"/]+/[^"/]+)"', re.DOTALL)
@@ -49,6 +53,11 @@ DESC = re.compile(r'<p class="col-9[^"]*">(.*?)</p>', re.DOTALL)
 TOTAL = re.compile(r'href="/[^"]+/stargazers"[^>]*>.*?</svg>\s*([\d,]+)', re.DOTALL)
 GAIN = re.compile(r"([\d,]+) stars (?:today|this week|this month)")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+GH_URL = re.compile(r"(?i:https?://(?:www\.)?github\.com)/([^/?#]+)/([^/?#]+)")
+GH_LINK = re.compile(r"(?i:https?://(?:www\.)?github\.com)/[^\s)\]>\"'<]+")
+GH_RESERVED = {"orgs", "features", "sponsors", "topics", "marketplace", "settings", "apps", "collections", "trending",
+               "about", "pricing", "enterprise", "login", "site", "security", "readme", "users", "search",
+               "notifications", "explore", "events"}
 
 SPAM_BAIT = re.compile(r"download free|windows x64 portable|portable studio|keyless luau|auto ?farm|\baimbot\b|free keyless"
                        r"|pre-?activated (build|desktop|offline)|[,—] pre-?activated|premium features unlocked|complete standalone setup"
@@ -135,6 +144,45 @@ def is_spam(desc, topics):
     return bool(stems) and stems.most_common(1)[0][1] >= 3 and any(SPAM_SUFFIX.search(x) for x in topics)
 
 
+def repo_from_url(url):
+    """owner/repo of a github.com link (any path below the repo), or None for anything else:
+    gists, profile pages, and GitHub's own pages such as /orgs, /topics or /marketplace."""
+    m = GH_URL.match(url or "")
+    if not m or m.group(1).lower() in GH_RESERVED:
+        return None
+    name = m.group(1) + "/" + re.sub(r"\.git$", "", m.group(2))
+    return name if valid_repo(name) else None
+
+
+def repos_in_markdown(text):
+    """Each repo linked from a markdown page, once, in order of first link."""
+    out = {}
+    for url in GH_LINK.findall(text):
+        name = repo_from_url(url)
+        if name:
+            out.setdefault(name.lower(), name)
+    return list(out.values())
+
+
+def best_hn_stories(hits):
+    """repo -> its highest-points HN story {"pts", "id", "c"} from Algolia hits."""
+    best = {}
+    for h in hits:
+        name = repo_from_url(h.get("url"))
+        if not name:
+            continue
+        story = {"pts": h.get("points") or 0, "id": int(h["objectID"]), "c": h.get("num_comments") or 0}
+        if story["pts"] < HN_MIN_POINTS:
+            continue
+        if name.lower() not in best or story["pts"] > best[name.lower()][1]["pts"]:
+            best[name.lower()] = (name, story)
+    return dict(best.values())
+
+
+def tags_for(name, desc, topics):
+    return ["duckdb"] if "duckdb" in " ".join([name, desc or "", *topics]).lower() else []
+
+
 def snapshots_to_prune(dates, today, keep=KEEP_DAYS):
     return sorted((d for d in dates if d < today - dt.timedelta(days=keep)), reverse=True)
 
@@ -165,6 +213,30 @@ def search(q, per_page):
         log(f"search {q!r}: {r.stderr.strip()}")
         return []
     return json.loads(r.stdout)["items"]
+
+
+def curl_json(url, *params):
+    r = subprocess.run(["curl", "-sS", "-f", "--retry", "3", "-G", url, *(a for p in params for a in ("--data-urlencode", p))],
+                       capture_output=True, text=True)
+    if r.returncode:
+        raise RuntimeError(f"curl exit {r.returncode}: {r.stderr.strip()[:200]}")
+    return json.loads(r.stdout)
+
+
+def hn_github_stories(start, end):
+    """HN stories linking to github.com posted in [start, end) (unix seconds). Algolia returns
+    at most 1000 hits per query however many pages it reports, so busy windows are halved."""
+    q = ("https://hn.algolia.com/api/v1/search_by_date", "tags=story", "query=github.com",
+         "restrictSearchableAttributes=url", f"numericFilters=created_at_i>={start},created_at_i<{end}",
+         "hitsPerPage=1000")
+    d = curl_json(*q, "page=0")
+    if d["nbHits"] > 1000 and end - start > 3600:
+        mid = (start + end) // 2
+        return hn_github_stories(start, mid) + hn_github_stories(mid, end)
+    hits = d["hits"]
+    for page in range(1, d["nbPages"]):
+        hits += curl_json(*q, f"page={page}")["hits"]
+    return hits
 
 
 def rekey(live, repos):
@@ -207,7 +279,11 @@ def main(datadir):
     repos_path = root / "repos.json"
     repos = json.loads(repos_path.read_text()) if repos_path.exists() else {}
 
-    def seen(name, lang, **kw):
+    def tag(rec, tags):
+        if set(tags) - set(rec.get("tags", [])):
+            rec["tags"] = sorted(set(rec.get("tags", [])) | set(tags))
+
+    def seen(name, lang, topics=(), tags=(), **kw):
         rec = repos.setdefault(name.lower(), {"repo": name, "lang": lang, "desc": "", "created": None, "topics": []})
         rec["last_seen"] = str(today)
         if lang and not rec["lang"]:
@@ -215,6 +291,10 @@ def main(datadir):
         for k, v in kw.items():
             if v:
                 rec[k] = v
+        if topics:
+            rec["topics"] = list(topics)[:5]
+        tag(rec, [*tags, *tags_for(name, rec["desc"], topics)])  # all topics, not just the 5 kept
+        return rec
 
     hits = {p: {} for p in PERIODS}
     for lang, (q, slug) in LANGS.items():
@@ -228,7 +308,7 @@ def main(datadir):
             for it in search(f"language:{q} created:>={since} stars:>={floor}", per_page):
                 if valid_repo(it["full_name"]):
                     seen(it["full_name"], lang, desc=(it["description"] or "").strip(),
-                         created=it["created_at"][:10], topics=it.get("topics", [])[:5])
+                         created=it["created_at"][:10], topics=it.get("topics", []))
         log(f"{lang:18} tracked={len(repos)}")
 
     # all-languages lists catch untracked languages and repos with no language at all
@@ -236,6 +316,32 @@ def main(datadir):
         for row in fetch_trending("", since):
             add_hit(hits[period], row["repo"].lower(), row["gain"], row["rank"], overall=True)
             seen(row["repo"], None, desc=row["desc"])
+
+    # DuckDB repos in any language; their language comes from GitHub (primaryLanguage) below
+    month_ago = today - dt.timedelta(days=30)
+    for q in (f"topic:duckdb pushed:>={month_ago}", f"duckdb in:name,description created:>={month_ago} stars:>=3"):
+        for it in search(q, 100):
+            if valid_repo(it["full_name"]):
+                seen(it["full_name"], None, desc=(it["description"] or "").strip(),
+                     created=it["created_at"][:10], topics=it.get("topics", []))
+    r = subprocess.run(["curl", "-sS", "-f", "--retry", "3", AWESOME_DUCKDB], capture_output=True, text=True)
+    listed = repos_in_markdown(r.stdout) if not r.returncode else []
+    for name in listed:
+        seen(name, None, tags=["duckdb"])
+    log(f"awesome-duckdb: {len(listed)} repos" + (f" (curl exit {r.returncode})" if r.returncode else ""))
+
+    # GitHub repos posted to Hacker News in the last 30 days, best story each
+    now = int(time.time())
+    try:
+        stories = best_hn_stories(hn_github_stories(now - 30 * 86400, now + 1))
+    except (RuntimeError, json.JSONDecodeError, KeyError) as e:
+        log(f"hacker news: {e}")
+        stories = {}
+    for name, story in stories.items():
+        rec = seen(name, None)
+        if story["id"] == rec.get("hn", {}).get("id") or story["pts"] >= rec.get("hn", {}).get("pts", -1):
+            rec["hn"] = story
+    log(f"hacker news: {len(stories)} repos, tracked={len(repos)}")
 
     cutoff = str(today - dt.timedelta(days=30))
     repos = {k: v for k, v in repos.items() if v["last_seen"] >= cutoff}
@@ -251,6 +357,7 @@ def main(datadir):
             rec["repo"] = info["nameWithOwner"]
             rec["lang"] = resolve_lang(rec["lang"], (info.get("primaryLanguage") or {}).get("name"))
             rec["desc"] = rec["desc"] or (info["description"] or "").strip()
+            tag(rec, tags_for(rec["repo"], rec["desc"] + " " + (info["description"] or ""), rec["topics"]))
 
     snaps = {}
     for p in snapdir.glob("*.csv"):
@@ -270,7 +377,8 @@ def main(datadir):
             spam += 1
         elif any(gains.values()):
             rows.append({"repo": rec["repo"], "lang": rec["lang"], "desc": rec["desc"], "stars": stars,
-                         "created": rec["created"], "topics": rec["topics"], **gains})
+                         "created": rec["created"], "topics": rec["topics"], **gains,
+                         **{k: rec[k] for k in ("tags", "hn") if rec.get(k)}})
 
     for d in snapshots_to_prune(list(snaps), today):
         (snapdir / f"{d}.csv").unlink()

@@ -11,6 +11,9 @@ A GitHub Action runs `trending.py` every morning (11:17 UTC). It:
 3. Records the star count of every repo seen in the last 30 days in `data/snapshots/`, so later runs
    measure day, week and month gains for repos outside GitHub's top 25.
 
+DuckDB repos in any language (`duckdb` topic, new repos naming it, every repo in [awesome-duckdb](https://github.com/davidgasquez/awesome-duckdb)) are tagged `duckdb` and get a DuckDB chip on the board.
+GitHub repos posted to Hacker News in the last 30 days with 10+ points (HN Algolia API) get an "HN 340 pts" badge and an "On Hacker News" filter.
+
 It writes `data/latest.json` and deploys `site/index.html` with it to GitHub Pages.
 
 Keyword-stuffed bait repos (fake downloads, game and Roblox cheats, crypto sniper bots) are left out of

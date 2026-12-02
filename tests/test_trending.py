@@ -162,3 +162,108 @@ def test_rekey_maps_refreshed_names_back_to_tracking_keys():
     repos = {"old/name": {"repo": "New/Name"}, "a/b": {"repo": "a/b"}}
     live = {"new/name": {"stargazerCount": 5}, "a/b": {"stargazerCount": 7}}
     assert t.rekey(live, repos) == {"old/name": {"stargazerCount": 5}, "a/b": {"stargazerCount": 7}}
+
+
+@pytest.mark.parametrize("url,want", [
+    ("https://github.com/duckdb/duckdb", "duckdb/duckdb"),
+    ("http://www.github.com/duckdb/duckdb/", "duckdb/duckdb"),
+    ("https://github.com/duckdb/duckdb.git", "duckdb/duckdb"),
+    ("https://github.com/duckdb/duckdb/tree/main/extension", "duckdb/duckdb"),
+    ("https://github.com/a/b.c/blob/main/README.md#usage", "a/b.c"),
+    ("https://github.com/a/b?tab=readme-ov-file", "a/b"),
+    ("https://github.com/a/b#readme", "a/b"),
+    ("https://GitHub.com/Owner/Repo", "Owner/Repo"),
+])
+def test_repo_from_url_reads_owner_and_repo(url, want):
+    assert t.repo_from_url(url) == want
+
+
+@pytest.mark.parametrize("url", [
+    "https://gist.github.com/someone/abc123",
+    "https://github.com/someone",
+    "https://github.com/someone/",
+    "https://github.com/",
+    "https://github.com/orgs/duckdb/repositories",
+    "https://github.com/features/copilot",
+    "https://github.com/sponsors/someone",
+    "https://github.com/topics/duckdb",
+    "https://github.com/marketplace/actions/duckdb-setup",
+    "https://github.com/settings/tokens",
+    "https://github.com/apps/dependabot",
+    "https://github.com/collections/machine-learning",
+    "https://github.com/trending/rust",
+    "https://github.com/about/careers",
+    "https://github.com/pricing/plans",
+    "https://github.com/enterprise/trial",
+    "https://github.com/login/oauth",
+    "https://github.com/site/terms",
+    "https://github.com/security/advisories",
+    "https://github.com/readme/stories",
+    "https://github.com/users/someone/projects",
+    "https://github.com/search/advanced",
+    "https://github.com/notifications/beta",
+    "https://github.com/explore/today",
+    "https://github.com/events/universe",
+    "https://notgithub.com/a/b",
+    "https://example.com/?u=https://github.com/a/b",
+    "https://github.com.evil.io/a/b",
+    "https://github.com/a/b%22)%7Bx%7D",
+    "ftp://github.com/a/b",
+    "",
+    None,
+])
+def test_repo_from_url_rejects_non_repo_links(url):
+    assert t.repo_from_url(url) is None
+
+
+def test_best_hn_story_per_repo_keeps_highest_points():
+    hits = [
+        {"objectID": "1", "url": "https://github.com/a/b", "points": 12, "num_comments": 3},
+        {"objectID": "2", "url": "https://github.com/A/B/tree/main", "points": 340, "num_comments": 120},
+        {"objectID": "3", "url": "https://github.com/a/b/issues/9", "points": 40, "num_comments": None},
+        {"objectID": "4", "url": "https://github.com/c/d", "points": None, "num_comments": 0},
+        {"objectID": "5", "url": "https://github.com/orgs/x", "points": 999, "num_comments": 1},
+        {"objectID": "6", "url": None, "points": 50, "num_comments": 1},
+    ]
+    best = t.best_hn_stories(hits)
+    assert {k.lower(): v for k, v in best.items()} == {
+        "a/b": {"pts": 340, "id": 2, "c": 120},
+    }
+
+
+def test_hn_stories_under_ten_points_get_no_badge():
+    hits = [
+        {"objectID": "1", "url": "https://github.com/a/nine", "points": 9, "num_comments": 0},
+        {"objectID": "2", "url": "https://github.com/a/ten", "points": 10, "num_comments": 0},
+    ]
+    assert list(t.best_hn_stories(hits)) == ["a/ten"]
+
+
+@pytest.mark.parametrize("name,desc,topics", [
+    ("duckdb/duckdb", "", []),
+    ("someone/pg_DuckDB", "", []),
+    ("a/b", "An extension for DuckDB.", []),
+    ("a/b", "", ["sql", "duckdb-extension"]),
+])
+def test_duckdb_tag_from_name_description_or_topics(name, desc, topics):
+    assert t.tags_for(name, desc, topics) == ["duckdb"]
+
+
+def test_no_duckdb_mention_no_tag():
+    assert t.tags_for("a/duck", "A duck database, not that one", ["duck", "db"]) == []
+    assert t.tags_for("a/b", None, []) == []
+
+
+def test_repos_in_markdown_finds_each_repo_link_once():
+    md = """# Awesome DuckDB [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+- [DuckDB](https://github.com/duckdb/duckdb) - the database.
+- [Again](https://github.com/duckdb/duckdb/) - same repo, trailing slash.
+- [DuckDB.NET](https://github.com/Giorgi/DuckDB.NET/) - .NET bindings.
+- [Splink](http://github.com/moj-analytical-services/splink) - record linkage.
+- [Kuzu ext](https://github.com/kuzudb/kuzu/tree/master/extension/duckdb), <https://github.com/x/y>
+- [Setup action](https://github.com/marketplace/actions/duckdb-setup)
+- [Profile](https://github.com/davidgasquez) and [gist](https://gist.github.com/u/abc)
+- [Docs](https://duckdb.org/docs)
+"""
+    assert t.repos_in_markdown(md) == ["duckdb/duckdb", "Giorgi/DuckDB.NET", "moj-analytical-services/splink",
+                                       "kuzudb/kuzu", "x/y"]

@@ -59,11 +59,15 @@ h2 { margin: 0; font: 700 26px/1.1 var(--f); font-stretch: 87.5% }
 .tile[aria-pressed=true] { background: var(--ink); color: var(--paper) }
 .tile[aria-pressed=true] .lang span, .tile[aria-pressed=true] .repo { color: inherit; opacity: .75 }
 .tile:focus-visible { outline-offset: -3px }
+.tile .lang .tagname { display: inline-flex; align-items: center; gap: 6px; color: inherit; font-weight: 600 }
+.dot.ring { box-shadow: inset 0 0 0 1px rgb(0 0 0 / .3) }
 
 .seg { display: inline-flex; margin-left: auto; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--surface) }
 .seg button { padding: 5px 11px; white-space: nowrap; border: 0; background: none; color: var(--muted); font-size: 14px; cursor: pointer }
 .seg button + button { border-left: 1px solid var(--rule) }
 .seg button[aria-pressed=true] { background: var(--ink); color: var(--paper) }
+.toggle { padding: 5px 11px; white-space: nowrap; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); color: var(--muted); font-size: 14px; cursor: pointer }
+.toggle[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink) }
 .clear { border: 0; background: none; padding: 0; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 14px }
 
 .list { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px }
@@ -81,6 +85,8 @@ h2 { margin: 0; font: 700 26px/1.1 var(--f); font-stretch: 87.5% }
 .meta { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 13px; color: var(--muted) }
 .meta .l { display: inline-flex; align-items: center; gap: 6px; color: var(--ink) }
 .meta b { font-weight: 600; color: var(--ink) }
+.meta .hn { position: relative; z-index: 1; color: var(--ink); font-weight: 600; text-decoration: none; padding: 0 6px; border: 1px solid var(--rule); border-radius: 4px }
+.meta .hn:hover { text-decoration: underline; text-underline-offset: 2px }
 .dot { width: 9px; height: 9px; border-radius: 50%; flex: none }
 .empty { padding: 40px 18px; text-align: center; color: var(--muted) }
 .more { display: block; margin: 16px auto 0; padding: 9px 18px; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); cursor: pointer }
@@ -100,7 +106,7 @@ details b { color: var(--ink); font-weight: 600 }
   .row { grid-template-columns: 4.6rem minmax(0, 1fr); gap: 2px 12px; padding: 12px 14px }
   .gain .num { font-size: 22px }
 }
-@media (prefers-reduced-motion: no-preference) { .tabs button, .seg button, .tile { transition: background-color .12s, color .12s } }
+@media (prefers-reduced-motion: no-preference) { .tabs button, .seg button, .toggle, .tile { transition: background-color .12s, color .12s } }
 </style>
 </head>
 <body>
@@ -122,7 +128,7 @@ details b { color: var(--ink); font-weight: 600 }
   <section aria-labelledby="boardhead">
     <div class="head">
       <h2 id="boardhead">Top repo in each language</h2>
-      <span class="hint">Pick a language to see its full list.</span>
+      <span class="hint">Pick a language, or DuckDB, to see its full list.</span>
     </div>
     <div class="board" id="board"></div>
   </section>
@@ -138,6 +144,7 @@ details b { color: var(--ink); font-weight: 600 }
         <button type="button" data-src="new">New repos</button>
         <button type="button" data-src="measured">Measured</button>
       </div>
+      <button type="button" class="toggle" id="hn" aria-pressed="false">On Hacker News</button>
     </div>
     <ol class="list" id="list"><li class="empty">Loading repos…</li></ol>
     <button type="button" class="more" id="more" hidden></button>
@@ -148,6 +155,8 @@ details b { color: var(--ink); font-weight: 600 }
     <p><b>GitHub trending.</b> GitHub's own count from <code>github.com/trending/&lt;language&gt;</code> for the day, week and month. Exact, for repos of any age, but at most 25 per language. The all-languages page is read too, which catches repos in languages not tracked here or with no language ("Other").</p>
     <p><b>New repos.</b> Repos created inside the period, found with the GitHub search API. Every star they have arrived inside the period, so the gain is their total. Search doesn't filter like trending does, so some of these are hype or bought stars.</p>
     <p><b>Measured.</b> Each morning the job records the star count of every repo seen in the last 30 days, and the gain is today's count minus the count one period ago. Measured rows appear for Today after 1 day of history, This week after 7 and This month after 30. <span id="days"></span></p>
+    <p><b>DuckDB.</b> Repos in any language whose name, description or topics mention DuckDB, plus every repo linked from <a href="https://github.com/davidgasquez/awesome-duckdb">awesome-duckdb</a>. Found each morning by searching for the <code>duckdb</code> topic and for new repos that mention it.</p>
+    <p><b>Hacker News.</b> GitHub repos posted to Hacker News in the last 30 days, from the <a href="https://hn.algolia.com/api">HN Algolia API</a>. The badge links the repo's highest-scoring story. A repo still needs a star gain in the period to be listed.</p>
     <p><b>Spam.</b> Repos that look like bait are left out: fake downloads, game and Roblox cheats, and crypto sniper bots. They give themselves away by repeating one phrase through the description ("Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio…"), by phrases like "Download Free Windows x64", or by topics such as <code>aimbot</code>, <code>autofarm</code> and <code>sniper-bot</code>.</p>
   </details>
 </div>
@@ -156,6 +165,8 @@ details b { color: var(--ink); font-weight: 600 }
 const COLORS = { Python:"#3572A5", TypeScript:"#3178c6", JavaScript:"#f1e05a", Rust:"#dea584", Go:"#00ADD8", Zig:"#ec915c", C:"#555555", "C++":"#f34b7d", "C#":"#178600", Java:"#b07219", Kotlin:"#A97BFF", Swift:"#F05138", Dart:"#00B4AB", Ruby:"#701516", PHP:"#4F5D95", Elixir:"#6e4a7e", Gleam:"#ffaff3", Haskell:"#5e5086", OCaml:"#ef7a08", Lua:"#000080", Scala:"#c22d40", Julia:"#a270ba", Nix:"#7e7eff", HCL:"#844FBA", Shell:"#89e051", "Jupyter Notebook":"#DA5B0B", Svelte:"#ff3e00", Vue:"#41b883", HTML:"#e34c26", CSS:"#663399", Markdown:"#083fa1", "Objective-C":"#438eff", R:"#198CE7", Perl:"#0298c3", PowerShell:"#012456", Clojure:"#db5855", Erlang:"#B83998", "F#":"#b845fc", "Vim Script":"#199f4b", "Emacs Lisp":"#c065db", Nim:"#ffc200", Crystal:"#000100", Odin:"#60AFFE", Solidity:"#AA6746", Assembly:"#6E4C13", Dockerfile:"#384d54", Astro:"#ff5a03", Mojo:"#ff4c1f" };
 const UNIT = { day: "today", week: "this week", month: "this month" };
 const SRC = ["all", "trending", "new", "measured"];
+// Chips at the front of the board that filter by tag instead of language.
+const TAGS = { DuckDB: { tag: "duckdb", color: "#fff000" } };
 const PAGE = 100;
 const fmt = n => n == null ? "–" : n.toLocaleString("en-US");
 const day = (iso, opts) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { timeZone: "UTC", ...opts });
@@ -165,12 +176,13 @@ const store = { get() { try { return JSON.parse(localStorage.getItem("tbl") || "
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 let rows = [], shown = PAGE;
-const st = Object.assign({ period: "day", lang: "All", src: "all", q: "" }, store.get());
+const st = Object.assign({ period: "day", lang: "All", src: "all", q: "", hn: false }, store.get());
 const url = new URLSearchParams(location.search);
 if (UNIT[url.get("p")]) st.period = url.get("p");
 if (url.has("lang")) st.lang = url.get("lang");
 if (SRC.includes(url.get("src"))) st.src = url.get("src");
 if (url.has("q")) st.q = url.get("q");
+if (url.has("hn")) st.hn = url.get("hn") === "1";
 if (!UNIT[st.period]) st.period = "day";
 if (!SRC.includes(st.src)) st.src = "all";
 
@@ -178,7 +190,9 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 function dot(lang) { const d = el("span", "dot"); d.style.background = COLORS[lang] || "var(--muted)"; return d }
 const plus = n => (n >= 0 ? "+" : "") + fmt(n);
 // Rows with a gain in the current period from the current source. The board and the list both start here.
-const inPeriod = () => rows.filter(r => r[st.period] && (st.src === "all" || r[st.period][1] === st.src));
+const inPeriod = () => rows.filter(r => r[st.period] && (st.src === "all" || r[st.period][1] === st.src) && (!st.hn || r.hn));
+const hasTag = (r, tag) => (r.tags || []).includes(tag);
+const inLang = r => st.lang === "All" || (TAGS[st.lang] ? hasTag(r, TAGS[st.lang].tag) : r.lang === st.lang);
 
 function save() {
   store.set(st);
@@ -187,36 +201,40 @@ function save() {
   if (st.lang !== "All") u.set("lang", st.lang);
   if (st.src !== "all") u.set("src", st.src);
   if (st.q) u.set("q", st.q);
+  if (st.hn) u.set("hn", "1");
   history.replaceState(null, "", u.size ? "?" + u : location.pathname);
 }
 
 function renderBoard() {
-  const p = st.period, best = {}, count = {};
-  inPeriod().forEach(r => {
-    count[r.lang] = (count[r.lang] || 0) + 1;
-    if (!best[r.lang] || r[p][0] > best[r.lang][p][0]) best[r.lang] = r;
-  });
-  if (st.lang !== "All" && !best[st.lang]) st.lang = "All";
+  const p = st.period, best = {}, count = {}, tagBest = {}, tagCount = {}, rs = inPeriod();
+  const top = (m, k, r) => { if (!m[k] || r[p][0] > m[k][p][0]) m[k] = r };
+  rs.forEach(r => { count[r.lang] = (count[r.lang] || 0) + 1; top(best, r.lang, r) });
+  Object.entries(TAGS).forEach(([l, t]) => rs.filter(r => hasTag(r, t.tag)).forEach(r => { tagCount[l] = (tagCount[l] || 0) + 1; top(tagBest, l, r) }));
+  if (st.lang !== "All" && !(TAGS[st.lang] ? tagBest : best)[st.lang]) st.lang = "All";
   const langs = Object.keys(best).sort((a, b) => (a === "Other") - (b === "Other") || best[b][p][0] - best[a][p][0]);
-  const max = Math.max(1, ...langs.map(l => best[l][p][0]));
+  const max = Math.max(1, ...langs.map(l => best[l][p][0]), ...Object.values(tagBest).map(r => r[p][0]));
   $("boardhead").textContent = "Top repo in each language " + UNIT[p];
-  $("board").replaceChildren(...langs.map(l => {
-    const r = best[l], b = el("button", "tile");
-    b.type = "button"; b.dataset.lang = l; b.dataset.repo = r.repo; b.setAttribute("aria-pressed", st.lang === l);
-    b.style.setProperty("--c", COLORS[l] || "var(--muted)");
+  const tile = (l, r, n, tag) => {
+    const b = el("button", tag ? "tile tagtile" : "tile"), color = tag ? TAGS[l].color : COLORS[l];
+    b.type = "button"; b.dataset[tag ? "tag" : "lang"] = tag ? TAGS[l].tag : l; b.dataset.repo = r.repo; b.setAttribute("aria-pressed", st.lang === l);
+    b.style.setProperty("--c", color || "var(--muted)");
     b.style.setProperty("--w", Math.max(0, Math.round(100 * r[p][0] / max)) + "%");
     b.title = r.repo + (r.desc ? "\n" + r.desc : "");
-    const name = el("span", "lang", l); name.append(el("span", null, count[l]));
+    const name = el("span", "lang");
+    if (tag) { const t = el("span", "tagname"), d = dot(); d.style.background = color; d.classList.add("ring"); t.append(d, l); name.append(t) } else name.append(l);
+    name.append(el("span", null, n));
     b.append(name, el("span", "num", plus(r[p][0])), el("span", "repo", r.repo));
     b.onclick = () => {
       st.lang = st.lang === l ? "All" : l; shown = PAGE; update();
-      // update() rebuilt the board, so put keyboard focus back on this language's new tile.
-      $("board").querySelector(`.tile[data-lang="${CSS.escape(l)}"]`)?.focus({ preventScroll: true });
+      // update() rebuilt the board, so put keyboard focus back on this chip's new tile.
+      $("board").querySelector(tag ? `.tile[data-tag="${TAGS[l].tag}"]` : `.tile[data-lang="${CSS.escape(l)}"]`)?.focus({ preventScroll: true });
       const h = $("listhead");
       if (h.getBoundingClientRect().top > innerHeight * 0.6) h.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth" });
     };
     return b;
-  }));
+  };
+  $("board").replaceChildren(...Object.keys(tagBest).map(l => tile(l, tagBest[l], tagCount[l], true)),
+                             ...langs.map(l => tile(l, best[l], count[l], false)));
 }
 
 function source(r) {
@@ -228,7 +246,7 @@ function source(r) {
 
 function renderList() {
   const p = st.period, q = st.q.trim().toLowerCase();
-  const list = inPeriod().filter(r => (st.lang === "All" || r.lang === st.lang) &&
+  const list = inPeriod().filter(r => inLang(r) &&
       (!q || (r.repo + " " + r.desc + " " + (r.topics || []).join(" ")).toLowerCase().includes(q)))
     .sort((a, b) => b[p][0] - a[p][0]);
   $("listtitle").textContent = (st.lang === "All" ? "All languages " : st.lang + " ") + UNIT[p];
@@ -250,6 +268,12 @@ function renderList() {
     const m = el("div", "meta"), l = el("span", "l");
     l.append(dot(r.lang), r.lang);
     m.append(l, el("span", null, fmt(r.stars) + " stars"), source(r));
+    if (r.hn) {
+      const h = el("a", "hn", "HN " + fmt(r.hn.pts) + " pts");
+      h.href = "https://news.ycombinator.com/item?id=" + r.hn.id; h.target = "_blank"; h.rel = "noopener";
+      h.title = fmt(r.hn.c) + " comments on Hacker News";
+      m.append(h);
+    }
     li.append(g, a);
     if (r.desc) li.append(el("p", "desc", r.desc));
     li.append(m); ol.append(li);
@@ -262,6 +286,7 @@ function renderList() {
 function update() {
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.p === st.period));
   document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === st.src));
+  $("hn").setAttribute("aria-pressed", st.hn);
   $("q").value = st.q;
   renderBoard(); renderList(); save();
 }
@@ -269,6 +294,7 @@ function update() {
 document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { st.period = b.dataset.p; shown = PAGE; update() });
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => { st.src = b.dataset.src; shown = PAGE; update() });
 $("q").oninput = e => { st.q = e.target.value; shown = PAGE; renderList(); save() };
+$("hn").onclick = () => { st.hn = !st.hn; shown = PAGE; update() };
 $("clear").onclick = () => { st.lang = "All"; shown = PAGE; update() };
 $("more").onclick = () => { shown += PAGE; renderList() };
 
