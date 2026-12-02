@@ -17,6 +17,7 @@ import re
 import subprocess
 import sys
 import time
+from collections import Counter
 from pathlib import Path
 
 # display name -> (search qualifier, trending slug)
@@ -48,6 +49,11 @@ DESC = re.compile(r'<p class="col-9[^"]*">(.*?)</p>', re.DOTALL)
 TOTAL = re.compile(r'href="/[^"]+/stargazers"[^>]*>.*?</svg>\s*([\d,]+)', re.DOTALL)
 GAIN = re.compile(r"([\d,]+) stars (?:today|this week|this month)")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
+
+SPAM_BAIT = re.compile(r"download free|windows x64 portable|portable studio|keyless luau|auto ?farm|\baimbot\b", re.IGNORECASE)
+SPAM_TOPICS = {"cheat", "cheats", "aimbot", "autofarm", "keyless", "wallhack", "mod-menu", "external-cheat",
+               "roblox-script", "roblox-scripts", "luau-executor", "roblox-executor", "sniper-bot", "mev-bot", "crypto-bot"}
+SPAM_SUFFIX = re.compile(r"-(20\d\d|download|download-pc|portable|keyless|autofarm|pastebin|free|full|installer|github|roblox)$")
 
 
 def num(s):
@@ -102,6 +108,22 @@ def add_hit(hits, key, gain, rank, overall):
 
 def resolve_lang(page_lang, primary):
     return page_lang or primary or "Other"
+
+
+def is_spam(desc, topics):
+    """Keyword-stuffed bait repos: fake downloads, game and Roblox cheats, crypto sniper bots.
+
+    Each rule alone caught only spam on the 2026-12-01 data (258 repos, all created that month).
+    """
+    phrases = [p.strip().lower() for p in desc.split(",") if p.strip()]
+    if len(phrases) >= 3 and (len(set(phrases)) < len(phrases)  # "X, X Windows, X, X"
+                              or sum(p.startswith(phrases[0]) for p in phrases[1:]) >= 2):  # "X, X Bot, X Sniper"
+        return True
+    if SPAM_BAIT.search(desc) or SPAM_TOPICS & set(topics):
+        return True
+    # stuffed topics: three or more on one stem, padded with -2026, -download, -portable...
+    stems = Counter(x.split("-")[0] for x in topics)
+    return bool(stems) and stems.most_common(1)[0][1] >= 3 and any(SPAM_SUFFIX.search(x) for x in topics)
 
 
 def snapshots_to_prune(dates, today, keep=KEEP_DAYS):
@@ -221,14 +243,16 @@ def main(datadir):
             with open(p, newline="") as f:
                 snaps[d] = {r["repo"]: int(r["stars"]) for r in csv.DictReader(f)}
 
-    rows = []
+    rows, spam = [], 0
     for k, info in live.items():
         rec = repos[k]
         stars = info["stargazerCount"]
         created = dt.date.fromisoformat(rec["created"]) if rec["created"] else None
         mine = {d: s[k] for d, s in snaps.items() if k in s}
         gains = {p: period_gain(p, today, stars, created, hits[p].get(k), mine) for p in PERIODS}
-        if any(gains.values()):
+        if any(gains.values()) and is_spam(rec["desc"], rec["topics"]):
+            spam += 1
+        elif any(gains.values()):
             rows.append({"repo": rec["repo"], "lang": rec["lang"], "desc": rec["desc"], "stars": stars,
                          "created": rec["created"], "topics": rec["topics"], **gains})
 
@@ -236,7 +260,7 @@ def main(datadir):
         (snapdir / f"{d}.csv").unlink()
 
     repos_path.write_text(json.dumps(repos, ensure_ascii=False, indent=0, sort_keys=True))
-    meta = {"generated": str(today), "rows": len(rows), "tracked": len(live),
+    meta = {"generated": str(today), "rows": len(rows), "tracked": len(live), "spam_hidden": spam,
             "snapshot_days": len(snaps) + 1, "languages": list(LANGS)}
     (root / "latest.json").write_text(json.dumps({"meta": meta, "rows": rows}, ensure_ascii=False, separators=(",", ":")))
     log(meta)

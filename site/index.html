@@ -3,265 +3,286 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Trending by Language</title>
+<title>Trending by language</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
 <style>
-/* Layout: a leaderboard. Period tabs and language rail on top, one ranked column, star gain on the right. */
+/* One family (Instrument Sans): narrow widths for numbers and names, normal width for reading.
+   The chrome is monochrome so the only colour on the page is GitHub's language colours, on the board. */
 :root {
   color-scheme: light;
-  --bg: #f6f7f9; --surface: #ffffff; --fg: #1b1f27; --muted: #5d6572; --line: #dfe3ea;
-  --accent: #b7791f; --accent-soft: #fbf0dc; --new: #2f6f5e; --new-soft: #e2f1ec;
-  --meas: #4b5fa8; --meas-soft: #e6eaf7;
-  --chip: #eceff4; --chip-on: #1b1f27; --chip-on-fg: #ffffff;
-  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --f-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
-  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --paper: #eef0f3; --surface: #ffffff; --ink: #18202e; --muted: #5b6476; --rule: #d7dbe2; --hover: #f5f6f8;
+  --f: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root {
-  --bg: #12151b; --surface: #191d25; --fg: #e7eaf0; --muted: #9aa3b2; --line: #2a303b;
-  --accent: #e3a94a; --accent-soft: #2e2618; --new: #6cc4a8; --new-soft: #17302a;
-  --meas: #93a6ee; --meas-soft: #1e2440;
-  --chip: #222833; --chip-on: #e7eaf0; --chip-on-fg: #12151b; color-scheme: dark } }
+  color-scheme: dark;
+  --paper: #171b22; --surface: #1f242d; --ink: #e6e9ef; --muted: #98a1b2; --rule: #2e3440; --hover: #262c36 } }
 
 * { box-sizing: border-box }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 var(--f-body);
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px }
-.wrap { max-width: 1040px; margin: 0 auto; display: grid; gap: 18px }
-header { display: grid; gap: 6px }
-h1 { font: 800 clamp(28px, 5vw, 44px)/1.05 var(--f-display); letter-spacing: -0.02em; margin: 0; text-wrap: balance }
-h1 em { font-style: normal; color: var(--accent) }
-.sub { color: var(--muted); margin: 0; max-width: 70ch }
-.stats { display: flex; flex-wrap: wrap; gap: 6px 18px; font: 500 13px var(--f-mono); color: var(--muted) }
-.stats b { color: var(--fg); font-weight: 600 }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.5 var(--f); font-variant-numeric: tabular-nums;
+  padding: 0 max(16px, env(safe-area-inset-right, 0px)) 72px max(16px, env(safe-area-inset-left, 0px)) }
+.wrap { max-width: 1120px; margin: 0 auto }
+button, input { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px }
+.num { font-stretch: 75%; font-weight: 700; letter-spacing: -0.01em }
 
-.best { display: grid; gap: 10px }
-.best h2 { font: 700 20px/1.2 var(--f-display); margin: 0 }
-.best h2 span { font: 400 13px var(--f-mono); color: var(--muted); margin-left: 8px }
-.best ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px }
-.best li { display: grid; grid-template-columns: 2ch minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
-.best .i { font: 600 13px var(--f-mono); color: var(--accent) }
-.best .t { min-width: 0; display: grid }
-.best .t a { font-weight: 600; color: var(--fg); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
-.best .t a:hover { text-decoration: underline }
-.best .t span { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted) }
-.best .g { font: 600 15px var(--f-mono); font-variant-numeric: tabular-nums }
-@media (max-width: 640px) { .best ol { grid-template-columns: minmax(0, 1fr) } }
+header { padding: 40px 0 20px; display: grid; gap: 10px }
+h1 { margin: 0; font: 700 clamp(44px, 8vw, 84px)/.92 var(--f); font-stretch: 75%; letter-spacing: -0.015em }
+.lede { margin: 0; max-width: 62ch; color: var(--muted) }
+.lede b { color: var(--ink); font-weight: 600 }
 
-.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line) }
-.tabs button { font: 600 15px var(--f-body); padding: 10px 14px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--muted); cursor: pointer; margin-bottom: -1px }
-.tabs button[aria-selected=true] { color: var(--fg); border-bottom-color: var(--accent) }
+.bar { position: sticky; top: 0; z-index: 2; background: var(--paper); display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: end;
+  padding: 10px 0 0; border-bottom: 1px solid var(--rule) }
+.tabs { display: flex; gap: 2px }
+.tabs button { padding: 8px 12px 10px; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: none; color: var(--muted); font-weight: 600; cursor: pointer }
+.tabs button[aria-selected=true] { color: var(--ink); border-bottom-color: var(--ink) }
+.bar input { flex: 1 1 240px; margin-bottom: 8px; min-width: 0; padding: 7px 12px; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface) }
 
-.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center }
-.controls input[type=search] { flex: 1 1 220px; min-width: 0; font: inherit; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg) }
-.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface) }
-.seg button { font: 500 13px var(--f-body); padding: 8px 12px; border: 0; background: none; color: var(--muted); cursor: pointer }
-.seg button + button { border-left: 1px solid var(--line) }
-.seg button[aria-pressed=true] { background: var(--chip-on); color: var(--chip-on-fg) }
-button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+section { margin-top: 28px }
+.head { display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; margin-bottom: 12px; scroll-margin-top: 72px }
+h2 { margin: 0; font: 700 26px/1.1 var(--f); font-stretch: 87.5% }
+.hint { color: var(--muted); font-size: 14px }
 
-.langs { display: flex; flex-wrap: wrap; gap: 6px }
-.lang { display: inline-flex; align-items: center; gap: 6px; font: 500 13px var(--f-body); padding: 5px 10px; border-radius: 999px; border: 0; background: var(--chip); color: var(--fg); cursor: pointer }
-.lang .n { font: 400 11px var(--f-mono); color: var(--muted) }
-.lang[aria-pressed=true] { background: var(--chip-on); color: var(--chip-on-fg) }
-.lang[aria-pressed=true] .n { color: inherit; opacity: .7 }
-.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px color-mix(in srgb, var(--fg) 15%, transparent) }
+/* The board: one tile per language, its top repo, and a wash of the language colour as wide as its gain. */
+/* A mosaic: the board draws the top and left edge, each tile its own right and bottom, so the last row ends ragged. */
+.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(172px, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule) }
+.tile { --c: var(--muted); --w: 0%; position: relative; display: grid; gap: 2px; text-align: left; padding: 10px 12px 11px 15px; cursor: pointer; min-width: 0;
+  border: 0; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--c) 22%, var(--surface)) var(--w), var(--surface) var(--w)) }
+.tile::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--c) }
+.tile .lang { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; font-weight: 600 }
+.tile .lang span { color: var(--muted); font-weight: 400 }
+.tile .num { font-size: 30px; line-height: 1 }
+.tile .repo { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.tile:hover { background: linear-gradient(90deg, color-mix(in srgb, var(--c) 32%, var(--surface)) var(--w), var(--hover) var(--w)) }
+.tile[aria-pressed=true] { background: var(--ink); color: var(--paper) }
+.tile[aria-pressed=true] .lang span, .tile[aria-pressed=true] .repo { color: inherit; opacity: .75 }
+.tile:focus-visible { outline-offset: -3px }
 
-.list { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px }
-.row { display: grid; grid-template-columns: 3.2ch minmax(0, 1fr) 9.5rem; gap: 14px; padding: 14px 16px; align-items: start }
-.row + .row { border-top: 1px solid var(--line) }
-.rk { font: 600 13px var(--f-mono); color: var(--muted); text-align: right; padding-top: 2px; font-variant-numeric: tabular-nums }
-.main { min-width: 0; display: grid; gap: 4px }
-.name { font: 600 15px var(--f-body); color: var(--fg); text-decoration: none; overflow-wrap: anywhere }
-.name .owner { font-weight: 400; color: var(--muted) }
-.name:hover { text-decoration: underline }
-.desc { margin: 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere }
-.meta { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font: 400 12px var(--f-mono); color: var(--muted) }
-.meta .l { display: inline-flex; align-items: center; gap: 5px; font-family: var(--f-body) }
-.badge { font: 600 11px var(--f-body); letter-spacing: .03em; text-transform: uppercase; padding: 2px 7px; border-radius: 4px }
-.b-trending { background: var(--accent-soft); color: var(--accent) }
-.b-new { background: var(--new-soft); color: var(--new) }
-.b-measured { background: var(--meas-soft); color: var(--meas) }
-.gain { text-align: right; display: grid; gap: 5px; justify-items: end }
-.gain .v { font: 600 18px var(--f-mono); font-variant-numeric: tabular-nums; color: var(--fg) }
-.gain .u { font: 400 11px var(--f-body); color: var(--muted) }
-.bar { width: 100%; height: 4px; background: var(--chip); border-radius: 2px; overflow: hidden }
-.bar i { display: block; height: 100%; border-radius: 2px }
-.bar.trending i { background: var(--accent) } .bar.new i { background: var(--new) } .bar.measured i { background: var(--meas) }
-.empty { padding: 32px 16px; text-align: center; color: var(--muted) }
-.more { justify-self: center; font: 500 14px var(--f-body); padding: 9px 18px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer }
+.seg { display: inline-flex; margin-left: auto; border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; background: var(--surface) }
+.seg button { padding: 5px 11px; white-space: nowrap; border: 0; background: none; color: var(--muted); font-size: 14px; cursor: pointer }
+.seg button + button { border-left: 1px solid var(--rule) }
+.seg button[aria-pressed=true] { background: var(--ink); color: var(--paper) }
+.clear { border: 0; background: none; padding: 0; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font-size: 14px }
 
-details.how { font-size: 14px; color: var(--muted); max-width: 75ch }
-details.how summary { cursor: pointer; color: var(--fg); font-weight: 600 }
-details.how p { margin: 8px 0 }
-code { font: 13px var(--f-mono) }
+.list { list-style: none; margin: 0; padding: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px }
+.row { position: relative; display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 2px 18px; padding: 13px 18px }
+.row + .row { border-top: 1px solid var(--rule) }
+.row:hover { background: var(--hover) }
+.gain { grid-row: span 3; text-align: right; display: grid; align-content: start }
+.gain .num { font-size: 26px; line-height: 1.05 }
+.gain small { font-size: 12px; color: var(--muted) }
+.name { color: var(--ink); text-decoration: none; font-weight: 600; overflow-wrap: anywhere }
+.name::after { content: ""; position: absolute; inset: 0 }
+.name span { font-weight: 400; color: var(--muted) }
+.row:hover .name { text-decoration: underline; text-underline-offset: 3px }
+.desc { margin: 0; color: var(--muted); font-size: 15px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere }
+.meta { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 13px; color: var(--muted) }
+.meta .l { display: inline-flex; align-items: center; gap: 6px; color: var(--ink) }
+.meta b { font-weight: 600; color: var(--ink) }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none }
+.empty { padding: 40px 18px; text-align: center; color: var(--muted) }
+.more { display: block; margin: 16px auto 0; padding: 9px 18px; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); cursor: pointer }
 
-@media (max-width: 560px) {
-  .row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px }
-  .rk { display: none }
-  .gain { min-width: 5.5rem }
+details { margin-top: 40px; max-width: 72ch; color: var(--muted); font-size: 15px }
+summary { cursor: pointer; color: var(--ink); font-weight: 600 }
+details p { margin: 10px 0 }
+details b { color: var(--ink); font-weight: 600 }
+
+@media (max-width: 640px) {
+  header { padding-top: 28px }
+  .board { grid-auto-flow: column; grid-template-columns: none; grid-template-rows: repeat(2, auto); grid-auto-columns: 44vw;
+    overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain }
+  .tile { scroll-snap-align: start }
+  .seg { margin-left: 0; width: 100%; overflow-x: auto }
+  .seg button { flex: 1 0 auto; padding: 5px 9px }
+  .row { grid-template-columns: 4.6rem minmax(0, 1fr); gap: 2px 12px; padding: 12px 14px }
+  .gain .num { font-size: 22px }
 }
-@media (prefers-reduced-motion: no-preference) { .tabs button, .lang, .seg button { transition: background-color .12s, color .12s } }
+@media (prefers-reduced-motion: no-preference) { .tabs button, .seg button, .tile { transition: background-color .12s, color .12s } }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>Trending <em>by Language</em></h1>
-    <p class="sub">The GitHub repos gaining the most stars, per language, refreshed every morning. Far deeper than GitHub's own 25 per language.</p>
-    <div class="stats" id="stats"><span>Loading data…</span></div>
+    <h1>Trending by language</h1>
+    <p class="lede" id="lede">The GitHub repos gaining the most stars in each language, refreshed every morning, well past GitHub's own top 25.</p>
   </header>
 
-  <section class="best" id="best" hidden>
-    <h2>Best today<span id="bestdate"></span></h2>
-    <ol id="bestlist"></ol>
+  <div class="bar">
+    <div class="tabs" role="tablist" aria-label="Period">
+      <button type="button" role="tab" data-p="day" aria-selected="true">Today</button>
+      <button type="button" role="tab" data-p="week" aria-selected="false">This week</button>
+      <button type="button" role="tab" data-p="month" aria-selected="false">This month</button>
+    </div>
+    <input type="search" id="q" placeholder="Search names, descriptions and topics" aria-label="Search repos">
+  </div>
+
+  <section aria-labelledby="boardhead">
+    <div class="head">
+      <h2 id="boardhead">Top repo in each language</h2>
+      <span class="hint">Pick a language to see its full list.</span>
+    </div>
+    <div class="board" id="board"></div>
   </section>
 
-  <div class="tabs" role="tablist" aria-label="Period">
-    <button type="button" role="tab" data-p="day" aria-selected="true">Today</button>
-    <button type="button" role="tab" data-p="week" aria-selected="false">This week</button>
-    <button type="button" role="tab" data-p="month" aria-selected="false">This month</button>
-  </div>
-
-  <div class="controls">
-    <input type="search" id="q" placeholder="Filter by name, owner, description or topic" aria-label="Filter repos">
-    <div class="seg" role="group" aria-label="Source">
-      <button type="button" data-src="all" aria-pressed="true">All</button>
-      <button type="button" data-src="trending">GitHub trending</button>
-      <button type="button" data-src="new">New repos</button>
-      <button type="button" data-src="measured">Measured</button>
+  <section aria-labelledby="listtitle">
+    <div class="head" id="listhead">
+      <h2 id="listtitle">All languages</h2>
+      <span class="hint" id="count"></span>
+      <button type="button" class="clear" id="clear" hidden>Show all languages</button>
+      <div class="seg" role="group" aria-label="Source">
+        <button type="button" data-src="all" aria-pressed="true">All</button>
+        <button type="button" data-src="trending">GitHub trending</button>
+        <button type="button" data-src="new">New repos</button>
+        <button type="button" data-src="measured">Measured</button>
+      </div>
     </div>
-  </div>
+    <ol class="list" id="list"><li class="empty">Loading repos…</li></ol>
+    <button type="button" class="more" id="more" hidden></button>
+  </section>
 
-  <nav class="langs" id="langs" aria-label="Languages"></nav>
-
-  <ol class="list" id="list"><li class="empty">Loading repos…</li></ol>
-  <button type="button" class="more" id="more" hidden>Show more</button>
-
-  <details class="how">
+  <details>
     <summary>Where the numbers come from</summary>
-    <p><span class="badge b-trending">Trending</span> GitHub's own count from <code>github.com/trending/&lt;language&gt;?since=daily|weekly|monthly</code>. Exact, any repo age, at most 25 per language and period. GitHub's all-languages list is read too, which catches repos in untracked languages or with no language ("Other"); those show "Trending · all languages".</p>
-    <p><span class="badge b-new">New</span> Repos created inside the period, found with the GitHub search API (top 100 per language for the month, top 50 created since yesterday). Every star they have was given inside the period. Search doesn't filter like trending does, so a few may be hype or bought stars.</p>
-    <p><span class="badge b-measured">Measured</span> Each morning the job records the star count of every repo seen in the last 30 days. The gain is today's count minus the count from exactly one period ago, so measured rows appear for Today after 1 day of history, This week after 7 and This month after 30. GitHub no longer publishes when each star was given, so this is the only way to see gains beyond its top 25.</p>
+    <p><b>GitHub trending.</b> GitHub's own count from <code>github.com/trending/&lt;language&gt;</code> for the day, week and month. Exact, for repos of any age, but at most 25 per language. The all-languages page is read too, which catches repos in languages not tracked here or with no language ("Other").</p>
+    <p><b>New repos.</b> Repos created inside the period, found with the GitHub search API. Every star they have arrived inside the period, so the gain is their total. Search doesn't filter like trending does, so some of these are hype or bought stars.</p>
+    <p><b>Measured.</b> Each morning the job records the star count of every repo seen in the last 30 days, and the gain is today's count minus the count one period ago. Measured rows appear for Today after 1 day of history, This week after 7 and This month after 30. <span id="days"></span></p>
+    <p><b>Spam.</b> Repos that look like bait are left out: fake downloads, game and Roblox cheats, and crypto sniper bots. They give themselves away by repeating one phrase through the description ("Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio…"), by phrases like "Download Free Windows x64", or by topics such as <code>aimbot</code>, <code>autofarm</code> and <code>sniper-bot</code>.</p>
   </details>
 </div>
 
 <script>
 const COLORS = { Python:"#3572A5", TypeScript:"#3178c6", JavaScript:"#f1e05a", Rust:"#dea584", Go:"#00ADD8", Zig:"#ec915c", C:"#555555", "C++":"#f34b7d", "C#":"#178600", Java:"#b07219", Kotlin:"#A97BFF", Swift:"#F05138", Dart:"#00B4AB", Ruby:"#701516", PHP:"#4F5D95", Elixir:"#6e4a7e", Gleam:"#ffaff3", Haskell:"#5e5086", OCaml:"#ef7a08", Lua:"#000080", Scala:"#c22d40", Julia:"#a270ba", Nix:"#7e7eff", HCL:"#844FBA", Shell:"#89e051", "Jupyter Notebook":"#DA5B0B", Svelte:"#ff3e00", Vue:"#41b883", HTML:"#e34c26", CSS:"#663399", Markdown:"#083fa1", "Objective-C":"#438eff", R:"#198CE7", Perl:"#0298c3", PowerShell:"#012456", Clojure:"#db5855", Erlang:"#B83998", "F#":"#b845fc", "Vim Script":"#199f4b", "Emacs Lisp":"#c065db", Nim:"#ffc200", Crystal:"#000100", Odin:"#60AFFE", Solidity:"#AA6746", Assembly:"#6E4C13", Dockerfile:"#384d54", Astro:"#ff5a03", Mojo:"#ff4c1f" };
 const UNIT = { day: "today", week: "this week", month: "this month" };
+const SRC = ["all", "trending", "new", "measured"];
 const PAGE = 100;
 const fmt = n => n == null ? "–" : n.toLocaleString("en-US");
+const day = (iso, opts) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { timeZone: "UTC", ...opts });
 const $ = id => document.getElementById(id);
 const store = { get() { try { return JSON.parse(localStorage.getItem("tbl") || "{}") } catch { return {} } },
                 set(v) { try { localStorage.setItem("tbl", JSON.stringify(v)) } catch {} } };
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
-let rows = [], meta = {}, shown = PAGE;
+let rows = [], shown = PAGE;
 const st = Object.assign({ period: "day", lang: "All", src: "all", q: "" }, store.get());
+const url = new URLSearchParams(location.search);
+if (UNIT[url.get("p")]) st.period = url.get("p");
+if (url.has("lang")) st.lang = url.get("lang");
+if (SRC.includes(url.get("src"))) st.src = url.get("src");
+if (url.has("q")) st.q = url.get("q");
+if (!UNIT[st.period]) st.period = "day";
+if (!SRC.includes(st.src)) st.src = "all";
 
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
 function dot(lang) { const d = el("span", "dot"); d.style.background = COLORS[lang] || "var(--muted)"; return d }
-const inPeriod = () => rows.filter(r => r[st.period]);
+const plus = n => (n >= 0 ? "+" : "") + fmt(n);
+// Rows with a gain in the current period from the current source. The board and the list both start here.
+const inPeriod = () => rows.filter(r => r[st.period] && (st.src === "all" || r[st.period][1] === st.src));
 
-function filtered() {
-  const q = st.q.trim().toLowerCase(), p = st.period;
-  return inPeriod().filter(r =>
-    (st.lang === "All" || r.lang === st.lang) &&
-    (st.src === "all" || r[p][1] === st.src) &&
-    (!q || (r.repo + " " + r.desc + " " + (r.topics || []).join(" ")).toLowerCase().includes(q)))
-    .sort((a, b) => b[p][0] - a[p][0]);
+function save() {
+  store.set(st);
+  const u = new URLSearchParams();
+  if (st.period !== "day") u.set("p", st.period);
+  if (st.lang !== "All") u.set("lang", st.lang);
+  if (st.src !== "all") u.set("src", st.src);
+  if (st.q) u.set("q", st.q);
+  history.replaceState(null, "", u.size ? "?" + u : location.pathname);
 }
 
-function renderLangs() {
-  const base = inPeriod(), counts = { All: base.length };
-  base.forEach(r => counts[r.lang] = (counts[r.lang] || 0) + 1);
-  if (st.lang !== "All" && !counts[st.lang]) st.lang = "All";
-  const nav = $("langs"); nav.replaceChildren();
-  const langs = Object.keys(counts).filter(l => l !== "All").sort((a, b) => (a === "Other") - (b === "Other") || counts[b] - counts[a]);
-  ["All", ...langs].forEach(l => {
-    const b = el("button", "lang"); b.type = "button"; b.setAttribute("aria-pressed", st.lang === l);
-    if (l !== "All") b.append(dot(l));
-    b.append(l === "All" ? "All languages" : l, el("span", "n", counts[l]));
-    b.onclick = () => { st.lang = l; shown = PAGE; update() };
-    nav.append(b);
+function renderBoard() {
+  const p = st.period, best = {}, count = {};
+  inPeriod().forEach(r => {
+    count[r.lang] = (count[r.lang] || 0) + 1;
+    if (!best[r.lang] || r[p][0] > best[r.lang][p][0]) best[r.lang] = r;
   });
+  if (st.lang !== "All" && !best[st.lang]) st.lang = "All";
+  const langs = Object.keys(best).sort((a, b) => (a === "Other") - (b === "Other") || best[b][p][0] - best[a][p][0]);
+  const max = Math.max(1, ...langs.map(l => best[l][p][0]));
+  $("boardhead").textContent = "Top repo in each language " + UNIT[p];
+  $("board").replaceChildren(...langs.map(l => {
+    const r = best[l], b = el("button", "tile");
+    b.type = "button"; b.dataset.lang = l; b.dataset.repo = r.repo; b.setAttribute("aria-pressed", st.lang === l);
+    b.style.setProperty("--c", COLORS[l] || "var(--muted)");
+    b.style.setProperty("--w", Math.max(0, Math.round(100 * r[p][0] / max)) + "%");
+    b.title = r.repo + (r.desc ? "\n" + r.desc : "");
+    const name = el("span", "lang", l); name.append(el("span", null, count[l]));
+    b.append(name, el("span", "num", plus(r[p][0])), el("span", "repo", r.repo));
+    b.onclick = () => {
+      st.lang = st.lang === l ? "All" : l; shown = PAGE; update();
+      // update() rebuilt the board, so put keyboard focus back on this language's new tile.
+      $("board").querySelector(`.tile[data-lang="${CSS.escape(l)}"]`)?.focus({ preventScroll: true });
+      const h = $("listhead");
+      if (h.getBoundingClientRect().top > innerHeight * 0.6) h.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth" });
+    };
+    return b;
+  }));
 }
 
-function badge(r) {
+function source(r) {
   const [, how, rank] = r[st.period];
-  if (how === "trending") return el("span", "badge b-trending", rank ? "Trending #" + rank : "Trending · all languages");
-  if (how === "new") return el("span", "badge b-new", "New · " + r.created);
-  return el("span", "badge b-measured", "Measured");
+  if (how === "trending") { const s = el("span"); rank ? s.append(el("b", null, "#" + rank), " on GitHub trending") : s.append("On GitHub trending, all languages"); return s }
+  if (how === "new") return el("span", null, "Created " + day(r.created, { day: "numeric", month: "short" }));
+  return el("span", null, "Measured from daily snapshots");
 }
 
-function render() {
-  const list = filtered(), ol = $("list"), p = st.period; ol.replaceChildren();
-  if (!list.length) { ol.append(el("li", "empty", "No repos match these filters.")); $("more").hidden = true; return }
-  const max = Math.max(1, ...list.map(r => r[p][0]));
-  list.slice(0, shown).forEach((r, i) => {
-    const [gain, how] = r[p];
-    const li = el("li", "row");
-    li.append(el("span", "rk", i + 1));
-    const main = el("div", "main");
+function renderList() {
+  const p = st.period, q = st.q.trim().toLowerCase();
+  const list = inPeriod().filter(r => (st.lang === "All" || r.lang === st.lang) &&
+      (!q || (r.repo + " " + r.desc + " " + (r.topics || []).join(" ")).toLowerCase().includes(q)))
+    .sort((a, b) => b[p][0] - a[p][0]);
+  $("listtitle").textContent = (st.lang === "All" ? "All languages " : st.lang + " ") + UNIT[p];
+  $("count").textContent = fmt(list.length) + (list.length === 1 ? " repo" : " repos");
+  $("clear").hidden = st.lang === "All";
+  const ol = $("list"); ol.replaceChildren();
+  if (!list.length) {
+    ol.append(el("li", "empty", st.q ? `Nothing matches "${st.q}" here. Clear the search or pick another language.` : "No repos from this source in this period yet."));
+    $("more").hidden = true; return;
+  }
+  list.slice(0, shown).forEach(r => {
+    const [gain, how] = r[p], li = el("li", "row");
+    li.dataset.lang = r.lang; li.dataset.repo = r.repo;
+    const g = el("div", "gain");
+    g.append(el("span", "num", plus(gain)), el("small", null, how === "new" ? "since created" : UNIT[p]));
     const [owner, name] = r.repo.split("/");
     const a = el("a", "name"); a.href = "https://github.com/" + r.repo; a.target = "_blank"; a.rel = "noopener";
-    a.append(el("span", "owner", owner + " / "), name);
-    main.append(a);
-    if (r.desc) main.append(el("p", "desc", r.desc));
-    const m = el("div", "meta");
-    const l = el("span", "l"); l.append(dot(r.lang), r.lang); m.append(l);
-    m.append(el("span", null, "★ " + fmt(r.stars) + " total"), badge(r));
-    if (r.topics && r.topics.length) m.append(el("span", null, r.topics.join(" · ")));
-    main.append(m);
-    const g = el("div", "gain");
-    g.append(el("span", "v", (gain >= 0 ? "+" : "") + fmt(gain)), el("span", "u", how === "new" ? "stars since created" : "stars " + UNIT[p]));
-    const bar = el("span", "bar " + how), fill = el("i");
-    fill.style.width = Math.max(2, Math.round(100 * Math.max(0, gain) / max)) + "%"; bar.append(fill); g.append(bar);
-    li.append(main, g); ol.append(li);
+    a.append(el("span", null, owner + "/"), name);
+    const m = el("div", "meta"), l = el("span", "l");
+    l.append(dot(r.lang), r.lang);
+    m.append(l, el("span", null, fmt(r.stars) + " stars"), source(r));
+    li.append(g, a);
+    if (r.desc) li.append(el("p", "desc", r.desc));
+    li.append(m); ol.append(li);
   });
-  $("more").hidden = list.length <= shown;
-  $("more").textContent = `Show more (${fmt(list.length - shown)} left)`;
-}
-
-function renderBest() {
-  const top = rows.filter(r => r.day).sort((a, b) => b.day[0] - a.day[0]).slice(0, 10);
-  if (!top.length) return;
-  const ol = $("bestlist"); ol.replaceChildren();
-  top.forEach((r, i) => {
-    const li = el("li"), t = el("div", "t");
-    const a = el("a", null, r.repo); a.href = "https://github.com/" + r.repo; a.target = "_blank"; a.rel = "noopener"; a.title = r.desc || r.repo;
-    const sub = el("span"); sub.append(dot(r.lang), r.lang + (r.desc ? " · " + r.desc : ""));
-    sub.style.overflow = "hidden"; sub.style.whiteSpace = "nowrap"; sub.style.textOverflow = "ellipsis"; sub.style.display = "block";
-    t.append(a, sub);
-    li.append(el("span", "i", i + 1), t, el("span", "g", "+" + fmt(r.day[0])));
-    ol.append(li);
-  });
-  $("bestdate").textContent = meta.generated;
-  $("best").hidden = false;
+  const left = list.length - shown;
+  $("more").hidden = left <= 0;
+  $("more").textContent = `Show ${fmt(Math.min(PAGE, left))} more (${fmt(left)} left)`;
 }
 
 function update() {
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.p === st.period));
   document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === st.src));
   $("q").value = st.q;
-  renderLangs(); render(); store.set(st);
+  renderBoard(); renderList(); save();
 }
 
 document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { st.period = b.dataset.p; shown = PAGE; update() });
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => { st.src = b.dataset.src; shown = PAGE; update() });
-$("q").oninput = e => { st.q = e.target.value; shown = PAGE; render(); store.set(st) };
-$("more").onclick = () => { shown += PAGE; render() };
+$("q").oninput = e => { st.q = e.target.value; shown = PAGE; renderList(); save() };
+$("clear").onclick = () => { st.lang = "All"; shown = PAGE; update() };
+$("more").onclick = () => { shown += PAGE; renderList() };
 
 fetch("latest.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() }).then(d => {
-  rows = d.rows; meta = d.meta;
-  const s = $("stats"); s.replaceChildren();
-  [["Updated", meta.generated], ["Repos tracked", fmt(meta.tracked)], ["Languages", new Set(rows.map(r => r.lang)).size], ["Days of history", meta.snapshot_days]]
-    .forEach(([k, v]) => { const sp = el("span", null, k + " "); sp.append(el("b", null, v)); s.append(sp) });
-  renderBest();
+  rows = d.rows;
+  const langs = new Set(rows.map(r => r.lang)).size, lede = $("lede");
+  lede.replaceChildren("The GitHub repos gaining the most stars in each language, well past GitHub's own top 25. Updated ",
+    el("b", null, day(d.meta.generated, { weekday: "long", day: "numeric", month: "long" })), " from ",
+    el("b", null, fmt(d.meta.tracked)), " repos across ", el("b", null, langs), " languages.");
+  if (d.meta.spam_hidden) lede.append(" ", el("b", null, fmt(d.meta.spam_hidden)), " spam repos are hidden.");
+  $("days").textContent = `There ${d.meta.snapshot_days === 1 ? "is 1 day" : "are " + d.meta.snapshot_days + " days"} of history so far.`;
   update();
 }).catch(err => {
   $("list").replaceChildren(el("li", "empty", "Couldn't load latest.json (" + err.message + "). Reload the page to try again."));
-  $("stats").textContent = "";
 });
 </script>
 </body>

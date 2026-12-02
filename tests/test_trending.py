@@ -1,6 +1,8 @@
 import datetime as dt
 from pathlib import Path
 
+import pytest
+
 import trending as t
 
 FIX = Path(__file__).parent / "fixtures" / "trending_rust_daily.html"
@@ -68,6 +70,44 @@ def test_lang_comes_from_the_trending_page_else_github_else_other():
     assert t.resolve_lang("Rust", "C") == "Rust"
     assert t.resolve_lang(None, "Markdown") == "Markdown"
     assert t.resolve_lang(None, None) == "Other"
+
+
+SPAM = {  # real repos from the 2026-12-01 run, one per family of spam
+    "repeated phrase": ("Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+                        ["pro", "pro-tools", "pro-tools-2026", "pro-tools-audio", "pro-tools-audio-suite"]),
+    "echoed phrase": ("GMGN Sniper Bot, GMGN Sniper Bot Trading Bot, GMGN Sniper Bot Sniper Bot Copy Trade MEV CLI, Gmgn Sniper Bot Mev Open Source", []),
+    "download bait": ("pkg-config-lite Pro Portable Setup Studio, pkg-config-lite Download Free Windows x64", []),
+    "auto farm": ("Brookhaven Rp Auto Farm Macro Pc Autofarm Script", []),
+    "aimbot in prose": ("VOXI launcher - utility menu   Aimbot / ESP / Radar free", []),
+    "cheat topic": ("Valorant External", ["cheat", "comfyui", "cuda", "download", "external"]),
+    "crypto bot topic": ("Trading", ["bot", "bundler", "cli", "copy-trading", "crypto-bot"]),
+    "stuffed topics": ("Atlas VPN Premium for Windows 10/11. Encrypts your internet traffic.",
+                       ["atlas", "atlas-vpn", "atlas-vpn-free", "atlas-vpn-installer", "atlas-vpn-premium"]),
+}
+REAL = {
+    "hack in prose": ("Honeypots that hack the hacking agent back", []),
+    "game source": ("The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three.",
+                    ["half-life", "half-life-2", "portal-2", "portal2", "steam"]),
+    "security tool": ("A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands", []),
+    "crypto project": ("Open-source market event engine. Solana, Robinhood Chain, and file imports become one record.",
+                       ["blockchain", "cli", "cryptocurrency", "defi", "ethereum"]),
+    "rust executor": ("A small async executor, built on io_uring", ["async", "executor", "rust"]),
+    "advent of code": ("My solutions", ["advent-of-code", "advent-of-code-2026", "aoc", "rust"]),
+    "esp32 and trainers": ("Firmware", ["esp", "esp32", "embedded", "trainer"]),
+    "react family": ("Hooks, components, and utilities", ["react", "react-native", "react-hooks", "react-components"]),
+    "plain list": ("Fast, small, safe, and portable", []),
+    "empty": ("", []),
+}
+
+
+@pytest.mark.parametrize("kind", SPAM)
+def test_is_spam_catches_each_family(kind):
+    assert t.is_spam(*SPAM[kind])
+
+
+@pytest.mark.parametrize("kind", REAL)
+def test_is_spam_leaves_real_projects(kind):
+    assert not t.is_spam(*REAL[kind])
 
 
 def test_snapshots_older_than_keep_window_are_pruned():
