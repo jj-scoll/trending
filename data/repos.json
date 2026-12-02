@@ -8882,6 +8882,19 @@
 "payload"
 ]
 },
+"diyforfun/ps5-cn-home": {
+"created": "2026-12-02",
+"desc": "日版锁区 PS5 一键切换简体/繁体中文系统语言，并静默快速返回主页的 ELF payload",
+"lang": "C++",
+"last_seen": "2026-12-02",
+"repo": "diyforfun/ps5-cn-home",
+"topics": [
+"gohome",
+"ps5",
+"ps5-jailbreak",
+"ps5-lang"
+]
+},
 "diygod/pinky": {
 "created": "2026-11-06",
 "desc": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
@@ -26663,6 +26676,20 @@
 "mini-war-roblox"
 ]
 },
+"pablosguajardo/aaai": {
+"created": "2026-11-14",
+"desc": "Android Auto Apps Installer Make any app run on Android Auto",
+"lang": "Kotlin",
+"last_seen": "2026-12-02",
+"repo": "pablosguajardo/AAAI",
+"topics": [
+"android-auto",
+"apk-installer",
+"carstream",
+"fermata-auto",
+"youtube-android-auto"
+]
+},
 "pachterlab/fignimble": {
 "created": "2026-11-16",
 "desc": "Multi-panel figures for publication, assembled from Python: edit on a canvas, in code, or with a coding agent",
@@ -31020,6 +31047,20 @@
 "desktop-app",
 "productivity",
 "software"
+]
+},
+"saxenamadhav72/asana-desktop-advanced": {
+"created": "2026-11-28",
+"desc": "Asana Desktop Advanced for Windows 10/11. Organizes team projects, assigns tasks and tracks deadlines across boards and timelines, giving you a dedicated desktop workspace for planning work and monitoring progress without a browser tab.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "Saxenamadhav72/asana-desktop-advanced",
+"topics": [
+"advanced",
+"advanced-paste",
+"advanced-rag",
+"advancedeast",
+"asana"
 ]
 },
 "sayed-imran/agent-platform-demo": {
@@ -36190,6 +36231,14 @@
 "player-video"
 ]
 },
+"useverdict/verdict": {
+"created": "2026-12-01",
+"desc": "the logic to sql compiler for authorization",
+"lang": "TypeScript",
+"last_seen": "2026-12-02",
+"repo": "useverdict/verdict",
+"topics": []
+},
 "ushoxa/hi-cyber-con-2026-ctf": {
 "created": "2026-11-02",
 "desc": "Complete HI Cyber Con 2026 / HI CyberCon CTF collection: all 69 challenges documented with writeups, credited solution summaries & solver scripts. Fr4ctur3 (Only_AI), 2nd of 1,119 teams. Web, pwn, crypto, reverse engineering, forensics, OSINT, steg, blockchain, hardware & AI.",
@@ -36292,6 +36341,20 @@
 "claude-code",
 "code-review",
 "developer-tools"
+]
+},
+"valentinaapp359/superantispyware-pro": {
+"created": "2026-11-28",
+"desc": "Superantispyware Pro for Windows 10/11. Scans for and removes spyware, adware, trojans, and other malware, and blocks malicious processes in real time to keep your PC clean and responsive.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "Valentinaapp359/superantispyware-pro",
+"topics": [
+"superantispyware",
+"superantispyware-free",
+"superantispyware-installer",
+"superantispyware-pro",
+"superantispyware-pro-download"
 ]
 },
 "valeria-org/architectura": {
@@ -38500,6 +38563,20 @@
 "recomp"
 ]
 },
+"xkiller2006y/cloudstream-pro": {
+"created": "2026-12-01",
+"desc": "CloudStream Pro — Hardened Android & TV media hub with iOS Liquid Glass UI, Media3 + libass playback, Multi-Tier DoH DNS, and Waves 1-4 security & concurrency fixes.",
+"lang": "Kotlin",
+"last_seen": "2026-12-02",
+"repo": "XKILLER2006Y/cloudstream-pro",
+"topics": [
+"android",
+"android-tv",
+"cloudstream",
+"exoplayer",
+"jetpack-compose"
+]
+},
 "xmz28/carwithin": {
 "created": "2026-11-14",
 "desc": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
@@ -40083,6 +40160,14 @@
 "lang": "Swift",
 "last_seen": "2026-12-02",
 "repo": "zxfccmm4/tamio",
+"topics": []
+},
+"zxfsadly/chinese-writing-skills": {
+"created": "2026-12-02",
+"desc": "通用中文写作去模板技巧：自然叙事、对白、删冗、改写示例与本地文本检查。",
+"lang": "Python",
+"last_seen": "2026-12-02",
+"repo": "zxfsadly/chinese-writing-skills",
 "topics": []
 },
 "zxrah787/typecho-theme-cynicism": {
