@@ -1685,6 +1685,14 @@
 "powershell"
 ]
 },
+"alfonsocampodonico/laravel-rust-port": {
+"created": "2026-12-02",
+"desc": "Claude Code skill for porting Laravel PHP apps to Laravel for Rust",
+"lang": "Shell",
+"last_seen": "2026-12-02",
+"repo": "AlfonsoCampodonico/laravel-rust-port",
+"topics": []
+},
 "alfredazada27/microsoft-excel-talerin": {
 "created": "2026-11-27",
 "desc": "Workbook automation through formula-driven workflows - structured data handling with calculation",
@@ -3156,6 +3164,20 @@
 "last_seen": "2026-12-02",
 "repo": "arthelokyo/astrowind",
 "topics": []
+},
+"arturomeneses100/levitador-hidrodinamico-pwm": {
+"created": "2026-12-02",
+"desc": "Levitador hidrodinamico v2: altura de una pelota sobre un chorro de agua regulando la potencia de la bomba (PWM + buck) con PIC18F4550 y Python. Modalidades con y sin camara. Practica de control embebido.",
+"lang": "Python",
+"last_seen": "2026-12-02",
+"repo": "arturomeneses100/levitador-hidrodinamico-pwm",
+"topics": [
+"aruco",
+"buck-converter",
+"calibracion",
+"ccs-c",
+"educacion"
+]
 },
 "asaberui1/food": {
 "created": "2026-11-17",
@@ -6260,6 +6282,14 @@
 "facefusion-installer"
 ]
 },
+"cloud-dark/sekawan": {
+"created": "2026-12-01",
+"desc": "Sekawan - Seira kontrol WhatsApp: skill template + CLI agar agen AI bisa mengelola WhatsApp lewat whatsmeow",
+"lang": "Go",
+"last_seen": "2026-12-02",
+"repo": "Cloud-Dark/sekawan",
+"topics": []
+},
 "cloudflare/oxlint-config": {
 "created": "2026-11-19",
 "desc": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
@@ -8055,11 +8085,17 @@
 },
 "deemo0666/pallas-agent": {
 "created": "2026-11-14",
-"desc": "An personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone, iPad, and Mac.",
+"desc": "A personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone, iPad, and Mac.",
 "lang": "Swift",
 "last_seen": "2026-12-02",
 "repo": "deemo0666/pallas-agent",
-"topics": []
+"topics": [
+"ai-agent",
+"ai-assistant",
+"deepseek-harness",
+"ios",
+"ipad"
+]
 },
 "deenukhan/animation-styles": {
 "created": "2026-11-10",
@@ -9225,6 +9261,20 @@
 "uniswap-v4",
 "uniswap-v4-2026",
 "uniswap-v4-mev"
+]
+},
+"doveide/dove": {
+"created": "2026-12-01",
+"desc": "The code editor with an agent team built in. Native, written in Rust, free and open source.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "doveide/dove",
+"topics": [
+"ai-agents",
+"code-editor",
+"coding-agent",
+"gpui",
+"ide"
 ]
 },
 "doyundorsey35/southwest-florida-script-hub": {
@@ -15316,6 +15366,20 @@
 "repo": "id577/FS25_AdvancedDamageSystem",
 "topics": []
 },
+"ideasglow/ideasglow-studio": {
+"created": "2026-12-02",
+"desc": "Open-source creative frontend for AI video generation, short-drama production, infinite node canvas, and 3D previs direction.",
+"lang": "TypeScript",
+"last_seen": "2026-12-02",
+"repo": "ideasglow/ideasglow-studio",
+"topics": [
+"3d-previs",
+"agent-skills",
+"ai-filmmaking",
+"ai-video",
+"claude-code-skills"
+]
+},
 "idoltoptop2501-star/aiwed": {
 "created": "2026-12-01",
 "desc": "AI Wed",
@@ -16164,6 +16228,14 @@
 "cli"
 ]
 },
+"jabe1122/hyperos4-estkme-esim-lpa": {
+"created": "2026-11-07",
+"desc": "Xiaomi HyperOS 4 physical removable eSIM (ESTKme) adaptation module, OMAPI SIM2 bridge, and system LPA integration",
+"lang": "Java",
+"last_seen": "2026-12-02",
+"repo": "jabe1122/HyperOS4-ESTKme-eSIM-LPA",
+"topics": []
+},
 "jackfrued/python-100-days": {
 "created": "2018-03-01",
 "desc": "Python - 100天从新手到大师",
@@ -16329,6 +16401,14 @@
 "apexleg-hack"
 ]
 },
+"james-shuai/saillet": {
+"created": "2026-12-02",
+"desc": "Saillet (轻帆) — A lighter way to ship. Unified, security-first DevSecOps & Application Delivery platform in Go and Vue 3.",
+"lang": "Go",
+"last_seen": "2026-12-02",
+"repo": "James-shuai/saillet",
+"topics": []
+},
 "jamesondh/chimera-vocal-synth": {
 "created": "2026-11-05",
 "desc": "the ultimate vocal synthesizer - sing, speak, beatbox, and more",
@@ -16425,6 +16505,14 @@
 "lang": "PowerShell",
 "last_seen": "2026-12-02",
 "repo": "Jason-Ender/WeBot",
+"topics": []
+},
+"jasontitus/dsv41-loop-eval": {
+"created": "2026-12-01",
+"desc": "DeepSeek-V4.1 Looped Reasoning (R5-A) 1-command eval kit for M3 Ultra & DGX Sparks",
+"lang": "Python",
+"last_seen": "2026-12-02",
+"repo": "jasontitus/dsv41-loop-eval",
 "topics": []
 },
 "jasonxu114514/aws-quickwork-2api": {
@@ -16838,6 +16926,14 @@
 "firefox-customization",
 "nova"
 ]
+},
+"jiejie567/i2ekf-lo": {
+"created": "2026-12-01",
+"desc": "Refactored & optimized I2EKF-LO (iVox spatial hash, generic PointCloud2, robust Huber IRLS, native ROS 2 Jazzy & ROS 1 support)",
+"lang": "C++",
+"last_seen": "2026-12-02",
+"repo": "jiejie567/I2EKF-LO",
+"topics": []
 },
 "jijiang2333/dy778": {
 "created": "2026-11-02",
@@ -20754,6 +20850,14 @@
 "game-development"
 ]
 },
+"lunfengchen/kanxue-cli": {
+"created": "2026-12-02",
+"desc": "",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "LunFengChen/kanxue-cli",
+"topics": []
+},
 "luobinger/perkradar": {
 "created": "2026-11-08",
 "desc": "PerkRadar — A self-hosted deals aggregator that fetches freebies, limited-time offers, and discounts from multiple sources every two hours, with source status tracking, expiration handling, and personal bookmarks.",
@@ -21742,6 +21846,20 @@
 "flutter",
 "golang",
 "helm"
+]
+},
+"mattypark/claude-seats": {
+"created": "2026-11-06",
+"desc": "Six Claude Code sessions in one tmux window, talking to each other in a room while they build your app. One command to set up, one prompt to split your rambling into six seat prompts, scripts that keep six writers safe in one repo.",
+"lang": "Shell",
+"last_seen": "2026-12-02",
+"repo": "mattypark/claude-seats",
+"topics": [
+"ai-coding",
+"anthropic",
+"claude-code",
+"developer-tools",
+"mcp"
 ]
 },
 "mattzcarey/everystate": {
@@ -28566,6 +28684,20 @@
 "repo": "rainman016/ai-collab-dev-scaffold",
 "topics": []
 },
+"rainview-ovo/better-coloros": {
+"created": "2026-12-02",
+"desc": "为 ColorOS 16 打造的系统增强与细节优化的 Xposed 模块",
+"lang": "Kotlin",
+"last_seen": "2026-12-02",
+"repo": "RainView-ovo/better-coloros",
+"topics": [
+"android",
+"coloros",
+"coloros-16",
+"coloros16",
+"jetpack-compose"
+]
+},
 "rainyzhou2/sreagentharness": {
 "created": "2026-11-06",
 "desc": "Self-hosted, multi-tenant agent harness for SRE incident diagnosis — risk-gated tool approvals, durable resumable runs, audit trail, model gateway, MCP tools, and a native desktop chat client. Written in Go.",
@@ -29312,6 +29444,20 @@
 "repo": "rit3zh/expo-glass-custom-menu",
 "topics": []
 },
+"rituwijaya/topaz-video-ai-5": {
+"created": "2026-11-28",
+"desc": "Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K, removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "Rituwijaya/topaz-video-ai-5",
+"topics": [
+"topaz",
+"topaz-ai",
+"topaz-api",
+"topaz-em",
+"topaz-id"
+]
+},
 "riveran0226/windows-explorer-blur-mica": {
 "created": "2026-11-27",
 "desc": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
@@ -29689,6 +29835,20 @@
 "last_seen": "2026-12-02",
 "repo": "Ron-warrior/halcora",
 "topics": []
+},
+"ronalde2781/pictory-ai-pro": {
+"created": "2026-11-28",
+"desc": "Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips with AI, auto captions and voiceover, then exports them for social media and presentations.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "ronalde2781/pictory-ai-pro",
+"topics": [
+"pictory-ai",
+"pictory-ai-download",
+"pictory-ai-free",
+"pictory-ai-installer",
+"pictory-ai-pro"
+]
 },
 "rookieenough/jio-datsugoku": {
 "created": "2026-11-10",
@@ -30078,7 +30238,7 @@
 },
 "rusty4444/ares": {
 "created": "2026-05-27",
-"desc": "Ares (formerly Hermes Android) - Android client for Hermes Agent. Chat with your Hermes sessions from a phone or tablet over local Wi-Fi or a private Tailscale network.",
+"desc": "Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad, Mac and Windows. Chat with your own Hermes from any screen.",
 "lang": "Dart",
 "last_seen": "2026-12-02",
 "repo": "rusty4444/ares",
@@ -30345,7 +30505,7 @@
 "created": "2026-11-28",
 "desc": "Sandra Platinum 2026 for Windows 10/11. Benchmarks and stress-tests your PC hardware with synthetic CPU, memory, cache and GPU workloads, then compares scores against reference systems to spot bottlenecks and verify overclocking gains.",
 "lang": "Rust",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-02",
 "repo": "Sah1nmichael05/sandra-platinum-2026",
 "topics": [
 "desktop-app",
@@ -32104,6 +32264,14 @@
 "repo": "Sjj1024/PakePlus",
 "topics": []
 },
+"sjwqzjjx/sjstats": {
+"created": "2026-12-02",
+"desc": "",
+"lang": "Swift",
+"last_seen": "2026-12-02",
+"repo": "sjwqzjjx/sjstats",
+"topics": []
+},
 "skid-technology/opendoomsday": {
 "created": "2026-11-28",
 "desc": "Free but doesn't bypass anything in big 2026",
@@ -33599,6 +33767,20 @@
 "repo": "suryar113/fn-on-mac",
 "topics": []
 },
+"susanwojcik2004/dreamweaver-2026": {
+"created": "2026-11-28",
+"desc": "Dreamweaver 2026 for Windows 10/11. Builds responsive websites and web apps with a visual design canvas, live code editing and real-time browser previews, so you can design, code and publish pages without switching between separate tools.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "susanwojcik2004/dreamweaver-2026",
+"topics": [
+"desktop-app",
+"dreamweaver",
+"dreamweaver-2026",
+"dreamweaver-2026-download",
+"dreamweaver-2026-free"
+]
+},
 "suversal/wrappin": {
 "created": "2026-09-14",
 "desc": "iOS 27+ 本机虚拟定位与步行路线测试工具",
@@ -34411,6 +34593,20 @@
 "repo": "terraform-google-modules/terraform-google-project-factory",
 "topics": []
 },
+"terrysolutions/lightshot-pro": {
+"created": "2026-11-28",
+"desc": "Lightshot Pro for Windows 10/11. Captures screenshots with a quick selection tool, then edits and annotates them with arrows and text before uploading to share a link or copying to the clipboard.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "TerrySolutions/lightshot-pro",
+"topics": [
+"lightshot",
+"lightshot-free",
+"lightshot-installer",
+"lightshot-pro",
+"lightshot-pro-download"
+]
+},
 "terseai/browser-tmux": {
 "created": "2026-11-30",
 "desc": "Run a fully functional remote tmux session from your browser",
@@ -35012,6 +35208,20 @@
 "last_seen": "2026-12-02",
 "repo": "tm3u/OpenKaraoke",
 "topics": []
+},
+"tobennapavlov73/character-animator-2026": {
+"created": "2026-11-28",
+"desc": "Character Animator 2026 for Windows 10/11. Animates 2D characters in real time using your webcam and microphone to capture facial expressions, lip sync and gestures, then exports scenes for livestreams or video projects.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "tobennapavlov73/character-animator-2026",
+"topics": [
+"animator",
+"character",
+"character-acting",
+"character-ai",
+"character-ai-2025"
+]
 },
 "tobi/dgx-station-autoresearch": {
 "created": "2026-12-01",
