@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Trending by language</title>
+<link rel="alternate" type="application/rss+xml" title="Trending by language" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
@@ -87,6 +88,7 @@ h2 { margin: 0; font: 700 26px/1.1 var(--f); font-stretch: 87.5% }
 .meta b { font-weight: 600; color: var(--ink) }
 .meta .hn { position: relative; z-index: 1; color: var(--ink); font-weight: 600; text-decoration: none; padding: 0 6px; border: 1px solid var(--rule); border-radius: 4px }
 .meta .hn:hover { text-decoration: underline; text-underline-offset: 2px }
+.meta .newmark { color: var(--paper); background: var(--ink); font-weight: 600; padding: 0 6px; border-radius: 4px }
 .dot { width: 9px; height: 9px; border-radius: 50%; flex: none }
 .empty { padding: 40px 18px; text-align: center; color: var(--muted) }
 .more { display: block; margin: 16px auto 0; padding: 9px 18px; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); cursor: pointer }
@@ -128,7 +130,7 @@ details b { color: var(--ink); font-weight: 600 }
   <section aria-labelledby="boardhead">
     <div class="head">
       <h2 id="boardhead">Top repo in each language</h2>
-      <span class="hint">Pick a language, or DuckDB, to see its full list.</span>
+      <span class="hint">Pick a language, or a topic (DuckDB, MCP, IaC, Nix), to see its full list.</span>
     </div>
     <div class="board" id="board"></div>
   </section>
@@ -145,6 +147,7 @@ details b { color: var(--ink); font-weight: 600 }
         <button type="button" data-src="measured">Measured</button>
       </div>
       <button type="button" class="toggle" id="hn" aria-pressed="false">On Hacker News</button>
+      <button type="button" class="toggle" id="new" aria-pressed="false" hidden>New since last visit</button>
     </div>
     <ol class="list" id="list"><li class="empty">Loading repos…</li></ol>
     <button type="button" class="more" id="more" hidden></button>
@@ -155,7 +158,9 @@ details b { color: var(--ink); font-weight: 600 }
     <p><b>GitHub trending.</b> GitHub's own count from <code>github.com/trending/&lt;language&gt;</code> for the day, week and month. Exact, for repos of any age, but at most 25 per language. The all-languages page is read too, which catches repos in languages not tracked here or with no language ("Other").</p>
     <p><b>New repos.</b> Repos created inside the period, found with the GitHub search API. Every star they have arrived inside the period, so the gain is their total. Search doesn't filter like trending does, so some of these are hype or bought stars.</p>
     <p><b>Measured.</b> Each morning the job records the star count of every repo seen in the last 30 days, and the gain is today's count minus the count one period ago. Measured rows appear for Today after 1 day of history, This week after 7 and This month after 30. <span id="days"></span></p>
-    <p><b>DuckDB.</b> Repos in any language whose name, description or topics mention DuckDB, plus every repo linked from <a href="https://github.com/davidgasquez/awesome-duckdb">awesome-duckdb</a>. Found each morning by searching for the <code>duckdb</code> topic and for new repos that mention it.</p>
+    <p><b>Topics.</b> Repos in any language whose name, description or topics mention DuckDB, MCP (Model Context Protocol), IaC (Terraform, OpenTofu, Terragrunt) or Nix. DuckDB also takes every repo linked from <a href="https://github.com/davidgasquez/awesome-duckdb">awesome-duckdb</a>. Found each morning by searching for the <code>duckdb</code>, <code>mcp</code>, <code>terraform</code> and <code>nix</code> topics and for new repos that mention them.</p>
+    <p><b>New since last visit.</b> Your browser remembers which repos were listed the last time you came, on an earlier day, and marks the rest New. It's stored only in this browser. The toggle appears from your second day of visits.</p>
+    <p><b>RSS.</b> <a href="feed.xml">feed.xml</a> has the 30 repos gaining the most stars today. A feed reader shows each repo once.</p>
     <p><b>Hacker News.</b> GitHub repos posted to Hacker News in the last 30 days, from the <a href="https://hn.algolia.com/api">HN Algolia API</a>. The badge links the repo's highest-scoring story. A repo still needs a star gain in the period to be listed.</p>
     <p><b>Spam.</b> Repos that look like bait are left out: fake downloads, game and Roblox cheats, and crypto sniper bots. They give themselves away by repeating one phrase through the description ("Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio…"), by phrases like "Download Free Windows x64", or by topics such as <code>aimbot</code>, <code>autofarm</code> and <code>sniper-bot</code>.</p>
   </details>
@@ -166,7 +171,8 @@ const COLORS = { Python:"#3572A5", TypeScript:"#3178c6", JavaScript:"#f1e05a", R
 const UNIT = { day: "today", week: "this week", month: "this month" };
 const SRC = ["all", "trending", "new", "measured"];
 // Chips at the front of the board that filter by tag instead of language.
-const TAGS = { DuckDB: { tag: "duckdb", color: "#fff000" } };
+const TAGS = { DuckDB: { tag: "duckdb", color: "#fff000" }, MCP: { tag: "mcp", color: "#e8590c" },
+               IaC: { tag: "iac", color: "#7048e8" }, Nix: { tag: "nix", color: "#5277c3" } };
 const PAGE = 100;
 const fmt = n => n == null ? "–" : n.toLocaleString("en-US");
 const day = (iso, opts) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { timeZone: "UTC", ...opts });
@@ -176,13 +182,24 @@ const store = { get() { try { return JSON.parse(localStorage.getItem("tbl") || "
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 let rows = [], shown = PAGE;
-const st = Object.assign({ period: "day", lang: "All", src: "all", q: "", hn: false }, store.get());
+// Repos (lowercased) in the data of the last visit made on an earlier data day; null on a first visit.
+let before = null;
+function visit(d) {
+  const now = d.rows.map(r => r.repo.toLowerCase());
+  let s = null; try { s = JSON.parse(localStorage.getItem("tbl-seen")) } catch {}
+  if (s && s.gen === d.meta.generated) { if (s.before) before = new Set(s.before); return }
+  if (s) before = new Set(s.now);
+  try { localStorage.setItem("tbl-seen", JSON.stringify({ gen: d.meta.generated, now, before: s ? s.now : null })) } catch {}
+}
+const isNew = r => before && !before.has(r.repo.toLowerCase());
+const st = Object.assign({ period: "day", lang: "All", src: "all", q: "", hn: false, new: false }, store.get());
 const url = new URLSearchParams(location.search);
 if (UNIT[url.get("p")]) st.period = url.get("p");
 if (url.has("lang")) st.lang = url.get("lang");
 if (SRC.includes(url.get("src"))) st.src = url.get("src");
 if (url.has("q")) st.q = url.get("q");
 if (url.has("hn")) st.hn = url.get("hn") === "1";
+if (url.has("new")) st.new = url.get("new") === "1";
 if (!UNIT[st.period]) st.period = "day";
 if (!SRC.includes(st.src)) st.src = "all";
 
@@ -190,7 +207,7 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 function dot(lang) { const d = el("span", "dot"); d.style.background = COLORS[lang] || "var(--muted)"; return d }
 const plus = n => (n >= 0 ? "+" : "") + fmt(n);
 // Rows with a gain in the current period from the current source. The board and the list both start here.
-const inPeriod = () => rows.filter(r => r[st.period] && (st.src === "all" || r[st.period][1] === st.src) && (!st.hn || r.hn));
+const inPeriod = () => rows.filter(r => r[st.period] && (st.src === "all" || r[st.period][1] === st.src) && (!st.hn || r.hn) && (!st.new || isNew(r)));
 const hasTag = (r, tag) => (r.tags || []).includes(tag);
 const inLang = r => st.lang === "All" || (TAGS[st.lang] ? hasTag(r, TAGS[st.lang].tag) : r.lang === st.lang);
 
@@ -202,6 +219,7 @@ function save() {
   if (st.src !== "all") u.set("src", st.src);
   if (st.q) u.set("q", st.q);
   if (st.hn) u.set("hn", "1");
+  if (st.new) u.set("new", "1");
   history.replaceState(null, "", u.size ? "?" + u : location.pathname);
 }
 
@@ -267,6 +285,7 @@ function renderList() {
     a.append(el("span", null, owner + "/"), name);
     const m = el("div", "meta"), l = el("span", "l");
     l.append(dot(r.lang), r.lang);
+    if (isNew(r)) m.append(el("span", "newmark", "New"));
     m.append(l, el("span", null, fmt(r.stars) + " stars"), source(r));
     if (r.hn) {
       const h = el("a", "hn", "HN " + fmt(r.hn.pts) + " pts");
@@ -287,6 +306,9 @@ function update() {
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.p === st.period));
   document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === st.src));
   $("hn").setAttribute("aria-pressed", st.hn);
+  if (!before) st.new = false;
+  $("new").hidden = !before;
+  $("new").setAttribute("aria-pressed", st.new);
   $("q").value = st.q;
   renderBoard(); renderList(); save();
 }
@@ -295,11 +317,13 @@ document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { st.pe
 document.querySelectorAll(".seg button").forEach(b => b.onclick = () => { st.src = b.dataset.src; shown = PAGE; update() });
 $("q").oninput = e => { st.q = e.target.value; shown = PAGE; renderList(); save() };
 $("hn").onclick = () => { st.hn = !st.hn; shown = PAGE; update() };
+$("new").onclick = () => { st.new = !st.new; shown = PAGE; update() };
 $("clear").onclick = () => { st.lang = "All"; shown = PAGE; update() };
 $("more").onclick = () => { shown += PAGE; renderList() };
 
 fetch("latest.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() }).then(d => {
   rows = d.rows;
+  visit(d);
   const langs = new Set(rows.map(r => r.lang)).size, lede = $("lede");
   lede.replaceChildren("The GitHub repos gaining the most stars in each language, well past GitHub's own top 25. Updated ",
     el("b", null, day(d.meta.generated, { weekday: "long", day: "numeric", month: "long" })), " from ",

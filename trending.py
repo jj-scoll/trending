@@ -3,13 +3,13 @@
 Each run, per language:
   - scrape github.com/trending/<slug>?since=daily|weekly|monthly  (exact gains, top ~25)
   - search repos created in the last 30 days and the last day       (new repos: all stars are gains)
-Plus DuckDB repos in any language (topic/name search and the awesome-duckdb list, tagged "duckdb")
+Plus DuckDB, MCP, IaC and Nix repos in any language (topic/name search, and the awesome-duckdb list; see TAGS)
 and GitHub repos posted to Hacker News in the last 30 days (best story kept as "hn").
 Then snapshot the star count of every repo seen in the last 30 days, so later runs can
 measure day/week/month gains for repos GitHub's top 25 leaves out.
 
 Usage: python3 -I trending.py <datadir>
-Writes <datadir>/latest.json (the page's data), repos.json and snapshots/YYYY-MM-DD.csv.
+Writes <datadir>/latest.json (the page's data), feed.xml (RSS), repos.json and snapshots/YYYY-MM-DD.csv.
 """
 import csv
 import datetime as dt
@@ -45,7 +45,15 @@ LANGS = {
 PERIODS = {"day": ("daily", 1), "week": ("weekly", 7), "month": ("monthly", 30)}
 KEEP_DAYS = 31
 HN_MIN_POINTS = 10  # below this most HN posts are self-promotion nobody upvoted
-AWESOME_DUCKDB = "https://raw.githubusercontent.com/davidgasquez/awesome-duckdb/main/README.md"
+SITE = "https://jj-scoll.github.io/trending/"
+# tag -> (pattern over lowercased name, description and topics; GitHub topic and word searched for it daily)
+TAGS = {
+    "duckdb": (r"duckdb", "duckdb"),
+    "mcp": (r"\bmcp\b|model[ -]context[ -]protocol", "mcp"),
+    "iac": (r"terraform|opentofu|terragrunt", "terraform"),
+    "nix": (r"(?<![\w*])nix(os|pkgs)?\b", "nix"),
+}
+AWESOME_DUCKDB ="https://raw.githubusercontent.com/davidgasquez/awesome-duckdb/main/README.md"
 
 ROW = re.compile(r'<article class="Box-row">(.*?)</article>', re.DOTALL)
 HREF = re.compile(r'<h2 class="h3 lh-condensed">\s*<a[^>]*href="/([^"/]+/[^"/]+)"', re.DOTALL)
@@ -180,7 +188,24 @@ def best_hn_stories(hits):
 
 
 def tags_for(name, desc, topics):
-    return ["duckdb"] if "duckdb" in " ".join([name, desc or "", *topics]).lower() else []
+    text = " ".join([name, desc or "", *topics]).lower()
+    return sorted(tag for tag, (pat, _) in TAGS.items() if re.search(pat, text))
+
+
+def feed_xml(rows, generated, top=30):
+    """RSS 2.0 of the top day gainers. guid is the repo URL, so a feed reader shows each repo once."""
+    e = html.escape
+    when = dt.datetime.combine(dt.date.fromisoformat(generated), dt.time(), dt.UTC).strftime("%a, %d %b %Y %H:%M:%S +0000")
+    items = []
+    for r in sorted((r for r in rows if r["day"]), key=lambda r: -r["day"][0])[:top]:
+        link = "https://github.com/" + r["repo"]
+        desc = r["desc"] + (f" (Hacker News: {r['hn']['pts']} points)" if r.get("hn") else "")
+        items.append(f"<item><title>{e(r['repo'])}: +{r['day'][0]:,} stars today ({e(r['lang'] or 'Other')})</title>"
+                     f"<link>{link}</link><guid>{link}</guid><description>{e(desc)}</description>"
+                     f"<pubDate>{when}</pubDate></item>")
+    return ('<?xml version="1.0" encoding="utf-8"?>\n<rss version="2.0"><channel><title>Trending by language</title>'
+            f"<link>{SITE}</link><description>GitHub repos gaining the most stars today</description>"
+            f"<lastBuildDate>{when}</lastBuildDate>{''.join(items)}</channel></rss>\n")
 
 
 def snapshots_to_prune(dates, today, keep=KEEP_DAYS):
@@ -317,13 +342,14 @@ def main(datadir):
             add_hit(hits[period], row["repo"].lower(), row["gain"], row["rank"], overall=True)
             seen(row["repo"], None, desc=row["desc"])
 
-    # DuckDB repos in any language; their language comes from GitHub (primaryLanguage) below
+    # Tagged repos (DuckDB, MCP, IaC, Nix) in any language; their language comes from GitHub (primaryLanguage) below
     month_ago = today - dt.timedelta(days=30)
-    for q in (f"topic:duckdb pushed:>={month_ago}", f"duckdb in:name,description created:>={month_ago} stars:>=3"):
-        for it in search(q, 100):
-            if valid_repo(it["full_name"]):
-                seen(it["full_name"], None, desc=(it["description"] or "").strip(),
-                     created=it["created_at"][:10], topics=it.get("topics", []))
+    for _, word in TAGS.values():
+        for q in (f"topic:{word} pushed:>={month_ago}", f"{word} in:name,description created:>={month_ago} stars:>=3"):
+            for it in search(q, 100):
+                if valid_repo(it["full_name"]):
+                    seen(it["full_name"], None, desc=(it["description"] or "").strip(),
+                         created=it["created_at"][:10], topics=it.get("topics", []))
     r = subprocess.run(["curl", "-sS", "-f", "--retry", "3", AWESOME_DUCKDB], capture_output=True, text=True)
     listed = repos_in_markdown(r.stdout) if not r.returncode else []
     for name in listed:
@@ -387,6 +413,7 @@ def main(datadir):
     meta = {"generated": str(today), "rows": len(rows), "tracked": len(live), "spam_hidden": spam,
             "snapshot_days": len(snaps) + 1, "languages": list(LANGS)}
     (root / "latest.json").write_text(json.dumps({"meta": meta, "rows": rows}, ensure_ascii=False, separators=(",", ":")))
+    (root / "feed.xml").write_text(feed_xml(rows, str(today)), encoding="utf-8")
     log(meta)
 
 

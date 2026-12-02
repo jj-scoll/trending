@@ -45,7 +45,7 @@ jobs:
       - name: Build site
         run: |
           mkdir _site
-          cp site/index.html data/latest.json _site/
+          cp site/index.html data/latest.json data/feed.xml _site/
 
       - uses: actions/upload-pages-artifact@v3
         with:

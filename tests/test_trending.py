@@ -254,6 +254,59 @@ def test_no_duckdb_mention_no_tag():
     assert t.tags_for("a/b", None, []) == []
 
 
+@pytest.mark.parametrize("name,desc,topics,want", [
+    ("a/github-mcp-server", "", [], ["mcp"]),
+    ("a/b", "A Model Context Protocol server for Postgres", [], ["mcp"]),
+    ("a/b", "", ["mcp-server", "llm"], ["mcp"]),
+    ("a/terraform-provider-x", "", [], ["iac"]),
+    ("a/b", "OpenTofu modules for AWS", [], ["iac"]),
+    ("a/b", "", ["terragrunt"], ["iac"]),
+    ("a/nixos-config", "", [], ["nix"]),
+    ("a/b", "Reproducible dev shells with Nix flakes", [], ["nix"]),
+    ("a/b", "", ["nixpkgs"], ["nix"]),
+    ("a/b", "", ["nix-darwin"], ["nix"]),
+    ("a/b", "DuckDB over MCP, deployed with Terraform on NixOS", [], ["duckdb", "iac", "mcp", "nix"]),
+])
+def test_topic_tags_from_name_description_or_topics(name, desc, topics, want):
+    assert t.tags_for(name, desc, topics) == want
+
+
+@pytest.mark.parametrize("name,desc,topics", [
+    ("a/unix-tools", "Small tools for *nix and Unix systems", ["unix"]),
+    ("a/phoenix", "Phoenix framework app", ["elixir"]),
+    ("a/tofu-recipes", "Vegan tofu recipes", []),
+    ("a/smcp", "", ["mcpe"]),
+])
+def test_lookalike_words_get_no_topic_tag(name, desc, topics):
+    assert t.tags_for(name, desc, topics) == []
+
+
+def feed_row(repo, day, desc="", hn=None):
+    r = {"repo": repo, "lang": "Rust", "desc": desc, "stars": 100, "created": "2026-11-20", "topics": [],
+         "day": day, "week": None, "month": [100, "new", None]}
+    if hn:
+        r["hn"] = hn
+    return r
+
+
+def test_feed_lists_top_day_gainers_as_rss_items():
+    import xml.etree.ElementTree as ET
+    rows = [feed_row("a/low", [5, "measured", None]), feed_row("a/none", None),
+            feed_row("a/top", [90, "trending", 1], desc="Fast & <small>", hn={"pts": 120, "id": 7, "c": 3}),
+            feed_row("a/mid", [40, "new", None])]
+    rss = ET.fromstring(t.feed_xml(rows, "2026-12-02", top=2))
+    assert rss.tag == "rss" and rss.get("version") == "2.0"
+    ch = rss.find("channel")
+    assert ch.findtext("link") == t.SITE
+    items = ch.findall("item")
+    assert [i.findtext("guid") for i in items] == ["https://github.com/a/top", "https://github.com/a/mid"]
+    top = items[0]
+    assert top.findtext("link") == "https://github.com/a/top"
+    assert top.findtext("title") == "a/top: +90 stars today (Rust)"
+    assert "Fast & <small>" in top.findtext("description") and "Hacker News: 120 points" in top.findtext("description")
+    assert top.findtext("pubDate") == "Wed, 02 Dec 2026 00:00:00 +0000"
+
+
 def test_repos_in_markdown_finds_each_repo_link_once():
     md = """# Awesome DuckDB [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 - [DuckDB](https://github.com/duckdb/duckdb) - the database.
