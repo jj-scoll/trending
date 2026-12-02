@@ -6762,7 +6762,7 @@
 "created": "2026-10-26",
 "desc": "High-performance archive(r) written in Rust with lanuage bindings for C, C++, C#, Go, Java, Python, Lua and node.js",
 "hn": {
-"c": 28,
+"c": 29,
 "id": 50701857,
 "pts": 44
 },
@@ -9097,6 +9097,20 @@
 "last_seen": "2026-12-02",
 "repo": "codecrafters-io/build-your-own-x",
 "topics": []
+},
+"codeex222/dsh-task-card": {
+"created": "2026-12-01",
+"desc": "文本优先任务卡框架：任务数据是 git 里的 Markdown，配一个可选的 DSH 只读看板插件。",
+"lang": "JavaScript",
+"last_seen": "2026-12-02",
+"repo": "CodeEx222/dsh-task-card",
+"topics": [
+"deepseek-harness",
+"dsh-plugin",
+"markdown",
+"task-card",
+"text-first"
+]
 },
 "codegeek04/agent-desktop-fleet": {
 "created": "2026-11-27",
@@ -12618,6 +12632,14 @@
 "lang": "Objective-C",
 "last_seen": "2026-12-02",
 "repo": "dlevi309/airdrop",
+"topics": []
+},
+"dlsandy/transub-player": {
+"created": "2026-09-01",
+"desc": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
+"lang": "C#",
+"last_seen": "2026-12-02",
+"repo": "dlsandy/Transub-Player",
 "topics": []
 },
 "dmellok/tesserae-widget-overhead": {
@@ -19168,6 +19190,20 @@
 "last_seen": "2026-12-02",
 "repo": "greenshot/greenshot",
 "topics": []
+},
+"greenteamsky/mem-labs-2026": {
+"created": "2026-11-28",
+"desc": "Mem Labs 2026 for Windows 10/11. Organizes notes, links and files into a searchable personal memory workspace, letting you tag ideas and resurface related material while you write.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "greenteamsky/mem-labs-2026",
+"topics": [
+"desktop-app",
+"mem-labs-2026",
+"mem-labs-2026-download",
+"mem-labs-2026-free",
+"mem-labs-2026-installer"
+]
 },
 "grid576/windows-game-mod-manager": {
 "created": "2026-11-29",
@@ -34961,6 +34997,18 @@
 "repo": "nsmet/garmin-wrapped-by-miniwatt",
 "topics": []
 },
+"nstudio/ns-nitro-ui": {
+"created": "2026-12-02",
+"desc": "NativeScript inside NitroUI",
+"lang": "TypeScript",
+"last_seen": "2026-12-02",
+"repo": "nstudio/ns-nitro-ui",
+"topics": [
+"nativescript",
+"nitroui",
+"typescript"
+]
+},
 "ntdevlabs/tiny11builder": {
 "created": "2023-02-24",
 "desc": "WinUI app for building smaller, customized Windows 11 images.",
@@ -42643,6 +42691,20 @@
 "repo": "sallar/barg",
 "topics": []
 },
+"salmavci/balenaetcher-pro": {
+"created": "2026-11-28",
+"desc": "Balenaetcher Pro for Windows 10/11. Flashes OS images to USB drives and SD cards, clones disks and verifies every write so you can boot a Raspberry Pi or install a new system safely.",
+"lang": "Rust",
+"last_seen": "2026-12-02",
+"repo": "salmavci/balenaetcher-pro",
+"topics": [
+"balenaetcher",
+"balenaetcher-download",
+"balenaetcher-free",
+"balenaetcher-installer",
+"balenaetcher-pro"
+]
+},
 "samantha-eder/fixedphysics": {
 "created": "2026-11-07",
 "desc": "Q32.32 Fixed-Point 3D Physics Engine for Unity",
@@ -48844,9 +48906,9 @@
 "created": "2018-06-07",
 "desc": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
 "hn": {
-"c": 4,
+"c": 5,
 "id": 50724771,
-"pts": 41
+"pts": 56
 },
 "lang": "Go",
 "last_seen": "2026-12-02",
@@ -51125,9 +51187,9 @@
 "created": "2025-11-23",
 "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
 "hn": {
-"c": 10,
+"c": 11,
 "id": 50724245,
-"pts": 89
+"pts": 94
 },
 "lang": "Python",
 "last_seen": "2026-12-02",
@@ -54521,6 +54583,20 @@
 "claude-desktop",
 "localization",
 "magpie-plugin"
+]
+},
+"yyydddkkk/nib-code": {
+"created": "2026-11-02",
+"desc": "A small, focused, quiet coding agent.",
+"lang": "Zig",
+"last_seen": "2026-12-02",
+"repo": "yyydddkkk/nib-code",
+"topics": [
+"ai-agents",
+"cli",
+"coding-agent",
+"llm",
+"quickjs"
 ]
 },
 "yyzquwu/sqlwhy": {
