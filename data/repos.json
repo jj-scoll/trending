@@ -1,4 +1,18 @@
 {
+"009mini/clipferry": {
+"created": "2026-12-09",
+"desc": "Windows / Mac / iPhone / iPad 跨网共享剪贴板。手机用元书双向收发，不用快捷指令。",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "009Mini/clipferry",
+"topics": [
+"bark",
+"clipboard",
+"cloudflare-workers",
+"ios",
+"macos"
+]
+},
 "00j5y/aiwrapped": {
 "created": "2026-12-03",
 "desc": "Ton Wrapped Spotify, mais pour tes agents IA. 100 % local, sans IA.",
@@ -9,7 +23,7 @@
 },
 "01826b/mangayomi-glitch": {
 "created": "2026-12-09",
-"desc": "",
+"desc": "An unofficial fork of Mangayomi",
 "lang": "Dart",
 "last_seen": "2026-12-10",
 "repo": "01826B/mangayomi-glitch",
@@ -251,6 +265,20 @@
 "repo": "0xjohnnydev/macbox-gdk",
 "topics": []
 },
+"0xkaitou/opad": {
+"created": "2026-12-10",
+"desc": "An Omarchy 4.6 tiling desktop shell for iPadOS — 24 stock themes, BSP tiling, Waybar, Dock, Folio Files, WebApps & live SSH",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "0xkaitou/opad",
+"topics": [
+"hyprland",
+"ipad",
+"ipados",
+"omarchy",
+"ssh"
+]
+},
 "0xkaka/homeport": {
 "created": "2026-11-17",
 "desc": "",
@@ -372,6 +400,14 @@
 "lang": "Python",
 "last_seen": "2026-12-08",
 "repo": "10291124jcjc-dotcom/history-bio-reel-skill",
+"topics": []
+},
+"10291124jcjc-dotcom/interactive-ecard-studio-skill": {
+"created": "2026-12-09",
+"desc": "Antigravity Skill for zero-backend 5-in-1 interactive e-card studio with Nano Banana 3 transparent illustrations",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "10291124jcjc-dotcom/interactive-ecard-studio-skill",
 "topics": []
 },
 "10291124jcjc-dotcom/pixel-rpg-mv-skill": {
@@ -2454,6 +2490,20 @@
 "repo": "Ackites/Nrfr",
 "topics": []
 },
+"aclcore/acl": {
+"created": "2026-12-09",
+"desc": "A modular, hot-reloadable .NET 10+ application platform for building enterprise and manufacturing systems (ERP, QMS，SRM，MES,WMS，APS，SCADA)",
+"lang": "C#",
+"last_seen": "2026-12-10",
+"repo": "ACLCore/ACL",
+"topics": [
+"blazor",
+"dotnet",
+"dotnet-framework",
+"mes",
+"mom"
+]
+},
 "acmesh-official/acme.sh": {
 "created": "2015-12-26",
 "desc": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
@@ -2821,6 +2871,14 @@
 "lang": "JavaScript",
 "last_seen": "2026-12-06",
 "repo": "Adolanium/hermes-ultramarine",
+"topics": []
+},
+"adonis0123/motion-craft-lab": {
+"created": "2026-12-10",
+"desc": "16 interactive 1:1 UI micro-interaction studies in React 19 & Motion — 0.4x slow-mo anatomy, source drawer & 120fps Retina GPU notes",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "Adonis0123/motion-craft-lab",
 "topics": []
 },
 "adr/madr": {
@@ -4225,6 +4283,14 @@
 "lang": "HTML",
 "last_seen": "2026-12-10",
 "repo": "aishwaryanr/awesome-generative-ai-guide",
+"topics": []
+},
+"aisk/directllm": {
+"created": "2026-12-09",
+"desc": "Local LLM inference in C# on Windows: GGUF, D3D12/DirectML compute, VRAM/RAM/SSD tiering",
+"lang": "C#",
+"last_seen": "2026-12-10",
+"repo": "aisk/DirectLLM",
 "topics": []
 },
 "aistra0528/hail": {
@@ -8055,6 +8121,14 @@
 "prompt-engineering"
 ]
 },
+"apogalenos/farfbuzz": {
+"created": "2026-11-21",
+"desc": "A fully managed HarfBuzz for .NET: a drop-in replacement for HarfBuzzSharp with no native library.",
+"lang": "F#",
+"last_seen": "2026-12-10",
+"repo": "Apogalenos/farfbuzz",
+"topics": []
+},
 "apollovulpez/aurral-desktop": {
 "created": "2026-11-05",
 "desc": "The official Multi-Platform desktop client for Aurral.",
@@ -8698,7 +8772,7 @@
 "created": "2026-12-07",
 "desc": "Multilingual proofreader in Rust",
 "hn": {
-"c": 1,
+"c": 2,
 "id": 50807740,
 "pts": 10
 },
@@ -9071,6 +9145,14 @@
 "repo": "Arvincreator/LinePreview",
 "topics": []
 },
+"arvinrosalind/heyu": {
+"created": "2026-12-08",
+"desc": "和裕物业服务平台",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "ArvinRosalind/heyu",
+"topics": []
+},
 "arwidcool/betterspice": {
 "created": "2026-11-07",
 "desc": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
@@ -9343,6 +9425,9 @@
 "lang": "Vue",
 "last_seen": "2026-12-10",
 "repo": "ashvvvvv/prism-mail",
+"tags": [
+"mcp"
+],
 "topics": []
 },
 "ashwanii-tiwari/nullface_uxpected_disaster": {
@@ -9351,6 +9436,14 @@
 "lang": "CSS",
 "last_seen": "2026-12-05",
 "repo": "ashwanii-tiwari/nullface_uxpected_disaster",
+"topics": []
+},
+"asimakisnid-cloud/m365-inbox-rule-sweep": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "PowerShell",
+"last_seen": "2026-12-10",
+"repo": "asimakisnid-cloud/m365-inbox-rule-sweep",
 "topics": []
 },
 "asingleoat/yekk": {
@@ -10518,16 +10611,16 @@
 },
 "ayanguser/signinhub": {
 "created": "2026-11-23",
-"desc": "纯手机端 AI 平台签到聚合：WorkBuddy、Trae Solo、Qoder、MiniMax、华为码道、智谱清言、百度搭子、TeleAgent、小浣熊。一键签到、多账号、记录统计、积分资产、任务中心与 OTA 更新。",
+"desc": "纯手机端 AI 平台自动签到助手：WorkBuddy、Trae Solo、Qoder、MiniMax、华为码道、智谱清言、百度搭子、TeleAgent、小浣熊、讯飞 Loomy、AStudio。一键签到、每日打卡、多账号、签到记录与积分统计、任务中心、应用内更新，无需电脑与服务器。",
 "lang": "Kotlin",
 "last_seen": "2026-12-10",
 "repo": "Ayanguser/SigninHub",
 "topics": [
 "android",
+"android-app",
+"auto-checkin",
 "automation",
-"checkin",
-"dumate",
-"huawei"
+"check-in"
 ]
 },
 "ayasa520/genshin-resolution": {
@@ -12116,6 +12209,20 @@
 "repo": "bendlang/bend",
 "topics": []
 },
+"benflex1/vi-launcher": {
+"created": "2026-12-09",
+"desc": "Independent Linux launcher and runtime manager for Xbox Series compatibility runtimes. Import-first, privacy-safe, no bundled game files or runtime binaries.",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "Benflex1/VI-Launcher",
+"topics": [
+"appimage",
+"arch-linux",
+"compatibility",
+"game-launcher",
+"gaming"
+]
+},
 "bengeois/aws-layer-duckdb-python": {
 "created": "2025-08-05",
 "desc": "🦆 A pre-built AWS Lambda Layer containing DuckDB for Python",
@@ -12141,7 +12248,7 @@
 "hn": {
 "c": 11,
 "id": 50727227,
-"pts": 107
+"pts": 108
 },
 "lang": "HTML",
 "last_seen": "2026-12-10",
@@ -12447,6 +12554,14 @@
 "lang": "Jupyter Notebook",
 "last_seen": "2026-12-08",
 "repo": "BharathiViyan/Technical_SKill_2",
+"topics": []
+},
+"bharathreddyd3297/sepscriptsandrecordings": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "Shell",
+"last_seen": "2026-12-10",
+"repo": "Bharathreddyd3297/SepScriptsandRecordings",
 "topics": []
 },
 "bharathreddyd3297/septerraformcffiles": {
@@ -14020,11 +14135,11 @@
 "last_seen": "2026-12-10",
 "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
 "topics": [
+"biorxiv",
 "biosignals",
 "electrophysiology",
 "godot",
-"language-models",
-"llm"
+"language-models"
 ]
 },
 "bramvanoploo/strata-performance-setup": {
@@ -14578,7 +14693,7 @@
 },
 "brunnojob/stackatlas": {
 "created": "2026-12-09",
-"desc": "Argo CD-inspired local-first topology canvas for domains, projects, databases & recurring infra costs. Run `npx stackatlas` on localhost — zero login, zero API tokens, 100% browser-saved (IndexedDB).",
+"desc": "Local-first developer control plane & context-switching cockpit. Pick up any project where you left off via the Execution Queue, see its next step, and map every domain, database, service & recurring cost — run npx stackatlas with zero login and zero API tokens.",
 "lang": "TypeScript",
 "last_seen": "2026-12-10",
 "repo": "brunnojob/stackatlas",
@@ -14589,6 +14704,17 @@
 "database-diagram",
 "developer-tools"
 ]
+},
+"bruno-gelb/terraform-provider-turso": {
+"created": "2026-12-10",
+"desc": "Terraform and OpenTofu provider for Turso Cloud: databases, their settings, and database tokens that never land in the state",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "bruno-gelb/terraform-provider-turso",
+"tags": [
+"iac"
+],
+"topics": []
 },
 "brunodev85/winlator": {
 "created": "2023-07-26",
@@ -16376,6 +16502,14 @@
 "claude-skills"
 ]
 },
+"caveeroo/iis2bleed": {
+"created": "2026-12-09",
+"desc": "CVE-2026-145705 PoC",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "caveeroo/IIS2BLEED",
+"topics": []
+},
 "caverngunnerprogress/football-manager-27-squad-planner": {
 "created": "2026-12-08",
 "desc": "Football Manager 27 Squad Planner is an offline Windows tool for Football 27 Squad: squad depth chart, age curve, wage bill, saved locally on your PC.",
@@ -16454,6 +16588,20 @@
 "dj-firmware",
 "dj-software",
 "dmx-lighting"
+]
+},
+"cec1c/servers5a9": {
+"created": "2026-12-09",
+"desc": "DNF 95 (S5A9 / CP936) game server written in C# (.NET 10) with SQLite/MariaDB dual storage, Rust UDP party-relay sidecar, read-only PVF library, and Roslyn architecture guards.",
+"lang": "C#",
+"last_seen": "2026-12-10",
+"repo": "Cec1c/ServerS5A9",
+"topics": [
+"csharp",
+"dnf",
+"dnf95",
+"dotnet",
+"game-server"
 ]
 },
 "cecon123/metakit-plus": {
@@ -16955,7 +17103,13 @@
 "lang": "C",
 "last_seen": "2026-12-10",
 "repo": "Charliebear31/borderlands2-vr-standalone",
-"topics": []
+"topics": [
+"android",
+"borderlands-2",
+"borderlands-2-vr",
+"dxvk",
+"game-port"
+]
 },
 "charliecl-lau/hireready": {
 "created": "2026-11-30",
@@ -17212,6 +17366,20 @@
 ],
 "topics": []
 },
+"chenzhu50/dungeon-design-patterns": {
+"created": "2026-12-09",
+"desc": "告别枯燥玩具 Demo！AI 导师驱动的《大话设计模式》Kotlin 渐进式实战开源课程 —— 通过「3D 战棋地下城 (Three.js)」吃透 16 种设计模式 | AI-mentored Kotlin Design Patterns course: learn 16 patterns by building a 3D dungeon tactics RPG.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "ChenZhu50/dungeon-design-patterns",
+"topics": [
+"ai-agent",
+"design-patterns",
+"gamedev",
+"kotlin",
+"roguelike"
+]
+},
 "cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar": {
 "created": "2026-11-27",
 "desc": "Auto flask and dodge roll support for Path of Exile 2 combat.",
@@ -17363,6 +17531,14 @@
 "lang": "Java",
 "last_seen": "2026-12-10",
 "repo": "chieftechnicalwizard/AREOLE-DPC-HWTF",
+"topics": []
+},
+"chiehmin/miband-pulse": {
+"created": "2026-12-09",
+"desc": "Self-hosted Mi Band Recovery, Strain & Sleep analytics dashboard (PWA + Node.js/Docker)",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "chiehmin/miband-pulse",
 "topics": []
 },
 "chiikabu/lunar-for-roblox-decompiled": {
@@ -18025,6 +18201,14 @@
 "lang": "Rust",
 "last_seen": "2026-12-08",
 "repo": "cjpais/Handy",
+"topics": []
+},
+"ckfuturetech19/openschool-erp": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "Dart",
+"last_seen": "2026-12-10",
+"repo": "ckfuturetech19/OpenSchool-ERP",
 "topics": []
 },
 "cktang88/tinyfind": {
@@ -18927,16 +19111,16 @@
 },
 "cndy1390/liquid-glass-surfaces": {
 "created": "2026-12-09",
-"desc": "Finely tuned Liquid Glass tabs and G2 continuous corners for the web.",
+"desc": "Draggable iOS 26–style Liquid Glass tab bar for the web, with WebGL2 refraction, lift on press, and G2-continuous corners.",
 "lang": "JavaScript",
 "last_seen": "2026-12-10",
 "repo": "CNDY1390/liquid-glass-surfaces",
 "topics": [
 "continuous-corners",
+"ios26",
+"ios26-liquid-glass",
 "liquid-glass",
-"react",
-"squircle",
-"svg"
+"liquidglass"
 ]
 },
 "cnjn/zx279133_npu": {
@@ -19937,6 +20121,20 @@
 "clojure",
 "code-generation",
 "coding-agents"
+]
+},
+"conao3/lean-pekopuzzle": {
+"created": "2026-12-09",
+"desc": "1-Star Star Battle / Queens logic puzzle with Lean 4 soundness & uniqueness proofs compiled to browser TypeScript via leanfran",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "conao3/lean-pekopuzzle",
+"topics": [
+"formal-verification",
+"lean4",
+"logic-puzzle",
+"star-battle",
+"typescript"
 ]
 },
 "conardli/garden-skills": {
@@ -23837,7 +24035,7 @@
 "created": "2026-11-14",
 "desc": "Night-sky themes for T3 Code with a glowing LED-dot aurora. Includes Nyx and Nyx Plus.",
 "lang": "CSS",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "repo": "Deepusleepy/t3-nyx-theme",
 "topics": [
 "dark-theme",
@@ -28795,6 +28993,20 @@
 "repo": "effekseer/Effekseer",
 "topics": []
 },
+"effx13/hinano": {
+"created": "2026-12-09",
+"desc": "In-page DevTools for the mobile web: Console, Elements, Network and more, inspired by eruda",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "effx13/hinano",
+"topics": [
+"console",
+"debugging",
+"devtools",
+"eruda",
+"ios-safari"
+]
+},
 "efseeaxz/solis-studio": {
 "created": "2026-12-07",
 "desc": "GPU path tracer and 3D studio in a single Rust/WGSL executable (sculpt, hair, physics, live MCP)",
@@ -29259,7 +29471,7 @@
 "desc": "VI-Launcher / VI-MP -  One-Click Setup & Play",
 "lang": "C++",
 "last_seen": "2026-12-10",
-"repo": "elaaabozak/VI-Launcher",
+"repo": "elaaabozak/VI-SP",
 "topics": []
 },
 "elastic/elasticsearch": {
@@ -30185,6 +30397,14 @@
 "kokoro-tts-cuda"
 ]
 },
+"enidbess/xinghai": {
+"created": "2026-12-08",
+"desc": "星海运维服务平台",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "EnidBess/xinghai",
+"topics": []
+},
 "enraidev/lyricsenrai": {
 "created": "2026-12-02",
 "desc": "LyricsEnrai (/lyricsenrai) — 3D Curved OLED Monitor VS Code kinetic coding lyric typography (1080x1920 @ 120fps + TikTok HD 60fps) & forensic reference video cloner for Antigravity and Claude Code.",
@@ -30658,6 +30878,14 @@
 "lang": "Jupyter Notebook",
 "last_seen": "2026-12-03",
 "repo": "erolrecep/datascience_from_yesterday_to_tomorrow",
+"topics": []
+},
+"err429/jmsb200a-armbian": {
+"created": "2026-12-09",
+"desc": "Field-tested guide: Armbian/mainline Linux on the Jio JMSB200A set-top box (wired-only)",
+"lang": "Shell",
+"last_seen": "2026-12-10",
+"repo": "err429/JMSB200A-ARMBIAN",
 "topics": []
 },
 "errdivine/marvissys": {
@@ -31532,6 +31760,16 @@
 "repo": "eyang8216/Taylor-Cone-Solver",
 "topics": []
 },
+"eyitocode/vita-native": {
+"created": "2026-12-09",
+"desc": "Android library and local build workflow for supported PS Vita games.",
+"lang": "Java",
+"last_seen": "2026-12-10",
+"repo": "EyitoCODE/vita-native",
+"topics": [
+"recompa"
+]
+},
 "eynalliomer/beyinexe": {
 "created": "2026-12-04",
 "desc": "Yapay zekâ asistanları için ortak, kalıcı oturum hafızası (MCP + kancalar, Markdown kasa) · Shared persistent session memory for AI assistants",
@@ -31758,6 +31996,11 @@
 "facebookresearch/universal-brain": {
 "created": "2026-12-09",
 "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+"hn": {
+"c": 101,
+"id": 50832741,
+"pts": 183
+},
 "lang": "Jupyter Notebook",
 "last_seen": "2026-12-10",
 "repo": "facebookresearch/universal-brain",
@@ -32467,6 +32710,14 @@
 "lang": "CSS",
 "last_seen": "2026-12-09",
 "repo": "fayazara/sketchbook",
+"topics": []
+},
+"fazebuns/pocket-ios-gta6": {
+"created": "2026-12-10",
+"desc": "Run real headless virtual iOS 27 directly on GTA VI's 3D in-hand smartphone (zero second windows, 60 FPS Vulkan SHM, mouse + HID keyboard, auto 3D landscape)",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "FaZeBuns/Pocket-iOS-GTA6",
 "topics": []
 },
 "fazxes/rex-durable": {
@@ -34555,9 +34806,9 @@
 "created": "2012-09-09",
 "desc": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
 "hn": {
-"c": 223,
+"c": 225,
 "id": 50790663,
-"pts": 345
+"pts": 346
 },
 "lang": "C++",
 "last_seen": "2026-12-10",
@@ -36192,6 +36443,14 @@
 "powerpoint"
 ]
 },
+"generated-computers/gcpu": {
+"created": "2026-12-09",
+"desc": "A complete inference computer, running entirely on the GPU.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "Generated-Computers/GCPU",
+"topics": []
+},
 "genesisagentinfra/genesis": {
 "created": "2026-11-06",
 "desc": "Turn your codebase into a business flow map and see which of your coding agent's changes are untested or risky. Genesis Map is a local CLI and skill for change impact analysis with Claude Code, Codex and other agents. Supports Python, TypeScript and most common languages.",
@@ -36485,7 +36744,7 @@
 "hn": {
 "c": 16,
 "id": 50774390,
-"pts": 75
+"pts": 76
 },
 "lang": "Go",
 "last_seen": "2026-12-10",
@@ -37004,6 +37263,14 @@
 "github"
 ]
 },
+"github-hai/hopsock": {
+"created": "2026-12-09",
+"desc": "通过多级SSH协议跳板实现的Socket隧道，间接达到内网穿透效果。 Socket tunnel established via multi-level SSH jump hosts, indirectly achieving intranet penetration.",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "GitHub-hai/HopSock",
+"topics": []
+},
 "github-linguist/linguist": {
 "created": "2011-05-09",
 "desc": "Language Savant. If your repository's language is being reported incorrectly, send us a pull request!",
@@ -37127,7 +37394,7 @@
 "hn": {
 "c": 12,
 "id": 50746858,
-"pts": 34
+"pts": 35
 },
 "lang": "Rust",
 "last_seen": "2026-12-10",
@@ -37182,6 +37449,14 @@
 "mcp",
 "nextjs"
 ]
+},
+"gituser-ov/app-craft-pro": {
+"created": "2026-12-09",
+"desc": "App Craft Pro V3.0 — Spatial Liquid Optics, Water Surface Tension, 0.20s Zero-Ghosting Zoom & Human-Craft AI App Design Skill (iOS/Android & Windows/macOS)",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "GitUser-Ov/app-craft-pro",
+"topics": []
 },
 "gituser-ov/web-craft-pro": {
 "created": "2026-12-09",
@@ -38170,9 +38445,9 @@
 "created": "2026-11-24",
 "desc": "Formal verification for Rust programs in Lean 4",
 "hn": {
-"c": 207,
+"c": 212,
 "id": 50818064,
-"pts": 750
+"pts": 758
 },
 "lang": "Lean",
 "last_seen": "2026-12-10",
@@ -39716,6 +39991,14 @@
 "repo": "hacrubin/HacBox",
 "topics": []
 },
+"hades3306/chengyue-student": {
+"created": "2026-11-23",
+"desc": "澄岳学生管理系统（品牌：澄岳学务）是澄岳教育科技有限公司面向校区教务与学生工作打造的综合管理平台，覆盖学籍、班级、课程、成绩、考勤、收费、师资与校区报表，帮助教务处将日常教学运行数据统一到一套工作台中。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "hades3306/chengyue-student",
+"topics": []
+},
 "hadley/r4ds": {
 "created": "2015-07-27",
 "desc": "R for data science: a book",
@@ -40390,6 +40673,14 @@
 "lang": "C",
 "last_seen": "2026-12-10",
 "repo": "haschka/qe",
+"topics": []
+},
+"haseeb45555/demon-slayer-game-like-street-fighter-2027-": {
+"created": "2026-12-10",
+"desc": "Fan-made Demon Slayer 2D fighting game in the style of Street Fighter — 8 fighters, VS CPU & local 2-player, 60-second rounds, mobile touch controls, custom music and win/lose screens. Runs in your browser, no install needed.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "haseeb45555/Demon-slayer-Game-like-street-fighter-2027-",
 "topics": []
 },
 "hashicorp/agent-skills": {
@@ -41802,6 +42093,14 @@
 "repo": "hilmanski/freeStuffDev",
 "topics": []
 },
+"hilti-research/hilti-trimble-localization-challenge-2027": {
+"created": "2026-12-09",
+"desc": "Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "Hilti-Research/hilti-trimble-localization-challenge-2027",
+"topics": []
+},
 "himacode-company/workerless": {
 "created": "2026-11-18",
 "desc": "Laravel queues without cron, SSH or queue:work. Built for shared hosting.",
@@ -43110,6 +43409,14 @@
 "gguf"
 ]
 },
+"huayu3399/huayu-supplier": {
+"created": "2026-11-23",
+"desc": "华屿供应链管理有限公司采购协同平台，品牌简称“华屿供采”。系统面向采购中心、供应商管理员与业务管理人员，覆盖供应商准入、寻源比价、采购订单、合同、绩效、交付与结算的完整协同过程。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "huayu3399/huayu-supplier",
+"topics": []
+},
 "hubarchitect/1-venom-evolution-script-2026": {
 "created": "2026-12-03",
 "desc": "1 Venom Evolution Script, 1 venom evolution script, 1 Venom Evolution Script Windows, 1 Venom Evolution Script x64, 1 Venom Evolution Script 2026, 1 Venom Evolution Script Portable, Roblox Executor, Keyless Executor, Script Hub",
@@ -43817,6 +44124,20 @@
 "repo": "IacobIonut01/ReFra",
 "topics": []
 },
+"iad1tya/kiku": {
+"created": "2026-12-09",
+"desc": "Fast, local-first notes, Markdown, Excalidraw whiteboards, and SQLite databases in Rust + GPUI — with free 5 GB Cloudflare D1 sync and AI Agent CLI.",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "iad1tya/Kiku",
+"topics": [
+"ai-agents",
+"cloudflare-workers",
+"exaclidraw",
+"gpui",
+"knowledge-base"
+]
+},
 "iahriz/craft-planner": {
 "created": "2026-12-06",
 "desc": "Public binary releases for PoE2 Craft Planner (Windows x64 standalone)",
@@ -43936,7 +44257,13 @@
 "lang": "Kotlin",
 "last_seen": "2026-12-10",
 "repo": "Iampattanayak/Offline-Expense-Tracker",
-"topics": []
+"topics": [
+"android",
+"android-app",
+"android-application",
+"kotlin",
+"kotlin-android"
+]
 },
 "iampattanayak/racer": {
 "created": "2026-12-09",
@@ -43952,7 +44279,11 @@
 "lang": "TypeScript",
 "last_seen": "2026-12-10",
 "repo": "Iampattanayak/Tennis-Game-3D",
-"topics": []
+"topics": [
+"game",
+"threejs",
+"website"
+]
 },
 "iampattanayak/zenwealth": {
 "created": "2026-12-09",
@@ -43960,7 +44291,13 @@
 "lang": "Kotlin",
 "last_seen": "2026-12-10",
 "repo": "Iampattanayak/ZenWealth",
-"topics": []
+"topics": [
+"android",
+"android-app",
+"android-application",
+"kotlin",
+"kotlin-android"
+]
 },
 "iampaulc/open-camera-firmware": {
 "created": "2026-11-30",
@@ -44618,6 +44955,14 @@
 "byok"
 ]
 },
+"iliaoke/antigravity-unlocked": {
+"created": "2026-12-09",
+"desc": "跨平台 Google Antigravity 全客户端地区限制解锁工具，支持 Windows 11、macOS 与 Linux / WSL2（覆盖桌面端独立副本、agy CLI、VSCode 扩展与 Remote SSH）。",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "iliaoke/AntiGravity-Unlocked",
+"topics": []
+},
 "ill520/tgphotoly": {
 "created": "2026-12-06",
 "desc": "将tg变成你的 实时 免费 安全 的云相册",
@@ -44693,6 +45038,14 @@
 "chatgpt",
 "chatgpt-desktop"
 ]
+},
+"ima3399/chenyao-monitor": {
+"created": "2026-11-23",
+"desc": "辰曜基础设施监控平台（品牌：辰曜监控）是辰曜智能科技有限公司面向生产基础设施打造的一体化运维监控平台，覆盖主机资产、指标汇聚、告警策略、告警处置、事件工单、采集代理与运行报表，帮助运维团队在同一工作台中掌握华东生产域的资源水位与响应进展。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "ima3399/chenyao-monitor",
+"topics": []
 },
 "imad-app2000/native-instruments-absynth-6": {
 "created": "2026-12-04",
@@ -45232,6 +45585,14 @@
 "cost-estimation",
 "cost-management"
 ]
+},
+"ingemarviolet/yunji": {
+"created": "2026-12-08",
+"desc": "云集商城运营中台",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "IngemarViolet/yunji",
+"topics": []
 },
 "ingriddaleusag-dotcom/koreplay-site": {
 "created": "2026-11-05",
@@ -46501,6 +46862,14 @@
 "repo": "JabRef/jabref",
 "topics": []
 },
+"jaciezyt/bot-avatar": {
+"created": "2026-12-09",
+"desc": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "Jaciezyt/bot-avatar",
+"topics": []
+},
 "jackalzheng/deskbridge-windows": {
 "created": "2026-12-03",
 "desc": "DeskBridge — unofficial Muse (Meta) desktop app for Windows, plus a local bridge that lets your Muse work on your own PC (files, programs, DaVinci Resolve) over a private Tailscale network.",
@@ -46650,6 +47019,20 @@
 "last_seen": "2026-12-08",
 "repo": "jackyzzh0099/zhizhi-break",
 "topics": []
+},
+"jacobgil/anchormap": {
+"created": "2026-12-09",
+"desc": "Dimensionality reduction that preserves the global layout. Fast on GPU and CPU.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "jacobgil/anchormap",
+"topics": [
+"dimensionality-reduction",
+"embedding",
+"gpu",
+"tsne",
+"umap"
+]
 },
 "jacobpantuso/ccnc-gen5w": {
 "created": "2026-11-25",
@@ -46872,6 +47255,20 @@
 "fuse",
 "gallery",
 "gnome"
+]
+},
+"jaksenc/icon-design": {
+"created": "2026-12-09",
+"desc": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "Jaksenc/icon-design",
+"topics": [
+"agent-skills",
+"claude-code-plugin",
+"codex-plugin",
+"cursor-plugin",
+"design-systems"
 ]
 },
 "jakubantalik/transitions.dev": {
@@ -48194,6 +48591,14 @@
 "ios"
 ]
 },
+"jhao941/vitro": {
+"created": "2026-12-09",
+"desc": "icon composer on crack",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "jhao941/Vitro",
+"topics": []
+},
 "jherrma/wanderlands": {
 "created": "2026-12-09",
 "desc": "",
@@ -49053,6 +49458,14 @@
 "pi-package"
 ]
 },
+"johnnyliat/v2ray-rules-dat-enhanced": {
+"created": "2026-12-09",
+"desc": "v2rayN 增强分流规则：国内直连、境外代理、未知域名按 IP 二次分流。单仓同步提供 Xray (.dat)、sing-box (.srs) 与三套路由模板，双核心每日自动校验发布。",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "johnnyliat/v2ray-rules-dat-enhanced",
+"topics": []
+},
 "johnsnowlabs/spark-nlp": {
 "created": "2017-09-24",
 "desc": "State of the Art Natural Language Processing",
@@ -49187,6 +49600,23 @@
 "last_seen": "2026-12-10",
 "repo": "jolt-lang/compiler-playground",
 "topics": []
+},
+"jonathanbae1/basa": {
+"created": "2026-12-09",
+"desc": "A Notion-style workspace on plain Markdown files, built so you and your AI agents can work in the same notes.",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "jonathanbae1/basa",
+"tags": [
+"mcp"
+],
+"topics": [
+"knowledge-base",
+"local-first",
+"markdown",
+"mcp",
+"notion-alternative"
+]
 },
 "joonkeat/lg-oled-screenshrink": {
 "created": "2026-12-02",
@@ -49673,6 +50103,20 @@
 "security-audit"
 ]
 },
+"juanmicl/usage-lens": {
+"created": "2026-12-09",
+"desc": "A /usage-lens page for OpenCode: which agent, conversation and source spends the tokens, and what to do about it.",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "juanmicl/usage-lens",
+"topics": [
+"developer-tools",
+"llm-costs",
+"opencode",
+"opencode-plugin",
+"token-usage"
+]
+},
 "juanpaulo340/carrinho-do-eggman": {
 "created": "2026-12-04",
 "desc": "Carrinho com tema de Sonic feito para a matéria Programação e Hardware controlado por um controle RF 433Mhz",
@@ -49805,6 +50249,14 @@
 "lang": "Jupyter Notebook",
 "last_seen": "2026-12-10",
 "repo": "JuliusRye/QEC_Decoder_Hakathon_2026",
+"topics": []
+},
+"jumkey/platform-ac79": {
+"created": "2026-12-09",
+"desc": "面向杰理 AC791N (WL82 / PI32v2) 的开源 FreeRTOS + ArduinoCore / PlatformIO 底座，已实机跑通全双工小智 AI 语音对话、硬件 AUX3 回声消除、离线唤醒词、Wi-Fi/TLS",
+"lang": "C",
+"last_seen": "2026-12-10",
+"repo": "jumkey/platform-ac79",
 "topics": []
 },
 "junaidaslam2006/pakdata": {
@@ -50306,7 +50758,7 @@
 },
 "k4z3x0r/kazexor-patches": {
 "created": "2026-12-02",
-"desc": "100% Non-Root Android patch suite for Morphe — 1,936 unique patches across 49 apps (52 packages), Aurora X0R adaptive UI, 222 languages (248 locales / 17 RTL), automated CI gates & SLSA-attested releases.",
+"desc": "100% Non-Root Android patch suite for Morphe — 1,940 unique patches across 49 apps (52 packages), Aurora X0R adaptive UI, 222 languages (248 locales / 17 RTL), automated CI gates & SLSA-attested releases.",
 "lang": "Java",
 "last_seen": "2026-12-10",
 "repo": "k4z3x0r/kazexor-patches",
@@ -50935,6 +51387,20 @@
 "frametime"
 ]
 },
+"karimmattar/skydock": {
+"created": "2026-12-09",
+"desc": "A free, open-source live island for your MacBook notch: music, meetings, file shelf, clipboard history, timers, AI coding-agent status and developer tools. Native Swift for Apple silicon and Intel.",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "karimmattar/SkyDock",
+"topics": [
+"ai-agents",
+"claude-code",
+"clipboard-manager",
+"developer-tools",
+"macbook"
+]
+},
 "karimov-akbar/sa-coop-android": {
 "created": "2026-12-04",
 "desc": "Cooperative mod for android version of GTA: San Andreas",
@@ -51207,6 +51673,14 @@
 "authorization"
 ]
 },
+"kazumogux/civsetupwizard-esp32": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "C#",
+"last_seen": "2026-12-10",
+"repo": "kazumogux/civsetupwizard-esp32",
+"topics": []
+},
 "kazumogux/nx2-windows-esp32": {
 "created": "2026-12-07",
 "desc": "",
@@ -51288,6 +51762,14 @@
 "repo": "KDA114514/Cracking-the-A-share-Code",
 "topics": []
 },
+"kdkulakov/stripecontrol": {
+"created": "2026-12-09",
+"desc": "A macOS app that extends the capabilities of the standard Touch Bar ribbon",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "Kdkulakov/StripeControl",
+"topics": []
+},
 "ke1on/ai-image-prompt": {
 "created": "2026-12-05",
 "desc": "",
@@ -51295,6 +51777,20 @@
 "last_seen": "2026-12-06",
 "repo": "ke1on/ai-image-prompt",
 "topics": []
+},
+"ke1tran666/dynamicrust": {
+"created": "2026-12-09",
+"desc": "Custom fork of AndrewQng/DynamicRust — Native Rust Liquid Glass Dynamic Island for Windows with Multi-GPU monitor, Notifications panel & native toast hiding, smart taskbar-left docking, and standalone built-in VPN.",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "Ke1Tran666/DynamicRust",
+"topics": [
+"desktop-app",
+"direct2d",
+"dynamic-island",
+"gpu-monitoring",
+"linux"
+]
 },
 "kebinnnnn1/horizon-offline": {
 "created": "2026-12-02",
@@ -51460,6 +51956,14 @@
 "lang": "JavaScript",
 "last_seen": "2026-12-10",
 "repo": "kemeicheng3-jpg/expiry-list",
+"topics": []
+},
+"kendoismebutmaybenot/wondershot": {
+"created": "2026-11-23",
+"desc": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "Kendoismebutmaybenot/wondershot",
 "topics": []
 },
 "kendrick4327/do-not-stop-script-x64": {
@@ -52904,6 +53408,14 @@
 "drums",
 "midi"
 ]
+},
+"kobraplayz/bridgeboost": {
+"created": "2026-12-09",
+"desc": "Unofficial Bridgeplay companion for running stubborn DX12, UE5, and Denuvo Anti-Cheat games on Apple Silicon.",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "KobraPlayz/BridgeBoost",
+"topics": []
 },
 "kociden/sakurai-skill": {
 "created": "2026-11-12",
@@ -54399,6 +54911,14 @@
 ],
 "topics": []
 },
+"laluarifta/-heroes-saas-project-management-dashboard": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "LALUARIFTA/-Heroes-SaaS-Project-Management-Dashboard",
+"topics": []
+},
 "laluarifta/heroes_property_group_ai_dashboard-": {
 "created": "2026-12-09",
 "desc": "",
@@ -54499,7 +55019,7 @@
 },
 "langbot-app/langbot": {
 "created": "2022-12-07",
-"desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+"desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
 "lang": "Python",
 "last_seen": "2026-12-10",
 "repo": "langbot-app/LangBot",
@@ -55392,6 +55912,14 @@
 "tags": [
 "duckdb"
 ],
+"topics": []
+},
+"lemasterxar5/blacklight_reswitch": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "lemasterxar5/blacklight_reswitch",
 "topics": []
 },
 "lemomo-ai/lemo-animi": {
@@ -56713,6 +57241,14 @@
 "repo": "linzin86/LinzinDeskClock",
 "topics": []
 },
+"lioisme/hermes-router": {
+"created": "2026-12-10",
+"desc": "A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary.",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "lioisme/hermes-router",
+"topics": []
+},
 "lionelh1908/trellis-2-4b-portable": {
 "created": "2026-12-07",
 "desc": "Trellis 2 4b Portable — Official Trellis 2 4b Portable Standalone Build & Mod Loader (Windows 10/11 x64)",
@@ -56949,6 +57485,20 @@
 "dsh-plugin",
 "llm",
 "provider"
+]
+},
+"liuhongran626/f2ax": {
+"created": "2026-12-09",
+"desc": "An agent skill that turns Figma designs into editable Android XML layouts, with optional LLM matching to reuse components from your Android project.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "liuhongran626/F2AX",
+"topics": [
+"agent-skill",
+"android",
+"android-xml",
+"design-to-code",
+"figma"
 ]
 },
 "liujh0729-jpg/ai-enterprise-oem": {
@@ -57301,6 +57851,14 @@
 "repo": "Lniosy/souhun",
 "topics": []
 },
+"lnta-li/musekong-zhi-tai": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "Lnta-Li/musekong-zhi-tai",
+"topics": []
+},
 "loader93/roop-unleashed-next-ai-portable": {
 "created": "2026-12-07",
 "desc": "Roop Unleashed Next AI Portable — Official Roop Unleashed Next AI Portable Standalone Build & Mod Loader (Windows 10/11 x64)",
@@ -57353,6 +57911,14 @@
 "loop-engineering",
 "mcp"
 ]
+},
+"lobehub/lobehub-live2d-studio": {
+"created": "2026-12-09",
+"desc": "Turn one character illustration into an animated Live2D-style model in the browser (WebGL2, no Cubism SDK)",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "lobehub/lobehub-live2d-studio",
+"topics": []
 },
 "lobomfz/victory-xmem": {
 "created": "2026-11-28",
@@ -57450,6 +58016,17 @@
 "familie",
 "home-assistant",
 "kindle"
+]
+},
+"locraftapp/locavatar": {
+"created": "2026-12-09",
+"desc": "Real-time local AI avatars, powered by Vidu S3. Runs on your device. Supports Linux, Windows, and macOS.",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "locraftapp/locavatar",
+"topics": [
+"live-avatar",
+"vidu-s3"
 ]
 },
 "locvel/voite": {
@@ -57567,6 +58144,14 @@
 "morphe-patches"
 ]
 },
+"loks666/get_jobs": {
+"created": "2024-03-07",
+"desc": "💼【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘)",
+"lang": "Java",
+"last_seen": "2026-12-10",
+"repo": "loks666/get_jobs",
+"topics": []
+},
 "lollipopkit/flutter_server_box": {
 "created": "2021-09-13",
 "desc": "ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.",
@@ -57652,7 +58237,7 @@
 "desc": "Lumen Android 客户端（MASQUE H3/H2 + WARP WireGuard 三通道）",
 "lang": "Kotlin",
 "last_seen": "2026-12-09",
-"repo": "looomix/lumen-app",
+"repo": "looomix/Lumen-app",
 "topics": []
 },
 "loootai/looot": {
@@ -58135,7 +58720,7 @@
 "created": "2026-06-28",
 "desc": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
 "lang": "Kotlin",
-"last_seen": "2026-12-05",
+"last_seen": "2026-12-10",
 "repo": "LUC4N3X/Levyra-deepsound",
 "topics": []
 },
@@ -58579,6 +59164,14 @@
 "lang": "Jupyter Notebook",
 "last_seen": "2026-12-08",
 "repo": "luodaoyi/Colab-qwen4-35b-a3b",
+"topics": []
+},
+"luokelabs/luoke-engine": {
+"created": "2026-12-09",
+"desc": "螺壳引擎：只服务配方模型的本机推理引擎，只听本机、带密钥、不联网 — the local inference engine behind Luoke",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "luokelabs/luoke-engine",
 "topics": []
 },
 "luolangaga/tubatools": {
@@ -59079,6 +59672,14 @@
 "lang": "C++",
 "last_seen": "2026-12-05",
 "repo": "madebyjordan/halo-3-reloaded",
+"topics": []
+},
+"madebyjordan/odst-reloaded": {
+"created": "2026-12-09",
+"desc": "ODST Reloaded: the original Halo 3: ODST (2009), rebuilt for PC",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "madebyjordan/odst-reloaded",
 "topics": []
 },
 "madebymedev/mcp-schema-guard": {
@@ -59968,6 +60569,14 @@
 "repo": "maoaceo/bilitv",
 "topics": []
 },
+"maobao-ai/banana3-25d-parallax": {
+"created": "2026-12-09",
+"desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "maobao-ai/banana3-25d-parallax",
+"topics": []
+},
 "maomada/kubeatlas": {
 "created": "2026-11-02",
 "desc": "Self-hosted Kubernetes operations console with Hub/Agent, multi-cluster visibility, Helm and scoped MCP access.",
@@ -60587,6 +61196,14 @@
 "lossless-scaling-emulator"
 ]
 },
+"marufagul/jiospidown": {
+"created": "2026-12-09",
+"desc": "Real-time router telemetry & Wi-Fi diagnostic dashboard built natively for OpenWrt & Jio Fiber routers.",
+"lang": "Lua",
+"last_seen": "2026-12-10",
+"repo": "marufagul/jiospidown",
+"topics": []
+},
 "maruthgoyal/pqcguard": {
 "created": "2026-12-03",
 "desc": "Block TLS connections on macOS that don't use post-quantum key exchange (ML-KEM)",
@@ -60673,7 +61290,7 @@
 },
 "masslab-sii/worldaakit": {
 "created": "2026-12-08",
-"desc": "",
+"desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
 "lang": "Python",
 "last_seen": "2026-12-09",
 "repo": "MassLab-SII/WorldAAKit",
@@ -61243,6 +61860,14 @@
 "lang": "C",
 "last_seen": "2026-12-10",
 "repo": "matu6968/open-rtl8821cu-rtw88-fw",
+"topics": []
+},
+"matwraps/wled-control-panel": {
+"created": "2026-12-09",
+"desc": "One control panel for every WLED controller: discovery, groups, effects, 3D house layout, Big show, schedules, holiday themes.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "MatWraps/WLED-Control-Panel",
 "topics": []
 },
 "mause/duckdb_engine": {
@@ -62946,7 +63571,7 @@
 },
 "microsoft/freehand": {
 "created": "2026-11-17",
-"desc": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+"desc": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
 "lang": "Python",
 "last_seen": "2026-12-10",
 "repo": "microsoft/FreeHand",
@@ -64417,6 +65042,20 @@
 "repo": "mjmirza/app-store-compliance",
 "topics": []
 },
+"mjqezdf/risuai-android": {
+"created": "2026-12-10",
+"desc": "RisuAI for Android — a Tauri 2 port of the RisuAI AI chat client",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "mjqezdf/Risuai-Android",
+"topics": [
+"ai-chat",
+"android",
+"chat-client",
+"llm",
+"risuai"
+]
+},
 "mjrusso/kettlecorn": {
 "created": "2026-11-12",
 "desc": "Run untrusted Elixir and Erlang in a WebAssembly (WASI) sandbox",
@@ -64973,6 +65612,14 @@
 "repo": "mojolicious/mojo",
 "topics": []
 },
+"mokimeow/mochi": {
+"created": "2026-12-09",
+"desc": "A character with 21 feelings and a cat, drawn in a single WebGL2 shader. No libraries, models or textures.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "MokiMeow/mochi",
+"topics": []
+},
 "mola-maker/orca-layerfs": {
 "created": "2026-12-09",
 "desc": "High-performance Apache Arrow + Parquet LayerFS and multi-agent Orca orchestrator with pixel-art animated mascots for Omalauncher",
@@ -65188,6 +65835,14 @@
 "native-port",
 "recompilation"
 ]
+},
+"moo93egy/stamplc-dcs": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "Moo93egy/Stamplc-DCS",
+"topics": []
 },
 "moom1zzziii-glitch/bf1_bot-optimize": {
 "created": "2026-12-01",
@@ -66361,6 +67016,23 @@
 "repo": "mukhlish20/Ruang-Akun-Muse",
 "topics": []
 },
+"mukul975/anthropic-cybersecurity-skills": {
+"created": "2026-02-25",
+"desc": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "mukul975/Anthropic-Cybersecurity-Skills",
+"tags": [
+"mcp"
+],
+"topics": [
+"ai-agents",
+"claude-code",
+"cloud-security",
+"cybersecurity",
+"devsecops"
+]
+},
 "mulofelly26-eng/civilization-similator-v_0.1": {
 "created": "2026-12-07",
 "desc": "",
@@ -66801,13 +67473,21 @@
 "created": "2026-12-02",
 "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
 "hn": {
-"c": 83,
+"c": 84,
 "id": 50778583,
-"pts": 148
+"pts": 149
 },
 "lang": "C++",
 "last_seen": "2026-12-10",
 "repo": "mxhm11cr/WSM",
+"topics": []
+},
+"mxto1447/rustify": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "mxto1447/rustify",
 "topics": []
 },
 "my-name-is-alan/idj-plugins": {
@@ -67024,7 +67704,7 @@
 },
 "mywen35-beep/xxb": {
 "created": "2026-12-03",
-"desc": "《星布谷地》辅助工具：自动钓鱼、生物识别与统计、花朵杂交模拟...",
+"desc": "《星布谷地》辅助工具：自动钓鱼、自动砍树、生物识别与统计、花朵杂交模拟...",
 "lang": "C#",
 "last_seen": "2026-12-10",
 "repo": "mywen35-beep/XXB",
@@ -67116,6 +67796,14 @@
 "rust"
 ]
 },
+"n7six/uv-k10-pro_series_apex-edition_v7.6.0": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "C",
+"last_seen": "2026-12-10",
+"repo": "N7SIX/UV-K10-Pro_Series_ApeX-Edition_v7.6.0",
+"topics": []
+},
 "n8n-io/n8n": {
 "created": "2019-06-22",
 "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
@@ -67175,6 +67863,20 @@
 "keyboard",
 "material-you",
 "multilingual"
+]
+},
+"nadimsheikhofficial67-png/n-tube": {
+"created": "2026-12-09",
+"desc": "N Tube — Best Alternative to Snaptube, VidMate & YouTube for Android. Apple iOS Liquid Glass UI, Synced Lyrics Music, Private DNS, 20-Country Free Browser VPN & Universal Downloader.",
+"lang": "Kotlin",
+"last_seen": "2026-12-10",
+"repo": "nadimsheikhofficial67-png/N-Tube",
+"topics": [
+"android",
+"downloader",
+"liquid-glass",
+"music-player",
+"n-tube"
 ]
 },
 "nadirduribbon/ai-illustrator-2026": {
@@ -68928,6 +69630,19 @@
 "nix"
 ]
 },
+"nicknrss/vicestation": {
+"created": "2026-12-09",
+"desc": "VIceStation: launcher não oficial para Windows do LARP City. Instala a build certa para a sua placa de vídeo, valida, faz backup dos saves e inicia o jogo.",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "Nicknrss/VIceStation",
+"topics": [
+"electron",
+"larp-city",
+"launcher",
+"windows"
+]
+},
 "nickrunning/wechat-selkies": {
 "created": "2025-10-12",
 "desc": "基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。",
@@ -69045,6 +69760,14 @@
 "lang": "Java",
 "last_seen": "2026-12-04",
 "repo": "niedev/RTranslator",
+"topics": []
+},
+"nietodeveloper/botasistentdt": {
+"created": "2026-12-09",
+"desc": "🤖 Open-source AI assistant monorepo ⚡ TypeScript · Fastify · Next.js 🧠 Guardrails + permissioned skills 🔀 Multi-model (Gemini/Grok/Claude) with fallback 🛡️ Hardened C++20 & 🐍 Python compute engines, fuzzed & cross-verified 💾 MongoDB · Redis 🐳 Docker · pnpm · Turborepo",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "NietoDeveloper/BotAsistentDT",
 "topics": []
 },
 "nightjar72/comfyui-wan-2-workflow-workflow": {
@@ -70625,7 +71348,7 @@
 },
 "northern001/turboget": {
 "created": "2026-12-09",
-"desc": "CS101 课程大作业：IDM 式多连接分段下载器（C++17 + WinHTTP），带浏览器接管扩展与文件名解析。当前版本 0.3.1-demo，Release 提供免安装包。",
+"desc": "IDM 式多连接分段下载器（C++17 + WinHTTP）：断点续传、HLS、浏览器接管、原生 Win32 GUI、网页媒体嗅探与音视频合并。",
 "lang": "C++",
 "last_seen": "2026-12-10",
 "repo": "Northern001/TurboGet",
@@ -71807,6 +72530,14 @@
 "repo": "ob-f/OpenBot",
 "topics": []
 },
+"obeliskbots/spotishit": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "Kotlin",
+"last_seen": "2026-12-10",
+"repo": "obeliskbots/spotishit",
+"topics": []
+},
 "obirijeremiah3-lang/wave-velocity-executor-keyless-lite-loader-100-lerarin": {
 "created": "2026-11-27",
 "desc": "Wave Velocity Executor Keyless Lite Loader 100 Lerarin delivers in-game scripts and live stat",
@@ -72218,6 +72949,20 @@
 "repo": "OISF/suricata",
 "topics": []
 },
+"ojasmor/haven-health": {
+"created": "2026-12-09",
+"desc": "Haven: a private, on-device health companion for your whole family, on your Mac. Free and open source. Nothing leaves your computer.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "OjasMor/haven-health",
+"topics": [
+"health",
+"llama-cpp",
+"local-first",
+"macos",
+"medgemma"
+]
+},
 "ojytebuwolakoru/audio-extractor": {
 "created": "2026-12-04",
 "desc": "Audio extractor for Chrome. Save sound from local videos as MP3, WAV or M4A, choose a time range, and process files offline.",
@@ -72309,6 +73054,14 @@
 "go",
 "golang"
 ]
+},
+"okaf6/tz-vi-launcher": {
+"created": "2026-12-09",
+"desc": "TZ-VI Launcher  One window for the PC builds of the Xbox Series game. It lists the community builds from PortWatch with their measured stats. It installs a build from its GitHub release, or builds it from its source. Then it starts the build on your own copy of the game.",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "Okaf6/TZ-VI-Launcher",
+"topics": []
 },
 "okbabenatia/aiot-autonomous-security-lab": {
 "created": "2026-12-01",
@@ -72425,6 +73178,20 @@
 "dark-theme",
 "hyprland",
 "linux"
+]
+},
+"oldjobobo/omarchy-hana-nocturne-theme": {
+"created": "2026-12-09",
+"desc": "Nocturnal botanical dark theme for Omarchy 4.5+ — obsidian plum lacquer, warm pearl silk, beni-rose blossom signals, and antique kintsugi gold (Base24, 9× 4K plates, boot intro, 4 ambient loops, Plymouth unlock).",
+"lang": "CSS",
+"last_seen": "2026-12-10",
+"repo": "OldJobobo/omarchy-hana-nocturne-theme",
+"topics": [
+"arch-linux",
+"base24",
+"dark-theme",
+"dotfiles",
+"hyprland"
 ]
 },
 "oldjobobo/omarchy-neuromancer-theme": {
@@ -72654,6 +73421,20 @@
 "last_seen": "2026-12-08",
 "repo": "omacom/omarchy-pkgs",
 "topics": []
+},
+"omar-amir-1/cad-3d-engineering-suite-solidworks-2026-sp1-ssq-lederen": {
+"created": "2026-12-09",
+"desc": "Sketch and assemble parts with selective loading and AI-assisted drawings in SOLIDWORKS",
+"lang": "HTML",
+"last_seen": "2026-12-10",
+"repo": "omar-amir-1/cad-3d-engineering-suite-solidworks-2026-sp1-ssq-lederen",
+"topics": [
+"2026",
+"autocad-2026",
+"blender-addons",
+"cad-2026",
+"cad-cam"
+]
 },
 "omardardery/nixus": {
 "created": "2026-11-19",
@@ -73462,6 +74243,14 @@
 ],
 "topics": []
 },
+"opencode-initiative/all-internet-download-manager": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "Rust",
+"last_seen": "2026-12-10",
+"repo": "OpenCode-Initiative/All-Internet-Download-Manager",
+"topics": []
+},
 "opencoredev/islandcn": {
 "created": "2026-11-13",
 "desc": "The open-source Dynamic Island for React, installed with shadcn.",
@@ -73766,7 +74555,7 @@
 "hn": {
 "c": 344,
 "id": 50772977,
-"pts": 635
+"pts": 636
 },
 "lang": "C",
 "last_seen": "2026-12-10",
@@ -76679,6 +77468,14 @@
 "frameview"
 ]
 },
+"pevsufferer/vimenu": {
+"created": "2026-12-09",
+"desc": "Single-player mod menu & trainer with God Mode, , vehicle spawning, weather control, and a built-in launcher/injector.",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "PEVsufferer/VImenu",
+"topics": []
+},
 "pexlatye/skidium": {
 "created": "2026-12-05",
 "desc": "",
@@ -76814,6 +77611,14 @@
 "lang": "Python",
 "last_seen": "2026-12-10",
 "repo": "pharma2a/pharma2a",
+"topics": []
+},
+"phaserjs/phaser": {
+"created": "2013-04-12",
+"desc": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "phaserjs/phaser",
 "topics": []
 },
 "phforner0/xendroid-plus": {
@@ -77819,6 +78624,14 @@
 "repo": "playframework/playframework",
 "topics": []
 },
+"playloader/playloader": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "C",
+"last_seen": "2026-12-10",
+"repo": "PlayLoader/PlayLoader",
+"topics": []
+},
 "playlocksmithstrut/cinema-4d-premium": {
 "created": "2026-12-05",
 "desc": "Cinema 4D Premium is a 3D modeling, animation, and rendering software suite designed for creating procedural motion graphics, visual effects, and complex spatial simulations. 3D artists and motion designers use this application to sculpt digital assets, configure dynamic lighting, and render photorealistic scenes.",
@@ -78201,6 +79014,14 @@
 "lang": "Lua",
 "last_seen": "2026-12-10",
 "repo": "PortsMaster/PortMaster-New",
+"topics": []
+},
+"porutchik/3x-ui-stealth": {
+"created": "2026-11-21",
+"desc": "Однофайловый установщик скрытого узла: 3x-ui за nginx на подставном домене — панель на localhost, VLESS+WS+TLS, сайт-заглушка, Let's Encrypt, без HSTS. Один порт 443, QR-код подключения в терминале.",
+"lang": "Shell",
+"last_seen": "2026-12-10",
+"repo": "porutchik/3x-ui-stealth",
 "topics": []
 },
 "poseidon/typhoon": {
@@ -79467,6 +80288,14 @@
 "repo": "ptfpinho23/rule-of-rose-recomp",
 "topics": []
 },
+"pubg11s1/godot-mmd-autouse": {
+"created": "2026-12-09",
+"desc": "Windows Godot 4.7.1 .NET MMD plugin - source-only preview",
+"lang": "C#",
+"last_seen": "2026-12-10",
+"repo": "PUBG11S1/godot-mmd-autouse",
+"topics": []
+},
 "pugyy/dq-doctor": {
 "created": "2026-11-17",
 "desc": "Data quality CLI for DuckDB, PostgreSQL, MySQL, and data files. Profile data, pin contracts, and validate new batches in CI. / 数据质量 CLI：生成可复用契约，在 CI 中校验新批次。",
@@ -79994,6 +80823,14 @@
 "photography"
 ]
 },
+"qinghe1111/qinghe-finance": {
+"created": "2026-11-23",
+"desc": "青禾财务管理系统是一套面向成长型企业的财务核算与费用管控平台，覆盖总账、应收应付、收付款、费用报销、预算控制、财务报表与客户供应商档案，帮助企业将日常财务流程数字化。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "qinghe1111/qinghe-finance",
+"topics": []
+},
 "qingizi7/iqoo_neo8_bl-unlock": {
 "created": "2026-11-02",
 "desc": "iQOO Neo8（骁龙8+）的解锁bl方案。可能也适用于其他vivo/iQOO骁龙机型（需自行适配）。",
@@ -80114,6 +80951,20 @@
 "last_seen": "2026-12-10",
 "repo": "QQ1828848182/WBDuoGlass",
 "topics": []
+},
+"qq80782636/nbt-carplay-headunit-cn": {
+"created": "2026-12-09",
+"desc": "宝马NBT主机有线CarPlay中文增强版：菜单全汉化+仪表中文导航+倒车花屏修复+快捷键定制，一键安装；配无线桥接板即变无线CarPlay",
+"lang": "C",
+"last_seen": "2026-12-10",
+"repo": "qq80782636/nbt-carplay-headunit-cn",
+"topics": [
+"5-series",
+"android-auto",
+"bmw",
+"carplay",
+"chinese"
+]
 },
 "qqap/stacks-referee": {
 "created": "2026-12-07",
@@ -82717,6 +83568,20 @@
 "repo": "RetroPortLab/ZXNEXT-Amiga",
 "topics": []
 },
+"return7-t/nano-live2d-studio": {
+"created": "2026-12-09",
+"desc": "AI Live2D 38-layer decomposition (Gemini Nano Banana 3), 60FPS WebGL2 stencil/Bezier engine, local 52-ARKit face tracking & cross-platform Windows/macOS transparent desktop pet",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "Return7-T/nano-live2d-studio",
+"topics": [
+"ai-avatar",
+"desktop-pet",
+"electron",
+"face-tracking",
+"gemini"
+]
+},
 "return7-t/yt-decision-scout": {
 "created": "2026-12-08",
 "desc": "Chrome extension powered by Google Gemini Decision 1: zero-download 10s weighted multi-dimensional AI scoring overlay for YouTube homepage feeds.",
@@ -83282,14 +84147,31 @@
 "created": "2026-12-04",
 "desc": "",
 "hn": {
-"c": 29,
+"c": 32,
 "id": 50807502,
-"pts": 51
+"pts": 52
 },
 "lang": "TypeScript",
 "last_seen": "2026-12-10",
 "repo": "riseandignite/minimail",
 "topics": []
+},
+"rishabkumar7/cloudnotes": {
+"created": "2020-04-14",
+"desc": "Notes for my Cloud certifications.",
+"lang": "Other",
+"last_seen": "2026-12-10",
+"repo": "rishabkumar7/CloudNotes",
+"tags": [
+"iac"
+],
+"topics": [
+"aws",
+"azure",
+"cloud-certifications",
+"linux",
+"notes"
+]
 },
 "rishii-hub/crest": {
 "created": "2026-11-22",
@@ -84075,6 +84957,14 @@
 "rust",
 "tauri"
 ]
+},
+"rodrigolangella/pub_scripts": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "PowerShell",
+"last_seen": "2026-12-10",
+"repo": "rodrigolangella/Pub_Scripts",
+"topics": []
 },
 "rodrigonso/loopui": {
 "created": "2026-11-23",
@@ -86240,7 +87130,7 @@
 "created": "2026-11-30",
 "desc": "Persian PDF to right-to-left EPUB converter using the Bina 0.4 Microscopy OCR model",
 "lang": "Swift",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-10",
 "repo": "sallar/barg",
 "topics": []
 },
@@ -86833,6 +87723,14 @@
 "repo": "Sank-kab/KaiClear",
 "topics": []
 },
+"sanmingyue/sanmingyue-narramem": {
+"created": "2026-12-09",
+"desc": "Reversible dual-core plugin for SillyTavern: dedicated UI, Narramem concurrent memory, declarative variable status bar, preset workbench, and Pseudo-IDE card studio.",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "sanmingyue/sanmingyue-narramem",
+"topics": []
+},
 "sannincreate/prison-26-life-script": {
 "created": "2026-12-07",
 "desc": "Prison Life Script — Roblox Lua script with GUI for Prison Life. For keyless Windows executors. Provided as a portable x64-friendly package.",
@@ -87358,6 +88256,14 @@
 "advancedeast",
 "asana"
 ]
+},
+"sayaka-aiart/live2d-parts-splitter": {
+"created": "2026-12-10",
+"desc": "",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "sayaka-aiart/Live2D-Parts-Splitter",
+"topics": []
 },
 "sayed-imran/agent-platform-demo": {
 "created": "2026-11-22",
@@ -88230,6 +89136,14 @@
 "lang": "Lua",
 "last_seen": "2026-12-02",
 "repo": "SeiShonagon520/balatro-coop-android",
+"topics": []
+},
+"seismicng/helixcore": {
+"created": "2026-12-06",
+"desc": "HelixCore enables real-time, data-driven analytics on a cloud-enabled platform with auto-scaling engine capabilities.",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "SeismicNG/HelixCore",
 "topics": []
 },
 "seizequeentier/roblox-executor-x64": {
@@ -90437,7 +91351,7 @@
 "created": "2026-12-07",
 "desc": "A web UI for running the Cohere Transcribe 2 models on a Mac",
 "lang": "HTML",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-10",
 "repo": "simonw/cohere-transcribe-ui",
 "topics": []
 },
@@ -90766,7 +91680,7 @@
 "desc": "RTX 4070 Laptop 8 GB 本机运行 Qwen4-35B-A3B：512K INT8 KV、DFlash2 + lookup、Strata 补丁与完整实测数据",
 "lang": "Python",
 "last_seen": "2026-12-06",
-"repo": "Sisyphbaous-DT-Project/qwen4-35b-a3b-strata-4070laptop",
+"repo": "Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks",
 "topics": []
 },
 "sitraka17/retail-analytics-example": {
@@ -91535,6 +92449,20 @@
 "ocaml"
 ]
 },
+"sneeker/lrdiag": {
+"created": "2026-12-06",
+"desc": "Implementation of Pottiers \"Reachability and Error Diagnosis in LR(1) Parsers\" in OCaml",
+"lang": "OCaml",
+"last_seen": "2026-12-10",
+"repo": "sneeker/lrdiag",
+"topics": [
+"lr1",
+"ocaml",
+"parser",
+"pottier",
+"reachability"
+]
+},
 "snehil-shah/ex_fuzz": {
 "created": "2026-11-14",
 "desc": "Coverage-guided fuzz testing for Elixir.",
@@ -91972,6 +92900,20 @@
 "repo": "someben/dungeon-bang",
 "topics": []
 },
+"somilkhan/eclipse-2": {
+"created": "2026-11-26",
+"desc": "Eclipse 2: privacy, downloads and feed tools for Instagram as an Xposed module (libxposed API 102; Vector, LSPosed, LSPatch). GPL-3.0. Continuation of InstaEclipse.",
+"lang": "Java",
+"last_seen": "2026-12-10",
+"repo": "somilkhan/Eclipse-2",
+"topics": [
+"adblock",
+"android",
+"android-mod",
+"dexkit",
+"ghost-mode"
+]
+},
 "soml-lang/soml": {
 "created": "2026-10-09",
 "desc": "A config format for humans",
@@ -92025,7 +92967,7 @@
 "created": "2026-12-08",
 "desc": "松果 SONG — 原生 Android 实时液态玻璃多音源音乐播放器 (Kotlin / Jetpack Compose / Backdrop / Media3)",
 "lang": "Kotlin",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "repo": "SongTuT666/Songguo-SONG",
 "topics": []
 },
@@ -92838,6 +93780,20 @@
 "fortnite",
 "fortnite-fps",
 "fps-boost"
+]
+},
+"sqycoder/school-promo-film": {
+"created": "2026-12-09",
+"desc": "为任意高校制作 1920x1080/30fps/38.8s 校园宣传片的 skill：官网采数 → 素材加工 → 逐帧渲染 → 编码 → QA",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "sqyCoder/school-promo-film",
+"topics": [
+"ffmpeg",
+"gsap",
+"promo-film",
+"puppeteer",
+"school"
 ]
 },
 "srayansh-gupta/blackburn---ios-dev-on-linux": {
@@ -93875,10 +94831,18 @@
 "topics": [
 "terraria",
 "terraria-config-editor",
-"terraria-mod-list",
+"terraria-mod-list-view",
 "terraria-offline",
 "terraria-profile-manager"
 ]
+},
+"storeframe/module-rustpack": {
+"created": "2026-11-28",
+"desc": "Plug-and-play JavaScript bundler for Magento 2 and Mage-OS, written in Rust. Bundles RequireJS and Knockout for both the storefront and the admin, automatically after every static content deploy. A zero-setup alternative to Baler, MagePack and Advanced Bundling.",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "Storeframe/module-rustpack",
+"topics": []
 },
 "stormashas/rpocket-team-fapcraft-fully-cleaned": {
 "created": "2026-12-02",
@@ -94558,6 +95522,18 @@
 "macos",
 "react",
 "speech-to-text"
+]
+},
+"sunmy0619/codex-sunroom-theme": {
+"created": "2026-12-09",
+"desc": "晴空之室 · A cozy Codex theme for Windows. 窗景、字体、图标与可选悄悄话。",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "sunmy0619/codex-sunroom-theme",
+"topics": [
+"codex",
+"codex-theme",
+"windows"
 ]
 },
 "sunnyyoung/untcc": {
@@ -96116,6 +97092,14 @@
 "repo": "tarqmamdouh/agent-theater",
 "topics": []
 },
+"tarsisius-nanda/antigravity-custom-theme-mod": {
+"created": "2026-12-09",
+"desc": "Antigravity Custom Theme Mod (Tawa Rust Edition) - Full English UI, ON/OFF toggle, and Antigravity v44+ sidebar support",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "tarsisius-nanda/antigravity-custom-theme-mod",
+"topics": []
+},
 "tarteelai/quranic-universal-library": {
 "created": "2024-06-11",
 "desc": "A comprehensive collection of Quran resources",
@@ -96335,7 +97319,7 @@
 "created": "2026-12-08",
 "desc": "Фикс в 1 клик для превью/аватарок YouTube и размытых картинок в Discord при работе с zapret",
 "lang": "PowerShell",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "repo": "TeaPirat/zapret-ytimg-fix",
 "topics": []
 },
@@ -96678,6 +97662,23 @@
 "99-nights-in-the-forest-script",
 "99-nights-in-the-forest-script-2026",
 "auto-farm"
+]
+},
+"tensorpass/aiconnect": {
+"created": "2026-11-12",
+"desc": "AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iPhone and iPad. The SDK works with React, Web Components, MCP and OpenAI, Anthropic and Vercel AI SDKs.",
+"lang": "TypeScript",
+"last_seen": "2026-12-10",
+"repo": "tensorpass/aiconnect",
+"tags": [
+"mcp"
+],
+"topics": [
+"ai-chatbot",
+"ai-sdk",
+"ai-wallet",
+"anthropic",
+"browser-extension"
 ]
 },
 "tenvpn/cascade-configs": {
@@ -97266,6 +98267,14 @@
 "lang": "Python",
 "last_seen": "2026-12-10",
 "repo": "Th0rgal/satmux",
+"topics": []
+},
+"thabomokoena261183/novaforge": {
+"created": "2026-12-06",
+"desc": "NovaForge is a high-performance, real-time data processing platform, utilizing advanced orchestrator and scheduler capabilities for scalable automation.",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "ThaboMokoena261183/NovaForge",
 "topics": []
 },
 "thakurjames/parallels-desktop-19-pro": {
@@ -98175,7 +99184,7 @@
 "desc": "Self-hosted multi-device & multi-account Zalo proxy and Flutter client with Noise transport and HPKE vault encryption",
 "lang": "Dart",
 "last_seen": "2026-12-10",
-"repo": "thuupx/zalos",
+"repo": "undevable/zalos",
 "topics": []
 },
 "thyanri/chat-na-tela": {
@@ -98225,11 +99234,20 @@
 },
 "tiann/idroid": {
 "created": "2026-12-09",
-"desc": "",
+"desc": "Open an app. You're in iOS.",
+"hn": {
+"c": 30,
+"id": 50833569,
+"pts": 113
+},
 "lang": "C++",
 "last_seen": "2026-12-10",
 "repo": "tiann/iDroid",
-"topics": []
+"topics": [
+"android",
+"ios",
+"virtual-machine"
+]
 },
 "tiann/kernelsu": {
 "created": "2022-12-09",
@@ -99901,6 +100919,14 @@
 "repo": "treppenwitzism/heavenward",
 "topics": []
 },
+"trevaun23/vicenet": {
+"created": "2026-12-10",
+"desc": "NPCs in GTA that talk, remember, react and act.",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "trevaun23/ViceNET",
+"topics": []
+},
 "trevorcesur-maker/orbit-gateway": {
 "created": "2026-12-01",
 "desc": "orbit-gateway service",
@@ -100033,6 +101059,14 @@
 "tags": [
 "duckdb"
 ],
+"topics": []
+},
+"trollstorex/xhsduoglass": {
+"created": "2026-12-09",
+"desc": "小红书液态玻璃开关 · 移植自 WBDuoGlass",
+"lang": "Objective-C",
+"last_seen": "2026-12-10",
+"repo": "TrollStoreX/XHSDuoGlass",
 "topics": []
 },
 "tromptz/zelda-tears-of-the-kingdom-clarity-patcher": {
@@ -100225,6 +101259,14 @@
 "repo": "trymirai/uzu",
 "topics": []
 },
+"trypsynth/equalphoto": {
+"created": "2026-12-09",
+"desc": "A VoiceOver friendly Mac app that protects sighted people from sensitive content, whether they like it or not",
+"lang": "Swift",
+"last_seen": "2026-12-10",
+"repo": "trypsynth/EqualPhoto",
+"topics": []
+},
 "tsaklidis/myeksoda": {
 "created": "2026-11-15",
 "desc": "Scan Greek e-receipts, track spending and prices. Private, encrypted, on your phone only.",
@@ -100281,6 +101323,20 @@
 "mouse-roblox",
 "mouse-roblox-script",
 "mouse-script"
+]
+},
+"tsuyoshiushio/promptpad": {
+"created": "2026-12-10",
+"desc": "日本語 IME で安心してコーディングエージェント用プロンプトを書ける Windows 専用の小さなエディター",
+"lang": "C#",
+"last_seen": "2026-12-10",
+"repo": "TsuyoshiUshio/PromptPad",
+"topics": [
+"copilot",
+"dotnet",
+"ime",
+"japanese",
+"prompt"
 ]
 },
 "tt-a1i/archify": {
@@ -100428,7 +101484,7 @@
 "desc": "Use USB headphones/speakers, Bluetooth audio, and extra controllers on any modded Xbox 360 (RGH, JTAG, or ABadAvatar).",
 "lang": "C",
 "last_seen": "2026-12-03",
-"repo": "Tupapa2712/bt360",
+"repo": "Tupapa2712/AnyLink360",
 "topics": []
 },
 "turboderp-org/exllamav3": {
@@ -100933,6 +101989,14 @@
 "repo": "ughhlarpers/larp-launcher",
 "topics": []
 },
+"uiam-net/uiam-server": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "Kotlin",
+"last_seen": "2026-12-10",
+"repo": "uiam-net/uiam-server",
+"topics": []
+},
 "uiverse-io/galaxy": {
 "created": "2023-10-01",
 "desc": "The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailwind.",
@@ -101105,6 +102169,14 @@
 "apex-aimbot-undetected",
 "apex-crack"
 ]
+},
+"undevable/zalos": {
+"created": "2026-11-24",
+"desc": "Self-hosted multi-device & multi-account Zalo proxy and Flutter client with Noise transport and HPKE vault encryption",
+"lang": "Dart",
+"last_seen": "2026-12-10",
+"repo": "undevable/zalos",
+"topics": []
 },
 "uni-medical/sage-med-harness": {
 "created": "2026-12-02",
@@ -102061,6 +103133,14 @@
 "repo": "vanshvats07/devdock",
 "topics": []
 },
+"vantamaxx/vanta": {
+"created": "2026-12-10",
+"desc": "Python-simple, Rust-safe, C/LLVM-fast programming language toolchain",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "vantamaxx/vanta",
+"topics": []
+},
 "vapmuz/mocktastic": {
 "created": "2026-08-22",
 "desc": "Custom client implementation in C++ of Meshtastic for ArduinoIDE and ESP32 (Lilygo T3 v1.6.1).",
@@ -102578,6 +103658,104 @@
 "repo": "verdite-project/citadel",
 "topics": []
 },
+"veristack-ai/document-liveness-api-go": {
+"created": "2026-12-09",
+"desc": "Go client and examples for the Veristack document liveness API: detect printed copies, screen replays and swapped portraits on ID photos. Standard library only.",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/document-liveness-api-go",
+"topics": [
+"api-client",
+"document-liveness",
+"document-verification",
+"fraud-detection",
+"go"
+]
+},
+"veristack-ai/document-liveness-api-ruby": {
+"created": "2026-12-09",
+"desc": "Ruby client and scripts for the Veristack document liveness API: detect printed copies, screen replays and swapped portraits on ID photos. Standard library only.",
+"lang": "Ruby",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/document-liveness-api-ruby",
+"topics": [
+"api-client",
+"document-liveness",
+"document-verification",
+"fraud-detection",
+"id-verification"
+]
+},
+"veristack-ai/face-liveness-api-go": {
+"created": "2026-12-09",
+"desc": "Go client and examples for the Veristack face liveness API: detect photo, screen replay and mask spoofs in a selfie, with capture checks and a retake gate. Standard library only.",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/face-liveness-api-go",
+"topics": [
+"anti-spoofing",
+"api-client",
+"face-liveness",
+"go",
+"go-client"
+]
+},
+"veristack-ai/face-liveness-api-javascript": {
+"created": "2026-12-09",
+"desc": "Node.js client and examples for the Veristack face liveness API: detect photo, screen replay and mask spoofs in a selfie, with capture checks and a retake gate. Zero dependencies.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/face-liveness-api-javascript",
+"topics": [
+"anti-spoofing",
+"api-client",
+"esm",
+"face-liveness",
+"identity-verification"
+]
+},
+"veristack-ai/face-liveness-api-python": {
+"created": "2026-12-09",
+"desc": "Python client and scripts for the Veristack face liveness API: detect photo, screen replay and mask spoofs in a selfie, with capture checks and a retake gate. Built on requests.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/face-liveness-api-python",
+"topics": [
+"anti-spoofing",
+"api-client",
+"face-liveness",
+"identity-verification",
+"kyc"
+]
+},
+"veristack-ai/face-liveness-api-ruby": {
+"created": "2026-12-09",
+"desc": "Ruby client and scripts for the Veristack face liveness API: detect photo, screen replay and mask spoofs in a selfie, with capture checks and a retake gate. Standard library only.",
+"lang": "Ruby",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/face-liveness-api-ruby",
+"topics": [
+"anti-spoofing",
+"api-client",
+"face-liveness",
+"identity-verification",
+"kyc"
+]
+},
+"veristack-ai/face-recognition-api-go": {
+"created": "2026-12-09",
+"desc": "Go client and examples for the Veristack face recognition API: face verification, 1:N face search, face login, liveness detection and age check. Standard library only.",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/face-recognition-api-go",
+"topics": [
+"age-verification",
+"anti-spoofing",
+"api-client",
+"face-login",
+"face-matching"
+]
+},
 "veristack-ai/face-recognition-api-javascript": {
 "created": "2026-12-08",
 "desc": "Node.js client and examples for the Veristack face recognition API: face verification, 1:N face search, face login, liveness detection and age check. Zero dependencies.",
@@ -102604,6 +103782,34 @@
 "api-client",
 "face-login",
 "face-matching"
+]
+},
+"veristack-ai/face-recognition-api-ruby": {
+"created": "2026-12-09",
+"desc": "Ruby client and scripts for the Veristack face recognition API: face verification, 1:N face search, face login, liveness detection and age check. Standard library only.",
+"lang": "Ruby",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/face-recognition-api-ruby",
+"topics": [
+"age-verification",
+"anti-spoofing",
+"api-client",
+"face-login",
+"face-matching"
+]
+},
+"veristack-ai/id-document-verification-api-go": {
+"created": "2026-12-09",
+"desc": "Go client and examples for the Veristack ID document verification API: OCR, MRZ and barcode reading, document liveness, ID + selfie verification and CSV batch export.",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/id-document-verification-api-go",
+"topics": [
+"api-client",
+"document-liveness",
+"document-verification",
+"drivers-license",
+"go"
 ]
 },
 "veristack-ai/id-document-verification-api-javascript": {
@@ -102634,6 +103840,34 @@
 "id-verification"
 ]
 },
+"veristack-ai/id-document-verification-api-ruby": {
+"created": "2026-12-09",
+"desc": "Ruby client and scripts for the Veristack ID document verification API: OCR, MRZ and barcode reading, document liveness, ID + selfie verification and CSV batch export.",
+"lang": "Ruby",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/id-document-verification-api-ruby",
+"topics": [
+"api-client",
+"document-liveness",
+"document-verification",
+"drivers-license",
+"id-verification"
+]
+},
+"veristack-ai/synthetic-test-documents-api-go": {
+"created": "2026-12-09",
+"desc": "Go client and examples for the Veristack synthetic document API: generate fictional, watermarked test IDs and passports for KYC and QA automation.",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/synthetic-test-documents-api-go",
+"topics": [
+"api-client",
+"go",
+"go-client",
+"golang",
+"id-card-generator"
+]
+},
 "veristack-ai/synthetic-test-documents-api-javascript": {
 "created": "2026-12-08",
 "desc": "Node.js client and examples for the Veristack synthetic document API: generate fictional, watermarked test IDs and passports for KYC and QA automation. Zero dependencies.",
@@ -102660,6 +103894,20 @@
 "identity-verification",
 "kyc-testing",
 "passport-generator"
+]
+},
+"veristack-ai/synthetic-test-documents-api-ruby": {
+"created": "2026-12-09",
+"desc": "Ruby client and scripts for the Veristack synthetic document API: generate fictional, watermarked test IDs and passports for KYC and QA automation.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "veristack-ai/synthetic-test-documents-api-ruby",
+"topics": [
+"api-client",
+"id-card-generator",
+"identity-verification",
+"kyc-testing",
+"net-http"
 ]
 },
 "vermaden/pkgbase": {
@@ -102907,7 +104155,7 @@
 "desc": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
 "lang": "Rust",
 "last_seen": "2026-12-04",
-"repo": "VictoryX-dev/VictoryX",
+"repo": "VictoryX-dev/Revive",
 "topics": []
 },
 "videlmasr04/fps-tweaks-support": {
@@ -103506,6 +104754,14 @@
 "xposed"
 ]
 },
+"vivienwhit/mingrui": {
+"created": "2026-12-08",
+"desc": "明瑞门诊管理系统",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "VivienWhit/mingrui",
+"topics": []
+},
 "vivizzz007/vivi-music": {
 "created": "2025-04-22",
 "desc": "Vivi-Music is an expressive Material 3–based YouTube Music client for Android.",
@@ -104041,7 +105297,7 @@
 "created": "2015-02-09",
 "desc": "Parallel OS, with GUI, Terminal, OO Assembler, Class libraries, C-Script compiler, Lisp interpreter and more...",
 "hn": {
-"c": 3,
+"c": 4,
 "id": 50800728,
 "pts": 11
 },
@@ -104403,9 +105659,9 @@
 },
 "wangzan101/porthole": {
 "created": "2026-12-08",
-"desc": "iPhone Mirroring for Android. Use your android phone right from your Mac — no picking it up, no setup, no terminal.",
+"desc": "iPhone Mirroring for Android. Use your Android phone right from your Mac — no picking it up, no setup, no terminal.",
 "lang": "Swift",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "repo": "wangzan101/Porthole",
 "topics": []
 },
@@ -105064,6 +106320,14 @@
 "repo": "wemkk1/rele-xray",
 "topics": []
 },
+"wenchuan22/wenchuan-ecommerce": {
+"created": "2026-11-23",
+"desc": "闻川商城管理系统由闻川电子商务有限公司运营，面向全渠道零售业务，覆盖商品、订单、库存、会员、供应商、营销、财务对账与经营分析等日常运营场景。系统采用桌面优先的响应式布局，支持在电脑、平板与手机浏览器中访问。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "wenchuan22/wenchuan-ecommerce",
+"topics": []
+},
 "wendelladriel/gopher-swarm": {
 "created": "2026-12-05",
 "desc": "An MMO-style browser arena on a Laravel Go server tick: one goroutine per gopher, with a live RAM/CPU meter.",
@@ -105086,6 +106350,14 @@
 "lang": "Go",
 "last_seen": "2026-12-04",
 "repo": "WendellAdriel/laravel-go-image",
+"topics": []
+},
+"wendellluke/tianxu": {
+"created": "2026-12-08",
+"desc": "天旭能源监测平台",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "WendellLuke/tianxu",
 "topics": []
 },
 "wendersoon/radar-cnpj-mcp": {
@@ -105724,6 +106996,14 @@
 "repo": "williamlavant7-dev/Unbarreled",
 "topics": []
 },
+"williejulia/qiming": {
+"created": "2026-12-08",
+"desc": "启明学籍管理平台",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "WillieJulia/qiming",
+"topics": []
+},
 "willow-01409/windows-handheld-gaming-companion": {
 "created": "2026-11-29",
 "desc": "Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools.",
@@ -105911,6 +107191,14 @@
 "fire-tv",
 "google-tv"
 ]
+},
+"winniback/zhaoyuan": {
+"created": "2026-12-08",
+"desc": "兆远物流调度系统",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "WinniBack/zhaoyuan",
+"topics": []
 },
 "winston003/dsh-plugin-still-in-business": {
 "created": "2026-12-03",
@@ -107584,7 +108872,7 @@
 "created": "2026-11-30",
 "desc": "Batared —— 小红书网页的轻量 Android 客户端外壳（纯 Java + WebView，零第三方依赖）",
 "lang": "Java",
-"last_seen": "2026-12-01",
+"last_seen": "2026-12-10",
 "repo": "XiaoshengTongxue/Batared",
 "topics": [
 "android",
@@ -107692,8 +108980,16 @@
 "created": "2026-12-08",
 "desc": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
 "lang": "JavaScript",
-"last_seen": "2026-12-09",
+"last_seen": "2026-12-10",
 "repo": "xikhar/playbanana3",
+"topics": []
+},
+"xikhar/terrabanana": {
+"created": "2026-12-10",
+"desc": "Paint a layout, let Nano Banana 3 turn it into 3D terrain. Runs entirely in the browser.",
+"lang": "JavaScript",
+"last_seen": "2026-12-10",
+"repo": "xikhar/terrabanana",
 "topics": []
 },
 "xin-yuxiao/awesome-ai-for-astronomy": {
@@ -107913,6 +109209,20 @@
 "plugin",
 "poe2",
 "poefixer"
+]
+},
+"xocothemes/lucenta": {
+"created": "2026-11-14",
+"desc": "Lucenta is an Astro theme for design studios, creative agencies and portfolios that want the work to do the talking.",
+"lang": "Astro",
+"last_seen": "2026-12-10",
+"repo": "xocothemes/lucenta",
+"topics": [
+"astro-tailwind",
+"astro-template",
+"astro-theme",
+"astro-themes",
+"astro-typescript"
 ]
 },
 "xonsh/xonsh": {
@@ -109109,6 +110419,20 @@
 "repo": "Yigder/Prism",
 "topics": []
 },
+"yihang-lv/yhorizon-jm-engineering": {
+"created": "2026-12-09",
+"desc": "Independent engineering analysis, COMSOL simulations, experimental testing, and design optimization based on the YHorizon-JM robotic joint module.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "Yihang-Lv/YHorizon-JM-Engineering",
+"topics": [
+"actuator",
+"comsol",
+"finite-element-analysis",
+"mechanical-engineering",
+"planetary-gearbox"
+]
+},
 "yikart/aitoearn": {
 "created": "2025-02-24",
 "desc": "Let's use AI to Earn!",
@@ -109439,6 +110763,14 @@
 "topaz-gigapixel-ai"
 ]
 },
+"youdao33/anlan-dr": {
+"created": "2026-11-23",
+"desc": "安澜数据科技有限公司面向关键业务连续性打造的一体化灾备运营控制台。系统统一管理灾备资产、容灾机房、保护策略、备份任务、恢复演练与应急预案，并将运行告警与统计报表集中呈现，帮助灾备团队持续掌握保护覆盖与恢复能力。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "youdao33/anlan-dr",
+"topics": []
+},
 "youdidking/nightline-railway": {
 "created": "2026-11-05",
 "desc": "NIGHTLINE on Railway: Real Xray-core & sing-box, 4-way Telegram proxy, all on a single TCP port & volume.",
@@ -109641,6 +110973,14 @@
 "network-tools",
 "privacy"
 ]
+},
+"yt253284494/h5-todo-board": {
+"created": "2026-12-09",
+"desc": "A work todo list you open only while at work — one file, offline, and entirely yours.",
+"lang": "Vue",
+"last_seen": "2026-12-10",
+"repo": "yt253284494/h5-todo-board",
+"topics": []
 },
 "ytti/oxidized": {
 "created": "2013-04-17",
@@ -110878,6 +112218,14 @@
 "repo": "zazencodes/zazencodes-season-3",
 "topics": []
 },
+"zcode99/hengyuan-hr": {
+"created": "2026-11-23",
+"desc": "衡远人力管理系统是衡远人力资源服务有限公司内部使用的一体化人力资源平台，覆盖员工全生命周期管理、组织与岗位管理、招聘、考勤、薪酬、绩效、合同及人力数据分析等核心场景。系统采用中文界面，桌面端优先并适配平板与手机浏览。",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "zcode99/hengyuan-hr",
+"topics": []
+},
 "zecaro/qemudroid": {
 "created": "2026-11-30",
 "desc": "Full-system QEMU 10.0.0 emulator booting an unmodified Samsung Galaxy A05 (MT6768 / One UI 5.1) stock ROM with real TEEGRIS & Mali-G52 GPU on Apple Silicon",
@@ -111101,6 +112449,14 @@
 "gestures",
 "ipad"
 ]
+},
+"zephyr6053/boyuan": {
+"created": "2026-12-08",
+"desc": "",
+"lang": "PHP",
+"last_seen": "2026-12-10",
+"repo": "zephyr6053/boyuan",
+"topics": []
 },
 "zephyrproject-rtos/zephyr": {
 "created": "2016-05-26",
@@ -112386,6 +113742,14 @@
 "direct3d9",
 "dxvk"
 ]
+},
+"zwaetschge/far-cry-3-android": {
+"created": "2026-12-09",
+"desc": "Clean-room native ARM64 Android port (Lazy JIT + Self-Build AOT) of Far Cry 3 (PC DirectX 9)",
+"lang": "C",
+"last_seen": "2026-12-10",
+"repo": "zwaetschge/far-cry-3-android",
+"topics": []
 },
 "zwaetschge/outlast-android": {
 "created": "2026-12-04",
