@@ -1053,6 +1053,20 @@
 "repo": "4lwayz/portwatch-vi",
 "topics": []
 },
+"51bodila/quant-trading-math": {
+"created": "2026-12-09",
+"desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+"lang": "Python",
+"last_seen": "2026-12-10",
+"repo": "51bodila/quant-trading-math",
+"topics": [
+"algorithmic-trading",
+"black-scholes",
+"python",
+"quant",
+"quant-interview"
+]
+},
 "52lxcloud/embyaccelerator": {
 "created": "2026-12-04",
 "desc": "Emby 插件：让 TMDB、TheTVDB 刮削走你的反向代理",
@@ -23191,6 +23205,14 @@
 "database-branching"
 ]
 },
+"dbc-hbin/muse-discord-gateway-core": {
+"created": "2026-12-10",
+"desc": "Go Discord gateway core: durable claim/lease queue bridge between Discord and an external assistant",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "dbc-hbin/muse-discord-gateway-core",
+"topics": []
+},
 "dbcaskml183-dotcom/dsh-prelude": {
 "created": "2026-11-03",
 "desc": "DeepSeek Harness (DSH) 提示词工程插件。在输入框里发现遗漏，从 90 张方法卡选一句补入，或对照原稿改写、核对引文并恢复原话。Prompt editor for DSH with method cards, draft comparison and quote recovery.",
@@ -29146,6 +29168,14 @@
 "code-cleanup"
 ]
 },
+"elaaabozak/vi-launcher": {
+"created": "2026-12-09",
+"desc": "VI-Launcher / VI-MP -  One-Click Setup & Play",
+"lang": "C++",
+"last_seen": "2026-12-10",
+"repo": "elaaabozak/VI-Launcher",
+"topics": []
+},
 "elastic/elasticsearch": {
 "created": "2010-02-08",
 "desc": "Free and Open Source, Distributed, RESTful Search Engine",
@@ -34441,7 +34471,7 @@
 "hn": {
 "c": 223,
 "id": 50790663,
-"pts": 344
+"pts": 345
 },
 "lang": "C++",
 "last_seen": "2026-12-10",
@@ -38042,7 +38072,7 @@
 "hn": {
 "c": 206,
 "id": 50818064,
-"pts": 747
+"pts": 749
 },
 "lang": "Lean",
 "last_seen": "2026-12-10",
@@ -48282,6 +48312,14 @@
 "repo": "jijiang2333/DY778",
 "topics": []
 },
+"jimbob4000/vita-return-to-launcher": {
+"created": "2026-12-09",
+"desc": "PS Vita taiHEN plugin that reopens your launcher after a game closes, with a companion app for setup",
+"lang": "C",
+"last_seen": "2026-12-10",
+"repo": "jimbob4000/Vita-Return-to-Launcher",
+"topics": []
+},
 "jimesarrice/qwen4-android-stream": {
 "created": "2026-12-07",
 "desc": "Android streaming inference for Qwen4-35B-A3B on Snapdragon, with experimental Hexagon NPU acceleration and a local chat app.",
@@ -50144,7 +50182,7 @@
 },
 "k4z3x0r/kazexor-patches": {
 "created": "2026-12-02",
-"desc": "100% Non-Root Android patch suite for Morphe — 2,308 unique patches across 48 apps (51 packages), Aurora X0R v4.0 adaptive UI, 96 languages (9 RTL), 9 CI gates & SLSA-attested releases.",
+"desc": "100% Non-Root Android patch suite for Morphe — 2,099 unique patches across 49 apps (52 packages), Aurora X0R adaptive UI, 222 languages (248 locales / 17 RTL), automated CI gates & SLSA-attested releases.",
 "lang": "Java",
 "last_seen": "2026-12-10",
 "repo": "k4z3x0r/kazexor-patches",
@@ -95607,6 +95645,14 @@
 "repo": "Tangerine-29/MetalTabbar",
 "topics": []
 },
+"tangerine-29/sub2api-plugin-aeon": {
+"created": "2026-12-09",
+"desc": "Sub Aeon transport adapter for Sub2API, developed by shtm",
+"lang": "Go",
+"last_seen": "2026-12-10",
+"repo": "Tangerine-29/sub2api-plugin-aeon",
+"topics": []
+},
 "tangerineturtle1/nx2navi": {
 "created": "2026-11-07",
 "desc": "",
@@ -109423,6 +109469,14 @@
 "lang": "Dart",
 "last_seen": "2026-12-10",
 "repo": "YuanDevTeam/OneXray",
+"topics": []
+},
+"yuanmoer/notibridge": {
+"created": "2026-12-09",
+"desc": "",
+"lang": "Java",
+"last_seen": "2026-12-10",
+"repo": "YuanMoer/NotiBridge",
 "topics": []
 },
 "yuanshi233/linux-printer-scx-4521f": {
