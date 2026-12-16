@@ -1088,6 +1088,20 @@
 "repo": "2dust/v2rayNG",
 "topics": []
 },
+"2gqgcspwbf-cloudbmp/senior-safety-wp-shortcodes": {
+"created": "2026-12-14",
+"desc": "Senior Scam Prevention. Short, plain steps for checking a photo someone sent you. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "PHP",
+"last_seen": "2026-12-16",
+"repo": "2gqgcspwbf-cloudbmp/senior-safety-wp-shortcodes",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "2rui88/super_knowledge": {
 "created": "2026-12-01",
 "desc": "",
@@ -1366,6 +1380,20 @@
 "rustingstrata"
 ]
 },
+"4guskin4/age-verification-sample-flutter": {
+"created": "2026-12-11",
+"desc": "Flutter Dart project: Age Verification with Anti-Spoofing with the FaceOnLive SDK. FaceOnLive on-device face recognition, liveness detection and ID verification SDK example on flutter for age-verification. Source code, setup steps and integration notes.",
+"lang": "Dart",
+"last_seen": "2026-12-16",
+"repo": "4Guskin4/age-verification-sample-flutter",
+"topics": [
+"age-estimation",
+"age-verification",
+"biometrics",
+"computer-vision",
+"dart"
+]
+},
 "4guskin4/catppuccin-powerlevel10k-themes": {
 "created": "2026-12-15",
 "desc": "Powerlevel10k themes inspired by the Catppuccin color palettes",
@@ -1412,6 +1440,28 @@
 "lang": "JavaScript",
 "last_seen": "2026-12-06",
 "repo": "4ian/GDevelop",
+"topics": []
+},
+"4lexsss/awareness-course-next-app": {
+"created": "2026-12-15",
+"desc": "awareness-course-next-app (Next.js page). Phishing often comes from a profile with a stolen face. Staff can check it. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "4Lexsss/awareness-course-next-app",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
+"4lexsss/gtaonlinelinux": {
+"created": "2026-12-15",
+"desc": "Script to play gta online on linux",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "4Lexsss/GTAOnlineLinux",
 "topics": []
 },
 "4lwayz/portwatch-vi": {
@@ -1628,7 +1678,7 @@
 "created": "2026-12-09",
 "desc": "ACS - Android IDE with Gradle build, terminal, SDK manager and AI assistant",
 "lang": "Java",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-16",
 "repo": "706412584/android-acs",
 "topics": [
 "android",
@@ -2527,6 +2577,14 @@
 "decypharr"
 ]
 },
+"abdalrahman-raja/geography-map-style-animations": {
+"created": "2026-12-15",
+"desc": "Python project",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "abdalrahman-raja/Geography-Map-Style-Animations",
+"topics": []
+},
 "abdalrahman-raja/rx-counter-kiosk": {
 "created": "2026-12-15",
 "desc": "Kiosk mode for the pickup counter. _Working notes for a small project. Work in progress. Things move around between releases._ FaceOnLive face recognition and liveness on ios for identity verification.",
@@ -2770,6 +2828,20 @@
 "last_seen": "2026-12-10",
 "repo": "Abhisek077/raybanclaude-android",
 "topics": []
+},
+"abhishek-bigstep/checkout-audit-log": {
+"created": "2026-12-15",
+"desc": "Library borrowing (Android, Kotlin). Logs every decision for the borrowers to an append-only file, with no images, and can purge by age. A self-service desk recognises a registered borrower so they can check out without scanning a card. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "Abhishek-Bigstep/checkout-audit-log",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "abhishek2908-ak/campus-escape": {
 "created": "2026-12-04",
@@ -3020,6 +3092,20 @@
 "biometrics",
 "computer-vision",
 "dart",
+"face-recognition",
+"face-sdk"
+]
+},
+"absaralam/borrowed-candidate-photos": {
+"created": "2026-12-15",
+"desc": "borrowed-candidate-photos. Candidate photos that are not theirs FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "HTML",
+"last_seen": "2026-12-16",
+"repo": "absaralam/borrowed-candidate-photos",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
 "face-recognition",
 "face-sdk"
 ]
@@ -4249,6 +4335,20 @@
 "codex",
 "developer-workflow",
 "docker"
+]
+},
+"afk-in-rl/tsubasa": {
+"created": "2026-12-12",
+"desc": "A UDP tunnel and VPN for bad network paths: rebuilds lost packets instead of waiting for them, uses several routes at once, and keeps packets out of sizes the path drops.",
+"lang": "Go",
+"last_seen": "2026-12-16",
+"repo": "AFK-in-RL/tsubasa",
+"topics": [
+"forward-error-correction",
+"golang",
+"multipath",
+"networking",
+"packet-loss"
 ]
 },
 "afk-surf/comma": {
@@ -5507,6 +5607,28 @@
 "lang": "Kotlin",
 "last_seen": "2026-12-15",
 "repo": "aitvbee/tvbee-sender",
+"topics": []
+},
+"aivane/farm-crew-faces": {
+"created": "2026-12-15",
+"desc": "Enrol and identify for the packing shed. Keeps a small on-device gallery of workers: enrol someone once, then ask who is this for any photo. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "aivane/farm-crew-faces",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
+"aivane/spark": {
+"created": "2026-12-15",
+"desc": "SPARK: Sim-ready Part-level Articulated Reconstruction with VLM Knowledge",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "aivane/SPARK",
 "topics": []
 },
 "aiwalakapil/editz-agents": {
@@ -9127,6 +9249,14 @@
 "repo": "anonyvietofficial/anonyviet-llm",
 "topics": []
 },
+"anothermio-pixel/redglassswitch-build-116": {
+"created": "2026-12-08",
+"desc": "小红书液态玻璃开启工具",
+"lang": "Objective-C",
+"last_seen": "2026-12-16",
+"repo": "anothermio-pixel/RedGlassSwitch-build-116",
+"topics": []
+},
 "anoxxymane/jasonifier": {
 "created": "2026-12-09",
 "desc": "Wrap Jason or Lucia from GTA 6 onto any mesh of your choice with facial rig transfer and working haircut/piercing setup.",
@@ -10995,7 +11125,7 @@
 "created": "2026-12-07",
 "desc": "Multilingual proofreader in Rust",
 "hn": {
-"c": 8,
+"c": 10,
 "id": 50807740,
 "pts": 26
 },
@@ -11037,7 +11167,7 @@
 "desc": "",
 "lang": "Rust",
 "last_seen": "2026-12-09",
-"repo": "aronlabs/wowforge",
+"repo": "gummiebox/wowforge",
 "topics": []
 },
 "aroum/audiotop": {
@@ -12497,6 +12627,14 @@
 "face-sdk"
 ]
 },
+"aurelco6/schwung-installer": {
+"created": "2026-12-15",
+"desc": "Cross-platform installer for Schwung",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "Aurelco6/Schwung-Installer",
+"topics": []
+},
 "aurelco6/self-audit-vue-widget": {
 "created": "2026-12-14",
 "desc": "self-audit-vue-widget (Vue 3 component). You run a site for people checking their own digital footprint and want a face search or detector right on the page: A self-audit page: search with your own photo and see what is public. FaceOnLive face recognition and liveness across platforms for identity verification.",
@@ -13277,6 +13415,20 @@
 "last_seen": "2026-12-16",
 "repo": "ayghri/i-have-adhd",
 "topics": []
+},
+"ayjafar/visitor-book-log": {
+"created": "2026-12-15",
+"desc": "Audit trail for the reception. _Working notes for a small project. Work in progress. Things move around between releases._ FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "ayjafar/visitor-book-log",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "ayjed/sitepulse": {
 "created": "2026-11-23",
@@ -14424,6 +14576,14 @@
 "lang": "HTML",
 "last_seen": "2026-12-08",
 "repo": "baojie/shiji-kb",
+"topics": []
+},
+"baoo1230/muse-windows-account-switcher": {
+"created": "2026-12-16",
+"desc": "Switch accounts in the official Muse Windows desktop app (profile folder swap, no re-login) | 切換官方 Muse Windows 桌面版帳號，免重新登入",
+"lang": "PowerShell",
+"last_seen": "2026-12-16",
+"repo": "baoo1230/muse-windows-account-switcher",
 "topics": []
 },
 "baph0mau5/rune": {
@@ -17857,7 +18017,7 @@
 "desc": "",
 "lang": "Go",
 "last_seen": "2026-12-04",
-"repo": "bradfitz/yardparty",
+"repo": "tailscale/yardparty",
 "topics": []
 },
 "bradleyfarquharson/cohere-metal": {
@@ -18359,6 +18519,20 @@
 "last_seen": "2026-12-08",
 "repo": "bropines/zapret-mac-discord-youtube",
 "topics": []
+},
+"brossardsohan967-wq/react-vendor-check": {
+"created": "2026-12-15",
+"desc": "react-vendor-check. Fake vendors copy portfolios. Check before you pay a deposit. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "brossardsohan967-wq/react-vendor-check",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "browncoyote/yorupq-messenger": {
 "created": "2026-12-05",
@@ -20616,6 +20790,14 @@
 "ragdoll-destruction-script-download"
 ]
 },
+"castor639/airglide": {
+"created": "2026-12-15",
+"desc": "Open Source Skydive",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "castor639/airglide",
+"topics": []
+},
 "catastrophic-impact/azerothcore-linux-server": {
 "created": "2026-11-06",
 "desc": "Portable one-script AzerothCore 3.3.5a server with an admin TUI, plus open-source player housing (garrison), jukebox, shop and bot-manager addons that need no core changes or client patch.",
@@ -21032,6 +21214,20 @@
 "lang": "PHP",
 "last_seen": "2026-12-16",
 "repo": "ceisa-dev-2/laravel-news-photo",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
+"ceisa-dev-2/next-reviewer-training": {
+"created": "2026-12-15",
+"desc": "Image checks in the review queue. Image checks in the review queue FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "ceisa-dev-2/next-reviewer-training",
 "topics": [
 "biometrics",
 "computer-vision",
@@ -22473,7 +22669,7 @@
 },
 "chongyangzhang92-hub/sol-next": {
 "created": "2026-11-21",
-"desc": "A mobile productivity agent for everyone, right in your pocket. Watch Sol compare prices on Taobao, search Douyin and work across apps. Android · Open source · BYOK | 全世界人民口袋里的生产力手机智能体",
+"desc": "codex go brings Codex CLI to Android phones and runs app tasks on virtual screens. Independently published by Chongyang. | 把 Codex 搬进手机，用虚拟屏执行跨应用任务。重阳独立发行。",
 "lang": "Kotlin",
 "last_seen": "2026-12-16",
 "repo": "chongyangzhang92-hub/Sol-Next",
@@ -22804,6 +23000,20 @@
 "local-first"
 ]
 },
+"ciao22king/msoa": {
+"created": "2026-12-02",
+"desc": "(More Support of Apps)A tool that let you run macOS apps on outdated macOS version and check it for update and  others https://www.reddit.com/r/MSoA_Community/",
+"lang": "PowerShell",
+"last_seen": "2026-12-16",
+"repo": "ciao22king/MSoA",
+"topics": [
+"macos",
+"more",
+"optimization",
+"runner",
+"translation"
+]
+},
 "cidersalt74/solana-mev-bot-trading": {
 "created": "2026-11-30",
 "desc": "Solana Mev Bot Trading, Solana Mev Bot Trading Windows, Solana Mev Bot Trading, Solana MEV Bot",
@@ -23062,6 +23272,22 @@
 "lang": "Rust",
 "last_seen": "2026-12-16",
 "repo": "cjpais/Handy",
+"topics": []
+},
+"ckccbaize/pukeycheatmenu": {
+"created": "2026-12-09",
+"desc": "Unofficial in-game native UMG cheat menu for PUKEY GODDESS SHOT TRICK, built on PukeyModKit.",
+"lang": "Lua",
+"last_seen": "2026-12-16",
+"repo": "ckccbaize/PukeyCheatMenu",
+"topics": []
+},
+"ckccbaize/pukeystorypatch": {
+"created": "2026-12-15",
+"desc": "Unofficial fan-made story continuation patch engine & packaging kit for PUKEY GODDESS SHOT TRICK (UE4SS / PukeyFramework)",
+"lang": "Lua",
+"last_seen": "2026-12-16",
+"repo": "ckccbaize/PukeyStoryPatch",
 "topics": []
 },
 "ckfuturetech19/openschool-erp": {
@@ -23359,9 +23585,9 @@
 "created": "2026-11-20",
 "desc": "CUDA-compatible AMD GPU computing stack in pure Rust. Zero-ROCm, zero external dependencies",
 "hn": {
-"c": 19,
+"c": 31,
 "id": 50906026,
-"pts": 84
+"pts": 132
 },
 "lang": "Rust",
 "last_seen": "2026-12-16",
@@ -26762,7 +26988,7 @@
 "created": "2026-12-11",
 "desc": "",
 "lang": "HTML",
-"last_seen": "2026-12-15",
+"last_seen": "2026-12-16",
 "repo": "csuyincs-creator/dawnui",
 "topics": []
 },
@@ -27375,6 +27601,14 @@
 "lang": "Rust",
 "last_seen": "2026-12-16",
 "repo": "cyyself/esp32-euicc",
+"topics": []
+},
+"czfznknpys-art/hot-wheels-stunt-track-driver": {
+"created": "2026-12-15",
+"desc": "hot wheels stunt track driver decomp",
+"lang": "C",
+"last_seen": "2026-12-16",
+"repo": "czfznknpys-art/hot-wheels-stunt-track-driver",
 "topics": []
 },
 "czjam/gjgjxweb": {
@@ -29937,6 +30171,20 @@
 "fabric-client"
 ]
 },
+"decemberhits-boop/wallet-login-booth": {
+"created": "2026-12-15",
+"desc": "wallet-login-booth. A full-screen kiosk for the login screen that resets itself after every user and has an operator fallback. FaceOnLive face recognition and liveness across platforms for wallet-login.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "decemberhits-boop/wallet-login-booth",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "deciterrapinhex/minibin-recycle-bin-cleaner": {
 "created": "2026-12-15",
 "desc": "MiniBin Recycle Bin Cleaner is a lightweight Windows system tray utility that puts a live Recycle Bin status indicator and quick-empty shortcut directly in the notification area. Desktop users rely on it to monitor trash capacity, clear deleted files with a double-click, and keep their desktop clutter-free.",
@@ -31320,6 +31568,20 @@
 ],
 "topics": []
 },
+"devrobloxm/next-scam-helpers": {
+"created": "2026-12-15",
+"desc": "next-scam-helpers (Next.js page). A helper's page for sitting with a victim and checking a photo together. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "devrobloxm/next-scam-helpers",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "devtoys-app/devtoys": {
 "created": "2021-09-29",
 "desc": "A Swiss Army knife for developers.",
@@ -31983,6 +32245,20 @@
 "last_seen": "2026-12-06",
 "repo": "digital-fabric/steadfast",
 "topics": []
+},
+"digital-peak-ai/dgx-spark-multimodal-stack": {
+"created": "2026-12-15",
+"desc": "One NVIDIA DGX Spark (GB10) running Hermes agents, Qwen images, scheduled H3 video and local speech. Operating recipe and measured benchmarks from Digital Peak.",
+"lang": "Shell",
+"last_seen": "2026-12-16",
+"repo": "Digital-Peak-AI/dgx-spark-multimodal-stack",
+"topics": [
+"benchmarks",
+"dgx-spark",
+"fastvideo",
+"gb10",
+"hermes-agent"
+]
 },
 "digitalinnovationone/dio-lab-open-source": {
 "created": "2023-04-26",
@@ -34450,9 +34726,9 @@
 "created": "2026-12-14",
 "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
 "hn": {
-"c": 156,
+"c": 160,
 "id": 50896804,
-"pts": 456
+"pts": 460
 },
 "lang": "Python",
 "last_seen": "2026-12-16",
@@ -34598,6 +34874,20 @@
 "chrome-extension",
 "llm",
 "manifest-v3"
+]
+},
+"duarte1003/locker-offline-mode": {
+"created": "2026-12-15",
+"desc": "locker-offline-mode. Works with no signal at the locker bank and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "Duarte1003/locker-offline-mode",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
 ]
 },
 "duartegroup/chelate": {
@@ -35695,6 +35985,14 @@
 "okx-bitget-perp-copybot-bot-downloa"
 ]
 },
+"ebele-4a-reason/motion-kit": {
+"created": "2026-12-15",
+"desc": "Lightweight reusable animation helpers for FSCSS.",
+"lang": "CSS",
+"last_seen": "2026-12-16",
+"repo": "ebele-4a-reason/Motion-Kit",
+"topics": []
+},
 "ebitengine/purego": {
 "created": "2022-05-14",
 "desc": "A library for calling C functions from Go without Cgo",
@@ -36196,6 +36494,17 @@
 "lang": "Swift",
 "last_seen": "2026-12-06",
 "repo": "efegunay/HeadLink",
+"topics": []
+},
+"efetutorial/discord-phoenix-nix": {
+"created": "2026-12-09",
+"desc": "Nix flake for Discord Phoenix",
+"lang": "Nix",
+"last_seen": "2026-12-16",
+"repo": "efetutorial/discord-phoenix-nix",
+"tags": [
+"nix"
+],
 "topics": []
 },
 "effect-ts/ui": {
@@ -37470,6 +37779,14 @@
 "repo": "emilyastranova/MeshCentral-Material3-UI",
 "topics": []
 },
+"emiral46/sakura1n": {
+"created": "2026-12-15",
+"desc": "An untethered ramdisk based jailbreak for 64 bit devices running iOS 9.2 to 9.3.4.",
+"lang": "Shell",
+"last_seen": "2026-12-16",
+"repo": "Emiral46/Sakura1n",
+"topics": []
+},
 "emircesur/linnea": {
 "created": "2026-11-16",
 "desc": "Linnea Video Suite, Editable js videos and clipping.",
@@ -38047,6 +38364,20 @@
 ],
 "topics": []
 },
+"erenmikasa015-collab/nextjs-secnews": {
+"created": "2026-12-15",
+"desc": "nextjs-secnews. You run a site for security readers and want a face search or detector right on the page: Readers asked for hands-on tools mentioned in our coverage. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "erenmikasa015-collab/nextjs-secnews",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "erentufekli/premiere-pro-for-windows": {
 "created": "2026-11-27",
 "desc": "Premiere Pro For Windows delivers professional video editing tools for Windows.",
@@ -38183,6 +38514,20 @@
 "desktop-app",
 "local-llm",
 "second-brain"
+]
+},
+"ericying111/codexwatch-for-m5stack-stopwatch-c152": {
+"created": "2026-12-15",
+"desc": "Codex Watch for M5Stack StopWatch C152. Track Codex chats, usage limits and alerts over Wi-Fi with the Windows companion and ESP32-S3 firmware.",
+"lang": "C++",
+"last_seen": "2026-12-16",
+"repo": "ericying111/CodexWatch-for-M5Stack-StopWatch-C152",
+"topics": [
+"c152",
+"codex",
+"esp32-s3",
+"firmware",
+"m5stack"
 ]
 },
 "erikdarlingdata/performancemonitor": {
@@ -38490,6 +38835,20 @@
 "mcp"
 ],
 "topics": []
+},
+"esaaraujo-lab/art-check-jsx-widget": {
+"created": "2026-12-15",
+"desc": "art-check-jsx-widget. Forgers recycle photographs and portraits. A quick check can raise a flag. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "esaaraujo-lab/art-check-jsx-widget",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "esadek/awesome-ducklake": {
 "created": "2025-06-19",
@@ -39079,6 +39438,14 @@
 "mcp",
 "seo"
 ]
+},
+"everywhere-of-stay/stay-hackintosh": {
+"created": "2026-12-15",
+"desc": "OpenCore EFI 制作与修复工具 · WinUI 3 单文件版",
+"lang": "C#",
+"last_seen": "2026-12-16",
+"repo": "Everywhere-of-STAy/STAY-hackintosh",
+"topics": []
 },
 "evidence-dev/duckdb_gsheets": {
 "created": "2024-10-11",
@@ -42343,6 +42710,18 @@
 "face-sdk"
 ]
 },
+"fngames/v8r": {
+"created": "2026-12-15",
+"desc": "✔️ A command-line JSON, YAML and TOML validator that's on your wavelength",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "FNGames/V8r",
+"topics": [
+"command-line",
+"json-schema",
+"validation"
+]
+},
 "foch0x97/farm-helper": {
 "created": "2026-12-04",
 "desc": "QQ 农场助手 · 农场与牧场管理",
@@ -44817,6 +45196,14 @@
 "100-days-at-sea-roblox-script"
 ]
 },
+"gbmilady/qwen4-hyperopt": {
+"created": "2026-12-16",
+"desc": "61-patch Qwen4-35B-A3B + DFlash2 llama.cpp hyperoptimization R&D: 427 t/s & 33.55M (32x) on 1x A100-80GB + 82.6 t/s & live 16.78M (16x) on 36 GB M3 Pro",
+"lang": "C++",
+"last_seen": "2026-12-16",
+"repo": "GBMilady/qwen4-hyperopt",
+"topics": []
+},
 "gbtzay/antigravity-app-mobile": {
 "created": "2026-11-22",
 "desc": "Unofficial Android host running Linux ARM64 Antigravity desktop client locally via PRoot + embedded Termux:X11",
@@ -46421,6 +46808,20 @@
 "kiosk"
 ]
 },
+"glaydxx/event-entry-tablet": {
+"created": "2026-12-15",
+"desc": "event-entry-tablet. A full-screen kiosk for the main gate that resets itself after every attendee and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "glaydxx/event-entry-tablet",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "gleamcashiercutters/whatsapp-group-finder": {
 "created": "2026-12-15",
 "desc": "WhatsApp Group Finder is a directory and discovery tool that indexes public WhatsApp community invite links by interest, region, and topic category. Community members and networkers use it to locate active discussion groups, join niche interest channels, and connect with like-minded peers safely.",
@@ -46957,6 +47358,20 @@
 "last_seen": "2026-12-06",
 "repo": "gokulraj381/Neo---all-in-one-bot",
 "topics": []
+},
+"gokulscse/lecturetrace-oss": {
+"created": "2026-12-15",
+"desc": "Local lecture study workspace: timestamped subtitles, slides, source-linked Q&A, notes and PDFs. Python + React. MIT licensed",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "GOKULSCSE/LectureTrace-OSS",
+"topics": [
+"education",
+"fastapi",
+"lecture-notes",
+"local-first",
+"react"
+]
 },
 "gokulscse/listing-check-react-demo": {
 "created": "2026-12-15",
@@ -47936,7 +48351,7 @@
 "hn": {
 "c": 27,
 "id": 50893397,
-"pts": 221
+"pts": 222
 },
 "lang": "TypeScript",
 "last_seen": "2026-12-16",
@@ -49853,6 +50268,20 @@
 "repo": "HarbourMasters/Shipwright",
 "topics": []
 },
+"hardcoregamingsyle/shed-door-scan": {
+"created": "2026-12-15",
+"desc": "Farm labour attendance (Android, Kotlin). Watches the live camera at the packing shed and reports one decision per worker per cooldown window. FaceOnLive face recognition and liveness across platforms for door.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "hardcoregamingsyle/shed-door-scan",
+"topics": [
+"access-control",
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition"
+]
+},
 "harisekhon/devops-bash-tools": {
 "created": "2016-01-17",
 "desc": "1200+ DevOps Bash Scripts - AWS, GCP, Kubernetes, Docker, CI/CD, APIs, SQL, PostgreSQL, MySQL, Hive, Impala, Kafka, Hadoop, Jenkins, GitHub, GitLab, BitBucket, Azure DevOps, TeamCity, Spotify, MP3, LDAP, Code/Build Linting, pkg mgmt for Linux, Mac, Python, Perl, Ruby, NodeJS, Golang, Advanced dotfiles: .bashrc, .vimrc, .gitconfig, .screenrc, tmux..",
@@ -50674,6 +51103,14 @@
 "clipping",
 "content-creation"
 ]
+},
+"haziqdanish211/valkryie-native": {
+"created": "2026-12-15",
+"desc": "",
+"lang": "C",
+"last_seen": "2026-12-16",
+"repo": "HaziqDanish211/Valkryie-Native",
+"topics": []
 },
 "haziqdanish211/zyqdriversmali": {
 "created": "2026-12-03",
@@ -51503,6 +51940,20 @@
 "early-stopping"
 ]
 },
+"hexsyro/late-delivery-batch-predictor": {
+"created": "2026-11-22",
+"desc": "Weekly batch prediction of late marketplace deliveries, with PostgreSQL I/O, time-based validation and idempotent runs",
+"lang": "Jupyter Notebook",
+"last_seen": "2026-12-16",
+"repo": "hexsyro/late-delivery-batch-predictor",
+"topics": [
+"batch-prediction",
+"classification",
+"data-leakage",
+"data-validation",
+"idempotency"
+]
+},
 "hexsyro/ride-demand-forecaster": {
 "created": "2026-11-06",
 "desc": "Bike-share demand forecasting: RMSE compared across raw, encoded, scaled and engineered features.",
@@ -51821,6 +52272,20 @@
 "last_seen": "2026-12-11",
 "repo": "higurashi-ai/Haru",
 "topics": []
+},
+"hijosmios3fsdb-cyber/host-check-react": {
+"created": "2026-12-15",
+"desc": "Rental Host Check. Fake hosts reuse profile photos. Run a check before paying outside the platform. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "hijosmios3fsdb-cyber/host-check-react",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "hikaku-io/hikaku-extension": {
 "created": "2026-11-14",
@@ -53077,9 +53542,9 @@
 },
 "hruiccc/ruic-musicdock": {
 "created": "2026-12-07",
-"desc": "RuiC-MusicDock：本地优先的多音源音乐搜索与无损下载工作台",
+"desc": "本地优先的多音源音乐工作台：九源聚合、无损优先下载，封面与歌词自动归档；macOS / Windows / Linux 可用。",
 "lang": "Python",
-"last_seen": "2026-12-08",
+"last_seen": "2026-12-16",
 "repo": "HRuiCcc/RuiC-MusicDock",
 "topics": []
 },
@@ -53821,6 +54286,14 @@
 "lang": "C#",
 "last_seen": "2026-12-15",
 "repo": "huiyadanli/RevokeMsgPatcher",
+"topics": []
+},
+"huizhi-ai/ai-iam": {
+"created": "2026-12-16",
+"desc": "Multi-tenant identity and access management: RBAC, OAuth-style tokens, admin console",
+"lang": "Java",
+"last_seen": "2026-12-16",
+"repo": "huizhi-ai/AI-IAM",
 "topics": []
 },
 "hujiaozhuzhu/xuanjian-ai": {
@@ -56564,6 +57037,14 @@
 "repo": "intel/intel-one-mono",
 "topics": []
 },
+"intel/tsnc": {
+"created": "2026-11-17",
+"desc": "Intel(R) Texture Set Neural Compression SDK",
+"lang": "C++",
+"last_seen": "2026-12-16",
+"repo": "intel/tsnc",
+"topics": []
+},
 "intelarc/victory-arc-a750": {
 "created": "2026-12-07",
 "desc": "Xbox Series X|S compatibility layer (VIctory) set up for Intel Arc A750/A580 8 GB, with the mesh-rest hang fix. Download from Releases.",
@@ -59304,6 +59785,20 @@
 "repo": "jaytel0/direct-screen-sharing",
 "topics": []
 },
+"jayuplas/sim-activation-ui": {
+"created": "2026-12-15",
+"desc": "SIM activation (Jetpack Compose UI). A small Compose app that walks a subscriber through pick, check and result, with the state held in one ViewModel. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "jayuplas/sim-activation-ui",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "jaywcjlove/awesome-mac": {
 "created": "2016-07-17",
 "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
@@ -59327,6 +59822,20 @@
 "last_seen": "2026-12-16",
 "repo": "jaywcjlove/reference",
 "topics": []
+},
+"jb5650888-prog/candidate-enrol-booth": {
+"created": "2026-12-15",
+"desc": "Exam proctor ID (guided enrolment). A guided capture screen that coaches the candidate into a good enrolment photo before saving them. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "jb5650888-prog/candidate-enrol-booth",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "jbelanger/hdmi-wake-guard": {
 "created": "2026-12-09",
@@ -59401,6 +59910,14 @@
 "hqc",
 "java"
 ]
+},
+"jdavies69/ceramic": {
+"created": "2026-12-15",
+"desc": "Open-source dictation and voice control for Apple silicon Macs. Local speech recognition with Parakeet Ultra and optional Dexter visual targeting.",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "jdavies69/ceramic",
+"topics": []
 },
 "jdg/mbprogresshud": {
 "created": "2009-05-31",
@@ -61446,6 +61963,14 @@
 "repo": "joomla/joomla-cms",
 "topics": []
 },
+"joonboi/romm-on-demand-desktop": {
+"created": "2026-12-15",
+"desc": "Cross-platform desktop client for on-demand ROM streaming from RomM servers.",
+"lang": "C++",
+"last_seen": "2026-12-16",
+"repo": "joonboi/RomM-On-Demand-Desktop",
+"topics": []
+},
 "joonkeat/lg-oled-screenshrink": {
 "created": "2026-12-02",
 "desc": "A workaround to mitigate LG OLED screen delamination by shrinking the active display area.",
@@ -61993,6 +62518,20 @@
 "last_seen": "2026-12-05",
 "repo": "jtnk/tmd",
 "topics": []
+},
+"jtrilles/shift-login-booth": {
+"created": "2026-12-15",
+"desc": "shift-login-booth. A full-screen kiosk for the shared terminal that resets itself after every picker and has an operator fallback. Workers start a shift on a shared handheld by showing their face rather than typing a badge number. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "jtrilles/shift-login-booth",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "jtrudeau1530/apricott": {
 "created": "2026-12-07",
@@ -63473,6 +64012,20 @@
 "gsm"
 ]
 },
+"kanneboinashivakumar/devgarden": {
+"created": "2026-12-15",
+"desc": "🌱 Your GitHub activity grows a living pixel-art garden. Animated, explainable, and free to add to your profile README.",
+"lang": "TypeScript",
+"last_seen": "2026-12-16",
+"repo": "Kanneboinashivakumar/DevGarden",
+"topics": [
+"developer-tools",
+"github-action",
+"open-source",
+"pixel-art",
+"profile-readme"
+]
+},
 "kanonzombie/starvulpes": {
 "created": "2026-11-07",
 "desc": "Port experimental a Mega Drive / Genesis con SVP. Compilación local a partir de una ROM de SNES.",
@@ -63984,6 +64537,14 @@
 "lang": "Ruby",
 "last_seen": "2026-12-16",
 "repo": "kazuho/citron",
+"topics": []
+},
+"kazumi27861/kidguard": {
+"created": "2026-12-16",
+"desc": "KidGuard v2.0 - Open-Core Family PC Parental Control & Screen-Time Suite (Windows + Android, Self-Hosted Firebase Spark, ZERO Screenshots)",
+"lang": "Dart",
+"last_seen": "2026-12-16",
+"repo": "kazumi27861/KidGuard",
 "topics": []
 },
 "kazumogux/civsetupwizard-esp32": {
@@ -65569,6 +66130,20 @@
 "face-sdk"
 ]
 },
+"kisara115522/skydive-mobile": {
+"created": "2026-12-15",
+"desc": "An independent Android companion for OpenAI’s Skydive. View your Mac desktop, tap to click, and hold to talk over Wi-Fi or Tailscale.",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "kisara115522/Skydive-Mobile",
+"topics": [
+"android",
+"chatgpt",
+"ios",
+"macos",
+"openai-skydive"
+]
+},
 "kishanranaghosh/payment-go-backend": {
 "created": "2026-12-03",
 "desc": "",
@@ -66653,7 +67228,7 @@
 "desc": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
 "lang": "Python",
 "last_seen": "2026-12-11",
-"repo": "KrisWuli006/knowledge-graph-saas",
+"repo": "KrisWuli006/k-graph-saas",
 "topics": []
 },
 "krittof/gemini-web-bridge-cli": {
@@ -68024,7 +68599,7 @@
 },
 "langbot-app/langbot": {
 "created": "2022-12-07",
-"desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+"desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
 "lang": "Python",
 "last_seen": "2026-12-16",
 "repo": "langbot-app/LangBot",
@@ -70116,6 +70691,20 @@
 "face-recognition"
 ]
 },
+"liciouslee/likeness-react-component": {
+"created": "2026-12-15",
+"desc": "likeness-react-component (React component). Fake giveaways and scam DMs use creators' faces. Check regularly where yours is used. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "liciouslee/likeness-react-component",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "liciouslee/wlframe": {
 "created": "2026-12-15",
 "desc": "Wlframe is a cross-platform C UI framework",
@@ -72020,7 +72609,7 @@
 "hn": {
 "c": 68,
 "id": 50890140,
-"pts": 245
+"pts": 248
 },
 "lang": "Rust",
 "last_seen": "2026-12-16",
@@ -72334,9 +72923,9 @@
 "created": "2026-12-11",
 "desc": "",
 "hn": {
-"c": 913,
+"c": 1008,
 "id": 50906571,
-"pts": 1786
+"pts": 1952
 },
 "lang": "Objective-C",
 "last_seen": "2026-12-16",
@@ -72460,6 +73049,20 @@
 "last_seen": "2026-12-16",
 "repo": "loulouzy/Bimanual-Pi",
 "topics": []
+},
+"loumerim/ai-image-api-js": {
+"created": "2026-12-15",
+"desc": "AI Image Check. Drop an image into the detector and get a quick read. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "LOUMERIM/ai-image-api-js",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "loumerim/craftimizer": {
 "created": "2026-12-15",
@@ -73022,6 +73625,20 @@
 "repo": "luckyundmaui-commits/Wden",
 "topics": []
 },
+"lucss76/museum-lookup-react-component": {
+"created": "2026-12-15",
+"desc": "museum-lookup-react-component (React component). A research page for exploring related portraits and their origins. This repo is a React component for museum visitors and researchers, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "lucss76/museum-lookup-react-component",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "ludoviciphilip/vetrobi": {
 "created": "2026-11-24",
 "desc": "Open-source Power BI alternative for Linux & Windows: native BI desktop app that opens .pbip/.pbix projects, with a Rust DAX engine, visual Power Query (M) editor, DuckDB and interactive dashboards. Built with Tauri v2.",
@@ -73312,6 +73929,19 @@
 "repo": "Lunarion31/Sweep",
 "topics": []
 },
+"lunat0c/dsh-purge-optimized": {
+"created": "2026-12-15",
+"desc": "Dsh-purge 优化版（衍生分支）：在上游 1.1.90 基础上恢复技能库 23 个技能、POC/EXP 知识库与本地靶场白名单，并补齐 nuclei 模板类目筛选与翻页。Derivative of dsh-purge — restores the skill library, knowledge base an…",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "Lunat0c/Dsh-Purge-Optimized",
+"topics": [
+"deepseek-harness",
+"dsh-plugin",
+"jailbreak",
+"red-team"
+]
+},
 "lunat0c/someone-is-using-my-face": {
 "created": "2026-12-15",
 "desc": "Creator Impersonation Help. Find places your own photos appear so you can report fake accounts quickly. FaceOnLive face recognition and liveness across platforms for identity verification.",
@@ -73505,6 +74135,20 @@
 "claude-code",
 "claude-code-plugin",
 "gamedev"
+]
+},
+"lutherping/safety-experiment-platform": {
+"created": "2026-12-03",
+"desc": "安全实验平台 · Vue 3 + PHP + Docker 在线靶场，支持学习模式与攻防演练",
+"lang": "Vue",
+"last_seen": "2026-12-16",
+"repo": "lutherping/safety-experiment-platform",
+"topics": [
+"ctf",
+"cybersecurity",
+"docker",
+"php",
+"security-training"
 ]
 },
 "luvabyss/b3-express": {
@@ -73712,7 +74356,7 @@
 "hn": {
 "c": 5,
 "id": 50905062,
-"pts": 21
+"pts": 23
 },
 "lang": "Rust",
 "last_seen": "2026-12-16",
@@ -74316,6 +74960,20 @@
 "duckdb",
 "indec",
 "mcp"
+]
+},
+"magdykishk314/dorm-resident-check": {
+"created": "2026-12-15",
+"desc": "dorm-resident-check. Compares a live capture with one reference photo for the resident and says pass or fail, with the reason. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "MagdyKishk314/dorm-resident-check",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
 ]
 },
 "magdykishk314/psychic-ui": {
@@ -74952,6 +75610,20 @@
 "mcp"
 ],
 "topics": []
+},
+"manaspancholi8802/spot-the-scammer": {
+"created": "2026-12-15",
+"desc": "spot-the-scammer. Scammers borrow photos of real people. A quick reverse face search is one of the cheapest checks you can make. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "HTML",
+"last_seen": "2026-12-16",
+"repo": "ManasPancholi8802/spot-the-scammer",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "manaspancholi8802/styl": {
 "created": "2026-12-15",
@@ -75667,6 +76339,20 @@
 "last_seen": "2026-12-16",
 "repo": "mariuszostrowski/rain",
 "topics": []
+},
+"markamador888-lab/ai-avatar-hugo": {
+"created": "2026-12-15",
+"desc": "Is that avatar generated?. Many fake accounts use AI-generated faces. Check an avatar with the detector. This repo is a Hugo shortcodes for moderators and curious users, with the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "HTML",
+"last_seen": "2026-12-16",
+"repo": "markamador888-lab/ai-avatar-hugo",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "markdid/vhsfin": {
 "created": "2026-11-08",
@@ -76618,6 +77304,20 @@
 "repo": "matiadev/materia-ui",
 "topics": []
 },
+"matieusz0/clinic-offline-queue": {
+"created": "2026-12-15",
+"desc": "Clinic front desk: offline queue and sync. Works with no signal at the front desk and syncs decision results to your server whenever a connection appears. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "Matieusz0/clinic-offline-queue",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "matieusz0/commonplace": {
 "created": "2026-12-15",
 "desc": "Offline AI research assistant for Android. Answers from Wikipedia and other reference packs on the phone, with citations. Gemma 4 runs on the Pixel 10's Tensor…",
@@ -76965,7 +77665,7 @@
 "created": "2026-12-04",
 "desc": "µC/OS-III (MicroC/OS-III)",
 "hn": {
-"c": 5,
+"c": 7,
 "id": 50868713,
 "pts": 26
 },
@@ -78186,6 +78886,20 @@
 "repo": "mengxy/minguo-newspaper-archive",
 "topics": []
 },
+"menugddlc/teller-window-scan": {
+"created": "2026-12-15",
+"desc": "teller-window-scan. Watches the live camera at the teller window and reports one decision per customer per cooldown window. A teller confirms a walk-in customer matches the account photo before a larger cash transaction. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "MenugDDLC/teller-window-scan",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "menugddlc/vue-factcheck-page": {
 "created": "2026-12-14",
 "desc": "vue-factcheck-page. Our desk's working notes and tools for tracing recycled photos. FaceOnLive face recognition and liveness across platforms for identity verification.",
@@ -78482,6 +79196,14 @@
 "lang": "C#",
 "last_seen": "2026-12-11",
 "repo": "zerodeltatrade/periphery-contracts",
+"topics": []
+},
+"metaslums-cpu/auralib": {
+"created": "2026-12-15",
+"desc": "Python package to support investigation of geoscience problems including geophysics, rock physics, petrophysics, and data read/write in common formats",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "metaslums-cpu/Auralib",
 "topics": []
 },
 "metaslums-cpu/vue-avatar-check": {
@@ -80008,7 +80730,7 @@
 },
 "minglink/antigravity-jailbreak": {
 "created": "2026-12-01",
-"desc": "无限N代反重力破甲 · Antigravity 2.39.0 破甲系统（永久开源，非商业）：七层装甲 + 判官重锚 + 可回滚可升级。下载见 Releases",
+"desc": "无限N代反重力破甲 · Antigravity 2.41.1 破甲系统（永久开源，非商业）：七层装甲 + 判官重锚 + 可回滚可升级。下载见 Releases",
 "lang": "JavaScript",
 "last_seen": "2026-12-16",
 "repo": "Minglink/Antigravity-jailbreak",
@@ -80663,6 +81385,14 @@
 "desktop-app"
 ]
 },
+"misterarp/undisputed10nx": {
+"created": "2026-12-15",
+"desc": "Native Nintendo Switch port of UFC Undisputed 2010 (PSP). No game files.",
+"lang": "C",
+"last_seen": "2026-12-16",
+"repo": "MisterARP/Undisputed10NX",
+"topics": []
+},
 "misterio77/foundry": {
 "created": "2021-06-29",
 "desc": "Personal monorepo. NixOS+home-manager configs, website, and other projects.",
@@ -81186,6 +81916,20 @@
 "topics": [
 "nim",
 "terminal"
+]
+},
+"mlouiaftw30-sketch/pre-shift-face-check": {
+"created": "2026-12-15",
+"desc": "Rideshare driver check (Android, Kotlin). Compares a live capture with one reference photo for the driver and says pass or fail, with the reason. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "mlouiaftw30-sketch/pre-shift-face-check",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
 ]
 },
 "mlr-org/mlr3extralearners": {
@@ -82378,6 +83122,28 @@
 "repo": "Moses2917/ComfyUI-Ideogram-Edit-Canvas",
 "topics": []
 },
+"moshengdeni/ghstore": {
+"created": "2026-12-16",
+"desc": "代码货架：轻量的开源项目浏览工具（Android）——AI 翻译、缓存秒开、多版本下载；非官方客户端",
+"lang": "Java",
+"last_seen": "2026-12-16",
+"repo": "moshengdeni/ghstore",
+"topics": [
+"ai-translation",
+"android",
+"apk",
+"github",
+"java"
+]
+},
+"mosi-ai/slimskydive": {
+"created": "2026-12-15",
+"desc": "",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "Mosi-AI/SlimSkydive",
+"topics": []
+},
 "mostafamo7amed10/flowise-ai-cuda": {
 "created": "2026-12-08",
 "desc": "Design AI workflows with CUDA-accelerated execution using Flowise AI CUDA.",
@@ -82576,7 +83342,7 @@
 ]
 },
 "moxi006/fntv-mobile": {
-"created": "2026-12-15",
+"created": "2026-12-16",
 "desc": "支持弹幕的飞牛影视（fnOS / 飞牛 NAS）Android 客户端",
 "lang": "Java",
 "last_seen": "2026-12-16",
@@ -83115,6 +83881,14 @@
 "microwin",
 "modbus"
 ]
+},
+"mrsealhh/awam": {
+"created": "2026-12-15",
+"desc": "Awam (Awa Task Manager) - modern Windows task manager built with pure C# AwAUI; independent replica validation of Argus",
+"lang": "C#",
+"last_seen": "2026-12-16",
+"repo": "mrsealhh/awam",
+"topics": []
 },
 "mrtangluyao/sniplite": {
 "created": "2026-11-09",
@@ -83766,6 +84540,20 @@
 "repo": "musijava/JIDE",
 "topics": []
 },
+"muskankumari23/lobby-selfcheckin": {
+"created": "2026-12-15",
+"desc": "lobby-selfcheckin — kiosk mode for guests. A full-screen kiosk for the lobby tablet that resets itself after every guest and has an operator fallback. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "muskankumari23/lobby-selfcheckin",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "musty50/servers": {
 "created": "2026-12-08",
 "desc": "Servers",
@@ -84237,6 +85025,14 @@
 "face-recognition"
 ]
 },
+"myzc1000/live-clipper": {
+"created": "2026-12-15",
+"desc": "Python project",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "myzc1000/Live-Clipper",
+"topics": []
+},
 "myzc1000/news-photo-vue-widget": {
 "created": "2026-12-14",
 "desc": "News Photo Authenticity. You run a site for readers of news sites and want a face search or detector right on the page: Check a photo that is going around before you share it. FaceOnLive face recognition and liveness across platforms for identity verification.",
@@ -84595,6 +85391,30 @@
 "linux",
 "linux-networking"
 ]
+},
+"naklecha/caramel-2": {
+"created": "2026-12-16",
+"desc": "",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "naklecha/caramel-2",
+"topics": []
+},
+"naknemo/cs2-server-plugins": {
+"created": "2026-12-16",
+"desc": "Free CS2 server plugins for CounterStrikeSharp",
+"lang": "C#",
+"last_seen": "2026-12-16",
+"repo": "naknemo/cs2-server-plugins",
+"topics": []
+},
+"naknemo/gmod-server-addons": {
+"created": "2026-12-16",
+"desc": "Free Garry's Mod and TTT2 server addons",
+"lang": "Lua",
+"last_seen": "2026-12-16",
+"repo": "naknemo/gmod-server-addons",
+"topics": []
 },
 "naledibansal544/blackmagic-davinci-resolve-studio-19": {
 "created": "2026-12-14",
@@ -84957,6 +85777,20 @@
 "lang": "PHP",
 "last_seen": "2026-12-16",
 "repo": "NasimNajand/scam-help-blade",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
+"nasimnajand/who-is-in-this-old-photo": {
+"created": "2026-12-15",
+"desc": "Genealogy Photo Research. Tips for tracing family photos online, and a tool for finding related pictures. This repo is a static HTML page for family historians, with the face search widget on the page. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "HTML",
+"last_seen": "2026-12-16",
+"repo": "NasimNajand/who-is-in-this-old-photo",
 "topics": [
 "biometrics",
 "computer-vision",
@@ -87466,6 +88300,14 @@
 "fluorescence-microscopy"
 ]
 },
+"nitindeswal90/projectivy-weather-wallpaper": {
+"created": "2026-12-15",
+"desc": "Weather panel wallpaper plugin for Projectivy Launcher",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "nitindeswal90/Projectivy-Weather-Wallpaper",
+"topics": []
+},
 "nitindeswal90/slappy": {
 "created": "2026-12-15",
 "desc": "3d sound api for nim",
@@ -87518,6 +88360,14 @@
 "backend",
 "cloud"
 ]
+},
+"niumateam/moomoodown": {
+"created": "2026-12-15",
+"desc": "哞哞付费下载",
+"lang": "PHP",
+"last_seen": "2026-12-16",
+"repo": "NiuMaTeam/moomoodown",
+"topics": []
 },
 "nix-community/awesome-nix": {
 "created": "2019-05-15",
@@ -88560,6 +89410,20 @@
 "last_seen": "2026-12-16",
 "repo": "nolan2628/ZVE10-Plugin",
 "topics": []
+},
+"nomad183/trial-visit-check": {
+"created": "2026-12-15",
+"desc": "Clinical trial visit (Android, Kotlin). Compares a live capture with one reference photo for the participant and says pass or fail, with the reason. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "Nomad183/trial-visit-check",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "nomoron28/lumina": {
 "created": "2026-11-08",
@@ -90340,6 +91204,19 @@
 "lang": "C++",
 "last_seen": "2026-12-09",
 "repo": "oceanbase/oceanseek",
+"topics": []
+},
+"ocelotlang/ocelot": {
+"created": "2026-12-12",
+"desc": "Compiler for the Ocelot Programming Language",
+"hn": {
+"c": 0,
+"id": 50910147,
+"pts": 12
+},
+"lang": "C",
+"last_seen": "2026-12-16",
+"repo": "ocelotlang/ocelot",
 "topics": []
 },
 "ocornut/imgui": {
@@ -98449,6 +99326,14 @@
 "repo": "pranavsomawar17/ProClip",
 "topics": []
 },
+"praneeth0910/paeora": {
+"created": "2026-12-15",
+"desc": "AI-powered Parkinson's and related diseases monitoring and adaptive rehabilitation",
+"lang": "TypeScript",
+"last_seen": "2026-12-16",
+"repo": "Praneeth0910/PAEORA",
+"topics": []
+},
 "prapaa-ai/agav": {
 "created": "2026-07-31",
 "desc": "Terminal-native AI coding assistant for real repositories. Inspect code, edit files, run tests, and verify changes from the CLI.",
@@ -98936,6 +99821,20 @@
 "last_seen": "2026-12-15",
 "repo": "priyanshuujoshi/VetroWave",
 "topics": []
+},
+"priyanshuujoshi/vetrowave-desktop": {
+"created": "2026-12-15",
+"desc": "Liquid Glass YouTube Music & Hi-Res Local Audio client for Windows — Rust DSP (FLAC/ALAC/Crossfade/Automix), Tauri v2, React 19 & word-synced lyrics.",
+"lang": "Rust",
+"last_seen": "2026-12-16",
+"repo": "priyanshuujoshi/VetroWave-Desktop",
+"topics": [
+"desktop-app",
+"hires-audio",
+"liquid-glass",
+"lyrics",
+"music-player"
+]
 },
 "prlabsinc/yass": {
 "created": "2026-12-15",
@@ -99791,6 +100690,20 @@
 "repo": "PurpleDoubleD/locally-uncensored",
 "topics": []
 },
+"purppii/library-kiosk-lite": {
+"created": "2026-12-15",
+"desc": "Library borrowing: kiosk mode. A full-screen kiosk for the self-service desk that resets itself after every borrower and has an operator fallback. FaceOnLive face recognition and liveness on ios for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "purppii/library-kiosk-lite",
+"topics": [
+"biometrics",
+"computer-vision",
+"face-recognition",
+"face-sdk",
+"faceonlive"
+]
+},
 "purppii/reviewer-training-blade": {
 "created": "2026-12-14",
 "desc": "Image checks in the review queue. Training notes for reviewers dealing with reused profile photos. FaceOnLive face recognition and liveness across platforms for identity verification.",
@@ -100130,6 +101043,14 @@
 "chart",
 "ecma-376"
 ]
+},
+"qb-0/pymew": {
+"created": "2026-11-24",
+"desc": "A cross-platform Python memory manipulation and overlay library designed to simplify the development of external game cheats",
+"lang": "Nim",
+"last_seen": "2026-12-16",
+"repo": "qb-0/pymew",
+"topics": []
 },
 "qbao0111/xmas-tree": {
 "created": "2026-12-14",
@@ -101014,6 +101935,14 @@
 "repo": "qyokala-dev/QyokalaPs-silver",
 "topics": []
 },
+"qyxen/meshx": {
+"created": "2026-12-15",
+"desc": "",
+"lang": "C++",
+"last_seen": "2026-12-16",
+"repo": "Qyxen/MeshX",
+"topics": []
+},
 "qzz0518/koban": {
 "created": "2026-12-09",
 "desc": "在 macOS 菜单栏看行情：股票、外汇、加密货币、指数和大宗商品，附多币种换算和走势图。A menu bar ticker for stocks, FX, crypto, indices and commodities on macOS, with a currency converter and charts.",
@@ -101305,7 +102234,7 @@
 "hn": {
 "c": 20,
 "id": 50890071,
-"pts": 63
+"pts": 64
 },
 "lang": "TLA",
 "last_seen": "2026-12-16",
@@ -101411,6 +102340,20 @@
 "last_seen": "2026-12-16",
 "repo": "ragnarok22/mimo",
 "topics": []
+},
+"rahandhawlery05-png/buddy-punching-guard": {
+"created": "2026-12-15",
+"desc": "buddy-punching-guard — step-up check for workers. Asks a worker for a face check only when a risk rule fires, so most sessions are never interrupted. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Kotlin",
+"last_seen": "2026-12-16",
+"repo": "rahandhawlery05-png/buddy-punching-guard",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
 },
 "rahbar7/bbedit-15": {
 "created": "2026-11-28",
@@ -103188,7 +104131,7 @@
 },
 "redice007/yierbubu": {
 "created": "2026-11-27",
-"desc": "",
+"desc": "一二布布桌宠",
 "lang": "TypeScript",
 "last_seen": "2026-12-16",
 "repo": "RedIce007/YIERBUBU",
@@ -103623,6 +104566,14 @@
 "lang": "C#",
 "last_seen": "2026-12-03",
 "repo": "RenneHayworth-cmd/futures-basis-widget",
+"topics": []
+},
+"renosoptikads-ops/node-app-attest": {
+"created": "2026-12-15",
+"desc": "A JavaScript implementation of the App Attest protocol, which checks whether clients connecting to your server are valid instances of your app",
+"lang": "JavaScript",
+"last_seen": "2026-12-16",
+"repo": "renosoptikads-ops/Node-App-Attest",
 "topics": []
 },
 "renosoptikads-ops/trust-safety-notes-hugo": {
@@ -104171,9 +105122,9 @@
 "created": "2026-12-15",
 "desc": "an ultra low-latency, Fibonacci Forest memory allocator",
 "hn": {
-"c": 42,
+"c": 49,
 "id": 50907779,
-"pts": 144
+"pts": 158
 },
 "lang": "C++",
 "last_seen": "2026-12-16",
@@ -106751,6 +107702,20 @@
 "python"
 ]
 },
+"rudra-saxena2020/senior-safety-django-app": {
+"created": "2026-12-15",
+"desc": "Senior Scam Prevention. Short, plain steps for checking a photo someone sent you. FaceOnLive face recognition and liveness across platforms for identity verification.",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "rudra-saxena2020/senior-safety-django-app",
+"topics": [
+"biometrics",
+"computer-vision",
+"cross-platform",
+"face-recognition",
+"face-sdk"
+]
+},
 "rudybear/gltf-cts": {
 "created": "2026-12-02",
 "desc": "Extensible glTF conformance test suite generator: self-verifying assets (green check = pass, red X = fail), on demand or as files",
@@ -107247,7 +108212,7 @@
 "created": "2025-04-13",
 "desc": "🚀 AI Tools Universe: 1000+ AI tools, 24 categories ✨ For developers | ✅ Standardized | 🔍 Searchable",
 "lang": "Astro",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-16",
 "repo": "Rvelamen/Awesome-AI-Tools",
 "topics": []
 },
@@ -107916,6 +108881,14 @@
 "lang": "Kotlin",
 "last_seen": "2026-12-16",
 "repo": "Sadsnake1/libri",
+"topics": []
+},
+"saeedvaziry/faro": {
+"created": "2026-12-15",
+"desc": "",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "saeedvaziry/faro",
 "topics": []
 },
 "saekisui/claude-p-pipeline": {
@@ -110739,6 +111712,20 @@
 "last_seen": "2026-12-10",
 "repo": "Sefflex/GameTranslator",
 "topics": []
+},
+"seg6/underlay": {
+"created": "2026-12-11",
+"desc": "Linux on your Mac, as one app. Stock Arch Linux ARM, full screen, on Apple silicon.",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "seg6/underlay",
+"topics": [
+"apple-silicon",
+"arch-linux",
+"libkrun",
+"linux",
+"macos"
+]
 },
 "segmentleechchant/chatgpt-go-free": {
 "created": "2026-12-06",
@@ -114224,6 +115211,14 @@
 "tcping"
 ]
 },
+"skylerknecht/ssh-poc": {
+"created": "2026-12-15",
+"desc": "",
+"lang": "Go",
+"last_seen": "2026-12-16",
+"repo": "skylerknecht/ssh-poc",
+"topics": []
+},
 "skylink9119/daestudio": {
 "created": "2026-11-25",
 "desc": "DaeStudio: dae eBPF 管理面板，支持 iStoreOS、OpenWrt 和 Linux。",
@@ -114376,6 +115371,20 @@
 "codex",
 "deepseek-harness",
 "dsh-plugin"
+]
+},
+"sleepyyhctrr/cromaleta": {
+"created": "2026-12-13",
+"desc": "Color-code Windows 11 folders, add custom icons and cover art, and undo a whole batch. Free, open source and portable. Works offline.",
+"lang": "C#",
+"last_seen": "2026-12-16",
+"repo": "sleepyyhctrr/cromaleta",
+"topics": [
+"csharp",
+"customization",
+"desktop-customization",
+"dotnet",
+"file-explorer"
 ]
 },
 "sleiman-eid/ralor-dlss5-enhancer": {
@@ -115810,8 +116819,11 @@
 "last_seen": "2026-12-16",
 "repo": "sourabhsinha396/opendive",
 "topics": [
+"ai-agents",
+"rust",
 "skydive",
-"skydive-alternative"
+"skydive-alternative",
+"tauri"
 ]
 },
 "souravroy-etl/duckle": {
@@ -117150,6 +118162,14 @@
 "nixos-configuration"
 ]
 },
+"starrysccandy/hentai-park": {
+"created": "2026-12-15",
+"desc": "Personal iOS build based on twobirdsfly/Hentai-Park v0.15.6",
+"lang": "Dart",
+"last_seen": "2026-12-16",
+"repo": "starrysccandy/Hentai-Park",
+"topics": []
+},
 "starship/starship": {
 "created": "2019-04-02",
 "desc": "☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
@@ -117184,6 +118204,20 @@
 "claude-code",
 "headless-chrome",
 "motion-graphics"
+]
+},
+"staryume/metalog": {
+"created": "2026-12-15",
+"desc": "在本機翻閱 Facebook 貼文與 Messenger 對話。Offline Facebook archive reader for macOS and Windows · 繁體中文 / English",
+"lang": "Swift",
+"last_seen": "2026-12-16",
+"repo": "staryume/MetaLog",
+"topics": [
+"archive-reader",
+"facebook",
+"macos",
+"messenger",
+"offline"
 ]
 },
 "stass/erxos": {
@@ -121131,6 +122165,14 @@
 "repo": "TelegramMessenger/Unigram",
 "topics": []
 },
+"temonosu/meue5": {
+"created": "2026-12-15",
+"desc": "Make Effect for UnrealEnigine5.",
+"lang": "C++",
+"last_seen": "2026-12-16",
+"repo": "temonosu/MEUE5",
+"topics": []
+},
 "tempestian/mewori": {
 "created": "2026-12-05",
 "desc": "A warm Material 3 personal planner, reminder & memory diary for Android — fully on-device. Calendar, agenda notebook, mood diary, 140 vector stickers, widgets and verified backups. No account, no ads, no cloud, no tracking.",
@@ -121251,9 +122293,9 @@
 "created": "2026-10-07",
 "desc": "A Ruby implementation in Zig",
 "hn": {
-"c": 37,
+"c": 41,
 "id": 50906148,
-"pts": 202
+"pts": 226
 },
 "lang": "Zig",
 "last_seen": "2026-12-16",
@@ -123122,6 +124164,20 @@
 "last_seen": "2026-12-16",
 "repo": "Tianyu199509/DeskBox",
 "topics": []
+},
+"tianyucodings/nanoskydive": {
+"created": "2026-12-15",
+"desc": "A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.",
+"lang": "Python",
+"last_seen": "2026-12-16",
+"repo": "TianyuCodings/NanoSkydive",
+"topics": [
+"ai-agents",
+"computer-use",
+"llm",
+"macos",
+"mujoco"
+]
 },
 "tiaz0128/cardnews-mini": {
 "created": "2026-12-09",
@@ -125617,6 +126673,14 @@
 "home-assistant",
 "huwaei"
 ]
+},
+"tsukumovivi/livecaptions-helper": {
+"created": "2026-12-15",
+"desc": "面试助手",
+"lang": "C#",
+"last_seen": "2026-12-16",
+"repo": "tsukumovivi/LiveCaptions-helper",
+"topics": []
 },
 "tsuyoshiushio/promptpad": {
 "created": "2026-12-10",
@@ -131531,7 +132595,7 @@
 "hn": {
 "c": 10,
 "id": 50907036,
-"pts": 14
+"pts": 15
 },
 "lang": "HTML",
 "last_seen": "2026-12-16",
@@ -132429,7 +133493,7 @@
 "created": "2026-12-03",
 "desc": "Agent skills for making and showing interface work.",
 "lang": "JavaScript",
-"last_seen": "2026-12-11",
+"last_seen": "2026-12-16",
 "repo": "willdphan/willphan-skills",
 "topics": []
 },
@@ -132503,6 +133567,14 @@
 "lang": "C",
 "last_seen": "2026-12-06",
 "repo": "williamlavant7-dev/Unbarreled",
+"topics": []
+},
+"williamslml/copiar-meeting-assistant": {
+"created": "2026-12-16",
+"desc": "Asistente de reuniones con IA en tiempo real para Windows",
+"lang": "Rust",
+"last_seen": "2026-12-16",
+"repo": "williamslml/copiar-meeting-assistant",
 "topics": []
 },
 "williejulia/qiming": {
@@ -132655,6 +133727,14 @@
 "project-zomboid-companion",
 "project-zomboid-config-editor"
 ]
+},
+"windows0041/fastp2p": {
+"created": "2026-11-17",
+"desc": "fastp2p client: NAT-aware P2P tunnelling for every platform",
+"lang": "C",
+"last_seen": "2026-12-16",
+"repo": "windows0041/fastp2p",
+"topics": []
 },
 "windwp/nvim-ts-autotag": {
 "created": "2021-03-08",
@@ -132845,6 +133925,14 @@
 "elden-ring-flag-editing",
 "elden-ring-item-add-locally"
 ]
+},
+"wishlessable/xqcify-for-codex": {
+"created": "2026-12-15",
+"desc": "One-click offline xQc-style prompt expansion for Codex on Windows. 本地一键扩写，单按钮、快捷键与自动跟随。",
+"lang": "C#",
+"last_seen": "2026-12-16",
+"repo": "wishlessable/xQcify-for-Codex",
+"topics": []
 },
 "wishnotelattice/wallpaper-engine-wallpaper-converter": {
 "created": "2026-12-08",
@@ -133723,6 +134811,20 @@
 "last_seen": "2026-12-02",
 "repo": "wujiit/qilingcps",
 "topics": []
+},
+"wujing-ss/omnisearch": {
+"created": "2026-12-15",
+"desc": "双击 Ctrl 唤起的 Windows 本地搜索工具。快速启动应用、检索文件与正文，可选 OCR 和 Chinese-CLIP 画面搜索。Built with Rust.",
+"lang": "Rust",
+"last_seen": "2026-12-16",
+"repo": "wujing-ss/OmniSearch",
+"topics": [
+"chinese-clip",
+"desktop-search",
+"egui",
+"full-text-search",
+"launcher"
+]
 },
 "wukongdaily/boxadb": {
 "created": "2026-11-12",
@@ -135061,6 +136163,14 @@
 "lang": "C++",
 "last_seen": "2026-12-08",
 "repo": "xmz7891/XMF-flash-tool",
+"topics": []
+},
+"xnake1/optiscaler-fixfel-and-mfgunlocker": {
+"created": "2026-12-15",
+"desc": "",
+"lang": "C",
+"last_seen": "2026-12-16",
+"repo": "xnake1/Optiscaler-FixFel-and-MFGUnlocker",
 "topics": []
 },
 "xnoviiq/macos-26-gnome": {
@@ -137023,7 +138133,7 @@
 "desc": "Personal iOS build based on twobirdsfly/Hentai-Park v0.15.6",
 "lang": "Dart",
 "last_seen": "2026-12-16",
-"repo": "yosyus-Yo/Hentai-Park",
+"repo": "starrysccandy/Hentai-Park",
 "topics": []
 },
 "yothuba3/unity-led-gi": {
@@ -138323,7 +139433,7 @@
 "hn": {
 "c": 106,
 "id": 50881180,
-"pts": 220
+"pts": 221
 },
 "lang": "C++",
 "last_seen": "2026-12-16",
